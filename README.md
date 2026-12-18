@@ -57,4 +57,4 @@ Original code/documentation: MIT; original derived research tables: CC BY 4.0. T
 
 ## Archival record
 
-The public GitHub Release `v1.0.0` is paired with Zenodo DOI **10.5281/zenodo.25367174**. This is a manually synchronized release snapshot; automatic future GitHub–Zenodo synchronization is not enabled. `.zenodo.json` and `CITATION.cff` preserve author order and affiliations. No ethics approval number, funding, or unreported author identifier is invented.
+GitHub Release `v1.0.0` is public. Zenodo DOI **10.5281/zenodo.25367174** is RESERVED ONLY and is not yet registered/published. Zenodo returned HTTP 500 for both the complete ZIP and a 2 MB transport fragment; the saved draft remains at zero stored bytes. Zenodo archival synchronization is pending. Automatic future GitHub–Zenodo synchronization is not enabled. `.zenodo.json` and `CITATION.cff` preserve author order and affiliations. No ethics approval number, funding, or unreported author identifier is invented.
