@@ -1,0 +1,79 @@
+LOCUS       XP_038537343            1215 aa            linear   MAM 07-JAN-2021
+DEFINITION  solute carrier family 12 member 2 isoform X2 [Canis lupus
+            familiaris].
+ACCESSION   XP_038537343
+VERSION     XP_038537343.1
+DBLINK      BioProject: PRJNA681562
+DBSOURCE    REFSEQ: accession XM_038681415.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_051815.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1215
+                     /organism="Canis lupus familiaris"
+                     /isolate="SID07034"
+                     /db_xref="taxon:9615"
+                     /chromosome="11"
+                     /sex="male"
+                     /tissue_type="fibroblast, soft palate"
+                     /dev_stage="adult"
+                     /breed="Labrador retriever"
+     Protein         1..1215
+                     /product="solute carrier family 12 member 2 isoform X2"
+                     /calculated_mol_wt=130280
+     Region          235..1215
+                     /region_name="2a30"
+                     /note="K-Cl cotransporter; TIGR00930"
+                     /db_xref="CDD:273347"
+     CDS             1..1215
+                     /gene="SLC12A2"
+                     /coded_by="XM_038681415.1:1..3648"
+                     /db_xref="GeneID:481490"
+                     /db_xref="VGNC:VGNC:46219"
+ORIGIN      
+        1 mepgptapss gaprlagvge tppaaagaag agagagvelp gtavpsgsed aaagsrgggg
+       61 vrgegaaaag dglgrplgpt psqsrfqvdl vsenagraaa aaaagagaga gagagagaga
+      121 gagagaggre tpadgkasge sgpgkgseea kgrfrvnfvd paasssades lsdaagvagd
+      181 gpnvsfqngg dtvlsegssl hsgggggsgg gsghhqhyyy dthtntyylr tfghntmdav
+      241 pridhyrhta aqlgekllrp slaelhdele kepfedgfan geestptrda vvtytaeskg
+      301 vvkfgwikgv lvrcmlniwg vmlfirlswi vgqagiglsv vviimatvvt titglstsai
+      361 atngfvrggg ayylisrslg pefggaigli fafanavava myvvgfaetv vellkehsil
+      421 mideindiri igaitvvill gisvagmewe akaqivllvi lllaiadfvi gtfipldskk
+      481 pkgffgykse ifnenfgpdf reeetffsvf aiffpaatgi laganisgdl adpqsaipkg
+      541 tllailittv vyigiavsvg scvvrdatgn vndtivtelt nctsaackln fdfsscesnp
+      601 cyyglmnnfq vmsmvsgfap lisagifsat lssalaslvs apkifqalck dniypafqmf
+      661 akgygknnep lrgyiltfli algfiliael nviapiisnf flasyalinf svfhaslaks
+      721 pgwrpafkyy nmwisllgai lccivmfvin wwaalltyvi vlglyiyvty kkpdvnwgss
+      781 tqaltylnal qhsirlsgve dhvknfrpqc lvmtgapnsr pallhlvhdf tknvglmics
+      841 hvhmgprrqa mkemsidqak yqrwliknkm kafyapvhad dlregaqylm qaaglgrmkp
+      901 ntlvlgfkkd wlqadmrdvd myinifhdaf diqygvvvir lkegldishl qgqeellssq
+      961 ekspgvkevv lsmeyskksd ldtskpsdek svthkeskgp avplnvadqk lleastqfqk
+     1021 kqgkntidvw wlfddggltl lipyllttkk kwkdckirvf iggkinridh drramatlls
+     1081 kfridfsdim vlgdintkpk kenivafdem iepyrlhedd keqdiadkmk edepwritdn
+     1141 elelyktkty rqirlnellk ehsstaniiv mslpvarkga vssalymawl ealskdlppi
+     1201 llvrgnhqsv ltfys
+//
+

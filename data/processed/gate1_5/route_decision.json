@@ -1,0 +1,35 @@
+{
+  "source_discrepancy_exclusion_core_counts": {
+    "A": 0,
+    "B": 4,
+    "C": 25,
+    "ALL": 34
+  },
+  "robust_to_disputed_parent_exclusion": false,
+  "new_parent_quota_A3_B2_is_target_not_formal_core_gate": true,
+  "verdict": "Go",
+  "pure_bidirectional_core_at_least_2_parents": {
+    "A": 22,
+    "B": 18,
+    "C": 25,
+    "ALL": 78
+  },
+  "pure_bidirectional_core_at_least_3_parents": {
+    "A": 0,
+    "B": 2,
+    "C": 6,
+    "ALL": 8
+  },
+  "canine_7_with_SIG_or_NS_human_evidence": [
+    "ALB",
+    "HSPB1",
+    "KRT1",
+    "KRT5",
+    "LTF",
+    "LYZ",
+    "S100A12"
+  ],
+  "canine_7_observed_count": 7,
+  "criterion": "A and B each nonempty >=2-independent-parent same-direction core; >=4/7 canine genes with human SIG/NS evidence",
+  "execution_boundary": "Recommendation only; await user confirmation; no Gate 2 executed"
+}

@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.8, pytest-9.2.0, pluggy-1.7.0 -- /Users/zy/.venvs/tear_proteomics/bin/python
+cachedir: .pytest_cache
+rootdir: /Volumes/硬盘2/人犬干眼泪液蛋白组评估/publication_release/canine-kcs-tear-transferability
+configfile: pytest.ini
+testpaths: public_tests
+collecting ... collected 7 items
+
+public_tests/test_public_release.py::test_all_distributed_inputs_match_original_or_lossless_gzip PASSED [ 14%]
+public_tests/test_public_release.py::test_taxon_sequence_integrity_and_three_way_identity_audit PASSED [ 28%]
+public_tests/test_public_release.py::test_dual_track_mutually_exclusive_41_target_triage PASSED [ 42%]
+public_tests/test_public_release.py::test_deterministic_byte_equivalent_triage_replay PASSED [ 57%]
+public_tests/test_public_release.py::test_alignment_and_window_boundaries PASSED [ 71%]
+public_tests/test_public_release.py::test_scales_are_deterministic PASSED [ 85%]
+public_tests/test_public_release.py::test_missing_signal_and_threshold_policy PASSED [100%]
+
+======================== 7 passed in 204.85s (0:03:24) =========================

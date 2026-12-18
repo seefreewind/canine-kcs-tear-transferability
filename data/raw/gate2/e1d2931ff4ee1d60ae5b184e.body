@@ -1,0 +1,122 @@
+LOCUS       NP_001003190             174 aa            linear   MAM 15-JUN-2026
+DEFINITION  major allergen Can f 1 precursor [Canis lupus familiaris].
+ACCESSION   NP_001003190
+VERSION     NP_001003190.1
+DBSOURCE    REFSEQ: accession NM_001003190.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 174)
+  AUTHORS   Curin,M., Weber,M., Hofer,G., Apostolovic,D., Keller,W.,
+            Reininger,R., Swoboda,I., Spitzauer,S., Focke-Tejkl,M., van Hage,M.
+            and Valenta,R.
+  TITLE     Clustering of conformational IgE epitopes on the major dog allergen
+            Can f 1
+  JOURNAL   Sci Rep 7 (1), 12135 (2017)
+   PUBMED   28939849
+  REMARK    GeneRIF: This study is the first to identify the major IgE
+            epitope-containing area of the dog allergen Can f 1.
+REFERENCE   2  (residues 1 to 174)
+  AUTHORS   Weber,R.W.
+  TITLE     Dog dander
+  JOURNAL   Ann Allergy Asthma Immunol 98 (3), A4 (2007)
+   PUBMED   17378249
+  REMARK    Review article
+REFERENCE   3  (residues 1 to 174)
+  AUTHORS   Kamata,Y., Miyanomae,A., Nakayama,E., Miyanomae,T., Tajima,T.,
+            Nishimura,K., Tada,T. and Hoshi,H.
+  TITLE     Characterization of dog allergens Can f 1 and Can f 2. 2. A
+            comparison of Can f 1 with Can f 2 regarding their biochemical and
+            immunological properties
+  JOURNAL   Int Arch Allergy Immunol 142 (4), 301-308 (2007)
+   PUBMED   17135761
+REFERENCE   4  (residues 1 to 174)
+  AUTHORS   Kamata,Y., Miyanomae,A., Nakayama,E., Miyanomae,T., Tajima,T. and
+            Hoshi,H.
+  TITLE     Characterization of dog allergens Can f 1 and Can f 2. 1.
+            Preparation of their recombinant proteins and antibodies
+  JOURNAL   Int Arch Allergy Immunol 142 (4), 291-300 (2007)
+   PUBMED   17135760
+REFERENCE   5  (residues 1 to 174)
+  AUTHORS   Saarelainen,S., Taivainen,A., Rytkonen-Nissinen,M., Auriola,S.,
+            Immonen,A., Mantyjarvi,R., Rautiainen,J., Kinnunen,T. and
+            Virtanen,T.
+  TITLE     Assessment of recombinant dog allergens Can f 1 and Can f 2 for the
+            diagnosis of dog allergy
+  JOURNAL   Clin Exp Allergy 34 (10), 1576-1582 (2004)
+   PUBMED   15479273
+REFERENCE   6  (residues 1 to 174)
+  AUTHORS   Mantyjarvi,R., Rautiainen,J. and Virtanen,T.
+  TITLE     Lipocalins as allergens
+  JOURNAL   Biochim Biophys Acta 1482 (1-2), 308-317 (2000)
+   PUBMED   11058771
+  REMARK    Review article
+REFERENCE   7  (residues 1 to 174)
+  AUTHORS   Konieczny,A., Morgenstern,J.P., Bizinkauskas,C.B., Lilley,C.H.,
+            Brauer,A.W., Bond,J.F., Aalberse,R.C., Wallner,B.P. and
+            Kasaian,M.T.
+  TITLE     The major dog allergens, Can f 1 and Can f 2, are salivary
+            lipocalin proteins: cloning and immunological characterization of
+            the recombinant forms
+  JOURNAL   Immunology 92 (4), 577-586 (1997)
+   PUBMED   9497502
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from AF027177.1.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AF027177.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMN11526765 [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..174
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="9"
+                     /map="9"
+     Protein         1..174
+                     /product="major allergen Can f 1 precursor"
+                     /note="Can f 1; major allergen Can f 1; allergen Dog 1;
+                     lipocalin 1 (tear prealbumin)"
+                     /calculated_mol_wt=17320
+     sig_peptide     1..18
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=1946
+     mat_peptide     19..174
+                     /product="Major allergen Can f 1. /id=PRO_0000017980"
+                     /note="propagated from UniProtKB/Swiss-Prot (O18873.1)"
+                     /calculated_mol_wt=17320
+     Region          27..170
+                     /region_name="lipocalin_1_3_4_13-like"
+                     /note="lipocalin-1, -3, -4, -13 and similar proteins;
+                     cd19414"
+                     /db_xref="CDD:381189"
+     Site            order(31,35,46,56,58,66,68,70,81,83,85,94,96,100..101,103,
+                     105,114,116,118,127,129,131,133)
+                     /site_type="other"
+                     /note="ligand binding cavity [chemical binding]"
+                     /db_xref="CDD:381189"
+     Site            order(46,81,100..101,127,129)
+                     /site_type="other"
+                     /note="citrate-binding site [ion binding]"
+                     /db_xref="CDD:381189"
+     Site            80
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (O18873.1)"
+     CDS             1..174
+                     /gene="OBP2B"
+                     /gene_synonym="LCN1"
+                     /coded_by="NM_001003190.1:1..525"
+                     /db_xref="GeneID:403830"
+                     /db_xref="RGD:12158985"
+ORIGIN      
+        1 mktllltigf sliailqaqd tpalgkdtva vsgkwylkam tadqevpekp dsvtpmilka
+       61 qkggnleaki tmltngqcqn itvvlhktse pgkytayegq rvvfiqpspv rdhyilyceg
+      121 elhgrqirma kllgrdpeqs qealedfref srakglnqei lelaqsetcs pggq
+//
+

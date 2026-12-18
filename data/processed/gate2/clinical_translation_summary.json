@@ -1,0 +1,210 @@
+{
+  "static_identity_low_audit": {
+    "Primary_All_Bidirectional": {
+      "n_static_low": 18,
+      "context_category_counts": {
+        "CAT1": 0,
+        "CAT2": 4,
+        "CAT3": 14,
+        "CAT4": 0,
+        "CAT5": 0
+      },
+      "sequence_risk_counts": {
+        "LOW": 1,
+        "MODERATE": 2,
+        "HIGH": 0,
+        "NA": 15
+      },
+      "interpretation": "Static identity-only LOW is not validated assay compatibility. NA remains unassessed and is not HIGH."
+    },
+    "Sensitivity_No_IOVS": {
+      "n_static_low": 18,
+      "context_category_counts": {
+        "CAT1": 0,
+        "CAT2": 4,
+        "CAT3": 14,
+        "CAT4": 0,
+        "CAT5": 0
+      },
+      "sequence_risk_counts": {
+        "LOW": 1,
+        "MODERATE": 2,
+        "HIGH": 0,
+        "NA": 15
+      },
+      "interpretation": "Static identity-only LOW is not validated assay compatibility. NA remains unassessed and is not HIGH."
+    }
+  },
+  "gate2_identity_update_scope": "Canf1-OBP2B same-gene alias correction is applied only in Gate2. Earlier Tier3 records and permutation analyses remain frozen, not rerun; their numerical impact has not been evaluated. Human consensus remains frozen Gate1.5.",
+  "core_changes": {
+    "ALL": {
+      "primary_core_count": 78,
+      "no_iovs_core_count": 34,
+      "lost_core_genes": [
+        "ACTR1A",
+        "APEX1",
+        "ATP5F1B",
+        "AZU1",
+        "C2",
+        "CALM3",
+        "CAT",
+        "CDC37",
+        "CEACAM6",
+        "CLIC6",
+        "CTSG",
+        "DCTN1",
+        "DDX19B",
+        "DPP3",
+        "EEF1D",
+        "ERAP1",
+        "FN1",
+        "FNTA",
+        "GDI2",
+        "HNRNPA2B1",
+        "IVL",
+        "LCP1",
+        "LGALS3",
+        "MMP9",
+        "NAMPT",
+        "NUCLEOLIN",
+        "PABPC1",
+        "PAXX",
+        "PCYT2",
+        "PDIA4",
+        "PDLIM5",
+        "PLIN3",
+        "PREP",
+        "PSMB2",
+        "PSMC5",
+        "PSMD5",
+        "PSME2",
+        "RACK1",
+        "RANBP1",
+        "RPLP2",
+        "RPS16",
+        "SERPINA6",
+        "SET",
+        "SLC12A2",
+        "SNF8",
+        "STXBP2",
+        "TJP3",
+        "TMSB10",
+        "USP14"
+      ],
+      "gained_core_genes": [
+        "ASS1",
+        "LTA4H",
+        "PRSS8",
+        "PSAP",
+        "UCHL3"
+      ]
+    },
+    "A": {
+      "primary_core_count": 22,
+      "no_iovs_core_count": 0,
+      "lost_core_genes": [
+        "A2M",
+        "ALB",
+        "AZGP1",
+        "CAPN1",
+        "CFH",
+        "CLU",
+        "DMBT1",
+        "GC",
+        "HSPG2",
+        "LACRT",
+        "LAP3",
+        "MMP9",
+        "OPRPN",
+        "ORM1",
+        "ORM2",
+        "PRR4",
+        "SCGB1D1",
+        "SERPINA1",
+        "TCN1",
+        "TF",
+        "TTR",
+        "ZG16B"
+      ],
+      "gained_core_genes": []
+    },
+    "B": {
+      "primary_core_count": 18,
+      "no_iovs_core_count": 4,
+      "lost_core_genes": [
+        "A2M",
+        "ACTR1A",
+        "APOA1",
+        "CST1",
+        "CST3",
+        "CST4",
+        "CST5",
+        "DDX19B",
+        "GC",
+        "GPX3",
+        "LSR",
+        "NUCB2",
+        "OPRPN",
+        "PIGR"
+      ],
+      "gained_core_genes": []
+    },
+    "C": {
+      "primary_core_count": 25,
+      "no_iovs_core_count": 25,
+      "lost_core_genes": [],
+      "gained_core_genes": []
+    }
+  },
+  "reference": {
+    "doi": "10.1016/j.jtos.2025.05.004",
+    "title": "Identification of a translatable animal model for dry eye disease using comparative analysis of tear proteins across species",
+    "journal": "The Ocular Surface",
+    "year": 2025,
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40345389/",
+    "publisher": "https://www.sciencedirect.com/science/article/pii/S1542012425000655",
+    "public_table_url": "https://helvia.uco.es/xmlui/bitstream/handle/10396/35699/1-s2.0-S1542012425000655-main.pdf?isAllowed=y&sequence=1",
+    "evidence_method": "Public web-indexed table excerpt and institutional abstract; direct OA PDF attempts returned anti-bot HTML, no local PDF parsed",
+    "scope": "Healthy-protein sequence and physicochemical comparison; not DED directional or commercial-assay crossreactivity validation"
+  },
+  "external_reference_status": "EXTERNAL_INDEX_NOT_VERIFIED_FROM_FULLTEXT",
+  "external_reference_in_primary_disagreement_counts": false,
+  "baseline_policy": "Project-defined static global identity >=80%; not a clinical threshold or the original paper decision rule",
+  "translation_limits": [
+    "Local sequence-scale candidates are predicted physicochemical regions, not experimentally mapped epitopes",
+    "Mature precursor excludes exact verified signal peptide, not all proteolytic processing",
+    "IgG is a multi-locus family description, not one human-dog chain ortholog",
+    "No annotated dog ortholog does not prove evolutionary absence",
+    "Canine pooled 2DE and human subtype evidence do not establish diagnostic performance",
+    "Relative spot-volume directions and total protein/STT proxy cannot establish protein-specific secretion flux"
+  ],
+  "track_counts": {
+    "Primary_All_Bidirectional": {
+      "targets": 41,
+      "categories": {
+        "CAT1": 0,
+        "CAT2": 7,
+        "CAT3": 30,
+        "CAT4": 2,
+        "CAT5": 2,
+        "UNCLASSIFIED_EVIDENCE_GAP": 0
+      }
+    },
+    "Sensitivity_No_IOVS": {
+      "targets": 41,
+      "categories": {
+        "CAT1": 0,
+        "CAT2": 7,
+        "CAT3": 30,
+        "CAT4": 2,
+        "CAT5": 2,
+        "UNCLASSIFIED_EVIDENCE_GAP": 0
+      }
+    }
+  },
+  "input_sha256": {
+    "translational_triage.tsv": "e1160dde8c485a53635bb816ed782dfcd3e50059fcc194db6e9ff04a0908bc60",
+    "sequence_epitope_conservation.tsv": "e07ffd502d1882eaaa2033f88247c5d7a6a7550c402d2b9b76cd7fe879ca5291",
+    "sequence_epitope_conservation_summary.tsv": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  }
+}

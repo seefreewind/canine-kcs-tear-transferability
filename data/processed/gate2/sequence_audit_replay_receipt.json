@@ -1,0 +1,11 @@
+{
+  "outputs": {
+    "predicted_epitope_segments.tsv": "e3e946b1c0f13d2e1828aa16067d71d5db9c4043c3d8858f398b376ebffd4b6f",
+    "sequence_audit_protocol.json": "fbf4be5ed17bc785fa7c853b01875c255fe007616a1a816ed4215ce3e561b791",
+    "sequence_epitope_conservation.tsv": "e07ffd502d1882eaaa2033f88247c5d7a6a7550c402d2b9b76cd7fe879ca5291",
+    "sequence_epitope_conservation_summary.tsv": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b",
+    "sequence_property_profiles.tsv": "a50681f731509f585ac97f97a136efcacf9ddfb53f5e299de5df641d73752c55",
+    "sliding_15mer_conservation.tsv": "51be6464cc693e3523512b6534a3de0e4ddbff1ae0e57a4f8dd9a3aeac2ff6a7"
+  },
+  "replay_identical": true
+}

@@ -1,0 +1,207 @@
+LOCUS       NP_005038                504 aa            linear   PRI 09-APR-2026
+DEFINITION  26S proteasome non-ATPase regulatory subunit 5 isoform 1 [Homo
+            sapiens].
+ACCESSION   NP_005038
+VERSION     NP_005038.1
+DBSOURCE    REFSEQ: accession NM_005047.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 504)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 504)
+  AUTHORS   Mount,H.O., Urbanus,M.L., Sheykhkarimli,D., Cote,A.G., Laval,F.,
+            Coppin,G., Kishore,N., Li,R., Spirohn-Fitzgerald,K., Petersen,M.O.,
+            Knapp,J.J., Kim,D.-K., Twizere,J.-C., Calderwood,M.A., Vidal,M.,
+            Roth,F.P. and Ensminger,A.W.
+  TITLE     A comprehensive two-hybrid analysis to explore the Legionella
+            pneumophila effector-effector interactome
+  JOURNAL   mSystems 9 (12), e0100424 (2024)
+   PUBMED   39526800
+REFERENCE   3  (residues 1 to 504)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Navarrete-Perea,J., Cannon,J.R.,
+            Baltier,K., Gebreab,F., Gygi,M.P., Thornock,A., Zarraga,G., Tam,S.,
+            Szpyt,J., Gassaway,B.M., Panov,A., Parzen,H., Fu,S., Golbazi,A.,
+            Maenpaa,E., Stricker,K., Guha Thakurta,S., Zhang,T., Rad,R.,
+            Pan,J., Nusinow,D.P., Paulo,J.A., Schweppe,D.K., Vaites,L.P.,
+            Harper,J.W. and Gygi,S.P.
+  TITLE     Dual proteome-scale networks reveal cell-specific remodeling of the
+            human interactome
+  JOURNAL   Cell 184 (11), 3022-3040 (2021)
+   PUBMED   33961781
+REFERENCE   4  (residues 1 to 504)
+  AUTHORS   Haenig,C., Atias,N., Taylor,A.K., Mazza,A., Schaefer,M.H., Russ,J.,
+            Riechers,S.P., Jain,S., Coughlin,M., Fontaine,J.F., Freibaum,B.D.,
+            Brusendorf,L., Zenkner,M., Porras,P., Stroedicke,M., Schnoegl,S.,
+            Arnsburg,K., Boeddrich,A., Pigazzini,L., Heutink,P., Taylor,J.P.,
+            Kirstein,J., Andrade-Navarro,M.A., Sharan,R. and Wanker,E.E.
+  TITLE     Interactome Mapping Provides a Network of Neurodegenerative Disease
+            Proteins and Uncovers Widespread Protein Aggregation in Affected
+            Brains
+  JOURNAL   Cell Rep 32 (7), 108050 (2020)
+   PUBMED   32814053
+REFERENCE   5  (residues 1 to 504)
+  AUTHORS   Luck,K., Kim,D.K., Lambourne,L., Spirohn,K., Begg,B.E., Bian,W.,
+            Brignall,R., Cafarelli,T., Campos-Laborie,F.J., Charloteaux,B.,
+            Choi,D., Cote,A.G., Daley,M., Deimling,S., Desbuleux,A., Dricot,A.,
+            Gebbia,M., Hardy,M.F., Kishore,N., Knapp,J.J., Kovacs,I.A.,
+            Lemmens,I., Mee,M.W., Mellor,J.C., Pollis,C., Pons,C.,
+            Richardson,A.D., Schlabach,S., Teeking,B., Yadav,A., Babor,M.,
+            Balcha,D., Basha,O., Bowman-Colin,C., Chin,S.F., Choi,S.G.,
+            Colabella,C., Coppin,G., D'Amata,C., De Ridder,D., De Rouck,S.,
+            Duran-Frigola,M., Ennajdaoui,H., Goebels,F., Goehring,L., Gopal,A.,
+            Haddad,G., Hatchi,E., Helmy,M., Jacob,Y., Kassa,Y., Landini,S.,
+            Li,R., van Lieshout,N., MacWilliams,A., Markey,D., Paulson,J.N.,
+            Rangarajan,S., Rasla,J., Rayhan,A., Rolland,T., San-Miguel,A.,
+            Shen,Y., Sheykhkarimli,D., Sheynkman,G.M., Simonovsky,E., Tasan,M.,
+            Tejeda,A., Tropepe,V., Twizere,J.C., Wang,Y., Weatheritt,R.J.,
+            Weile,J., Xia,Y., Yang,X., Yeger-Lotem,E., Zhong,Q., Aloy,P.,
+            Bader,G.D., De Las Rivas,J., Gaudet,S., Hao,T., Rak,J.,
+            Tavernier,J., Hill,D.E., Vidal,M., Roth,F.P. and Calderwood,M.A.
+  TITLE     A reference map of the human binary protein interactome
+  JOURNAL   Nature 580 (7803), 402-408 (2020)
+   PUBMED   32296183
+REFERENCE   6  (residues 1 to 504)
+  AUTHORS   Seeger,M., Ferrell,K., Frank,R. and Dubiel,W.
+  TITLE     HIV-1 tat inhibits the 20 S proteasome and its 11 S
+            regulator-mediated activation
+  JOURNAL   J Biol Chem 272 (13), 8145-8148 (1997)
+   PUBMED   9079628
+REFERENCE   7  (residues 1 to 504)
+  AUTHORS   Coux,O., Tanaka,K. and Goldberg,A.L.
+  TITLE     Structure and functions of the 20S and 26S proteasomes
+  JOURNAL   Annu Rev Biochem 65, 801-847 (1996)
+   PUBMED   8811196
+  REMARK    Review article
+REFERENCE   8  (residues 1 to 504)
+  AUTHORS   Deveraux,Q., Jensen,C. and Rechsteiner,M.
+  TITLE     Molecular cloning and expression of a 26 S protease subunit
+            enriched in dileucine repeats
+  JOURNAL   J Biol Chem 270 (40), 23726-23729 (1995)
+   PUBMED   7559544
+REFERENCE   9  (residues 1 to 504)
+  AUTHORS   Deveraux,Q., Ustrell,V., Pickart,C. and Rechsteiner,M.
+  TITLE     A 26 S protease subunit that binds ubiquitin conjugates
+  JOURNAL   J Biol Chem 269 (10), 7059-7061 (1994)
+   PUBMED   8125911
+REFERENCE   10 (residues 1 to 504)
+  AUTHORS   Kanayama,H.O., Tamura,T., Ugai,S., Kagawa,S., Tanahashi,N.,
+            Yoshimura,T., Tanaka,K. and Ichihara,A.
+  TITLE     Demonstration that a human 26S proteolytic complex consists of a
+            proteasome and multiple associated protein components and
+            hydrolyzes ATP and ubiquitin-ligated proteins by closely linked
+            mechanisms
+  JOURNAL   Eur J Biochem 206 (2), 567-578 (1992)
+   PUBMED   1317798
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from HY023459.1, D31889.1 and
+            BC014478.1.
+            
+            Summary: The 26S proteasome is a multicatalytic proteinase complex
+            with a highly ordered structure composed of 2 complexes, a 20S core
+            and a 19S regulator. The 20S core is composed of 4 rings of 28
+            non-identical subunits; 2 rings are composed of 7 alpha subunits
+            and 2 rings are composed of 7 beta subunits. The 19S regulator is
+            composed of a base, which contains 6 ATPase subunits and 2
+            non-ATPase subunits, and a lid, which contains up to 10 non-ATPase
+            subunits. Proteasomes are distributed throughout eukaryotic cells
+            at a high concentration and cleave peptides in an
+            ATP/ubiquitin-dependent process in a non-lysosomal pathway. This
+            gene encodes a non-ATPase subunit of the 19S regulator base that
+            functions as a chaperone protein during 26S proteasome assembly.
+            [provided by RefSeq, Jul 2012].
+            
+            Transcript Variant: This variant (1) represents the longer
+            transcript and encodes the longer isoform (1).
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC014478.1, SRR1660809.258522.1
+                                           [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000210313.8/ ENSP00000210313.2
+            RefSeq Select criteria :: based on conservation, expression,
+                                      longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..504
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="9"
+                     /map="9q33.2"
+     Protein         1..504
+                     /product="26S proteasome non-ATPase regulatory subunit 5
+                     isoform 1"
+                     /note="26S protease subunit S5 basic; 26S proteasome
+                     subunit S5B; 26S proteasome non-ATPase regulatory subunit
+                     5; proteasome (prosome, macropain) 26S subunit,
+                     non-ATPase, 5"
+                     /calculated_mol_wt=56065
+     Region          1..504
+                     /region_name="Proteasom_PSMB"
+                     /note="Proteasome non-ATPase 26S subunit; pfam10508"
+                     /db_xref="CDD:463124"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylalanine.
+                     /evidence=ECO:0000269|PubMed:12665801, ECO:0000269|Ref.8,
+                     ECO:0007744|PubMed:22223895, ECO:0007744|PubMed:22814378;
+                     propagated from UniProtKB/Swiss-Prot (Q16401.3)"
+     Region          88..112
+                     /region_name="HEAT repeat"
+                     /note="HEAT repeat [structural motif]"
+                     /db_xref="CDD:293787"
+     Region          125..155
+                     /region_name="HEAT repeat"
+                     /note="HEAT repeat [structural motif]"
+                     /db_xref="CDD:293787"
+     Region          166..191
+                     /region_name="HEAT repeat"
+                     /note="HEAT repeat [structural motif]"
+                     /db_xref="CDD:293787"
+     Region          202..229
+                     /region_name="HEAT repeat"
+                     /note="HEAT repeat [structural motif]"
+                     /db_xref="CDD:293787"
+     CDS             1..504
+                     /gene="PSMD5"
+                     /gene_synonym="S5B"
+                     /coded_by="NM_005047.4:14..1528"
+                     /note="isoform 1 is encoded by transcript variant 1"
+                     /db_xref="CCDS:CCDS6824.1"
+                     /db_xref="GeneID:5711"
+                     /db_xref="HGNC:HGNC:9563"
+                     /db_xref="MIM:604452"
+ORIGIN      
+        1 maaqalallr evarleaple elralhsvlq avplnelrqq aaelrlgplf sllnenhrek
+       61 ttlcvsiler llqamepvhv arnlrvdlqr glihpddsvk iltlsqigri vensdavtei
+      121 lnnaellkqi vyciggenls vakaaiksls risltqagle alfesnlldd lksvmktndi
+      181 vryrvyelii eissvspesl nycttsglvt qllreltged vlvratciem vtslaythhg
+      241 rqylaqegvi dqisniivga dsdpfssfyl pgfvkffgnl avmdspqqic erypifvekv
+      301 femiesqdpt migvavdtvg ilgsnvegkq vlqktgtrfe rllmrighqs knapvelkir
+      361 cldaisslly lppeqqtddl lrmteswfss lsrdplelfr gissqpfpel hcaalkvfta
+      421 ianqpwaqkl mfnspgfvey vvdrsvehdk askdakyelv kalansktia eifgnpnylr
+      481 lrtylsegpy yvkpvsttav egae
+//
+

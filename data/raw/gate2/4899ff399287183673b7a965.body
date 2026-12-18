@@ -1,0 +1,111 @@
+LOCUS       XP_003639940             360 aa            linear   MAM 06-JAN-2021
+DEFINITION  protein phosphatase 1 regulatory subunit 7 isoform X2 [Canis lupus
+            familiaris].
+ACCESSION   XP_003639940
+VERSION     XP_003639940.3
+DBLINK      BioProject: PRJNA12384
+DBSOURCE    REFSEQ: accession XM_003639892.5
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_006607.4) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            On Sep 5, 2017 this sequence version replaced XP_003639940.2.
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..360
+                     /organism="Canis lupus familiaris"
+                     /isolate="Tasha"
+                     /db_xref="taxon:9615"
+                     /chromosome="25"
+                     /sex="female"
+                     /breed="boxer"
+     Protein         1..360
+                     /product="protein phosphatase 1 regulatory subunit 7
+                     isoform X2"
+                     /calculated_mol_wt=41230
+     Region          79..99
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          <83..198
+                     /region_name="PPP1R42"
+                     /note="protein phosphatase 1 regulatory subunit 42;
+                     cl42388"
+                     /db_xref="CDD:455733"
+     Region          100..121
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          122..143
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          144..165
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          163..354
+                     /region_name="PPP1R42"
+                     /note="protein phosphatase 1 regulatory subunit 42;
+                     cl42388"
+                     /db_xref="CDD:455733"
+     Region          166..187
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          188..209
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          210..231
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          232..253
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          254..275
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          276..297
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     CDS             1..360
+                     /gene="PPP1R7"
+                     /coded_by="XM_003639892.5:104..1186"
+                     /db_xref="GeneID:100855698"
+                     /db_xref="VGNC:VGNC:59089"
+ORIGIN      
+        1 maaergagqq qsqemmevdr rveseesgde egkkqssgiv adlseqslkd geeqgeedpe
+       61 egqelpvdme tisldrdaed idlnhyrigk iegfevlkkv ktlclrqnli kcienlgelq
+      121 slreldlydn qikkienlea lthleildis fnllrniegv dkltrlrklf lvnnkiskie
+      181 nisnlhqlqm lelgsnrira ienidtltsl eslflgknki tklqnldalt nltvlsmqsn
+      241 rltkmeglqs lvnlrelyls hngieviegl ennnkltmld iasnrikkie nvshltelqe
+      301 fwmndnlles wsdldelkaa ksletvyler nplqkdpqyr rkimlalptv rqidatfvrf
+//
+

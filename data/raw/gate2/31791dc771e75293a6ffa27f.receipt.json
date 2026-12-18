@@ -1,0 +1,1 @@
+{"bytes": 400, "final_url": "https://rest.uniprot.org/uniprotkb/Q15435-3.fasta", "headers": {"Content-Type": "text/plain;format=fasta"}, "ok": true, "params": null, "sha256": "fd9a1e57506daf3a8c5c0acb3a597127ba0f6c84b5ad1cd3a0e9e507335e7a6a", "status": 200, "url": "https://rest.uniprot.org/uniprotkb/Q15435-3.fasta", "utc": "2026-12-16T02:35:51.179353+00:00"}

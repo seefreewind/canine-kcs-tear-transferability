@@ -1,0 +1,4 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+Soria2017_MGD	10.1038/s41598-017-17536-2	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control	P04083	ANXA1	ANXA1 protein	UP				1.46E-03	true	data/raw/pmc_papers/PMC5727318_ncbi.xml#Tab3:row1
+Soria2017_MGD	10.1038/s41598-017-17536-2	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control	P10909	CLU	Clusterin	UP				1.52E-02	true	data/raw/pmc_papers/PMC5727318_ncbi.xml#Tab3:row2
+Soria2017_MGD	10.1038/s41598-017-17536-2	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control	P02763	ORM1	Alpha-1-acid glycoprotein 1	UP				1.75E-02	true	data/raw/pmc_papers/PMC5727318_ncbi.xml#Tab3:row3

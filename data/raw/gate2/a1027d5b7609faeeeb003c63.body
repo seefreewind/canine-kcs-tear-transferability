@@ -1,0 +1,98 @@
+LOCUS       XP_038384035            2036 aa            linear   MAM 06-JAN-2021
+DEFINITION  myosin-14 isoform X3 [Canis lupus familiaris].
+ACCESSION   XP_038384035
+VERSION     XP_038384035.1
+DBLINK      BioProject: PRJNA643630
+DBSOURCE    REFSEQ: accession XM_038528107.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049222.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..2036
+                     /organism="Canis lupus familiaris"
+                     /isolate="Mischka"
+                     /db_xref="taxon:9615"
+                     /chromosome="1"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="German Shepherd"
+     Protein         1..2036
+                     /product="myosin-14 isoform X3"
+                     /calculated_mol_wt=231961
+     Region          120..829
+                     /region_name="Motor_domain"
+                     /note="Myosin and Kinesin motor domain; cl22853"
+                     /db_xref="CDD:473979"
+     Site            order(147..148,199..206,259..260,486..491)
+                     /site_type="other"
+                     /note="ATP binding site [chemical binding]"
+                     /db_xref="CDD:276814"
+     Region          906..1986
+                     /region_name="Myosin_tail_1"
+                     /note="Myosin tail; pfam01576"
+                     /db_xref="CDD:460256"
+     CDS             1..2036
+                     /gene="MYH14"
+                     /coded_by="XM_038528107.1:148..6258"
+                     /db_xref="GeneID:100688336"
+                     /db_xref="VGNC:VGNC:43538"
+ORIGIN      
+        1 maaatlsvpg rkvaprpspv peaaqpylft psgpgmggap ggagtspqve wtarrlvwvp
+       61 selhgfeaaa lrhegeeeae velaesgrrl rlprdqiqrm nppkfskaed maeltclnea
+      121 svlhnlrery ysgliytysg lfcvvinpyk qlpiyteaiv emyrgkkrhe vpphvyavte
+      181 gayrsmlqdr edqsilctge sgagktentk kviqylahva sspkgrkepg vpaasivsyg
+      241 elerqllqan pileafgnak tvkndnssrf gkfirinfdv agyivganie tylleksrai
+      301 rqakdecsfh ifyqllggag ehlkaellle pcsnyrfltn gpssspgqer elfhetlesl
+      361 kvlgftpeei tsmlrmvsav lqfgnivlkr ernkdqasmp dntaaqklcr llgvgvtdfs
+      421 ralltprikv grdyvqkaqt keqadfalea lakatyerlf rwlvlrlnra ldrsprqgas
+      481 flgildiagf eifqlnsfeq lcinytnekl qqlfnhtmfi leqeeyqreg ipwtfldfgl
+      541 dlqpcidlie rpanppglla lldeecwfpk atdksfvekv aqeqgshpkf qrprnlrdqa
+      601 dfsvlhyagk vdykanewlm knmdplndnv aallhmstdk ltaeiwkdeh ggfqqfsflg
+      661 slppsppgss grhgsaispt gvegivgleq vsslgdgppg grprrgmfrt vgqlykesls
+      721 rlmatlsntn psfvrcivpn hekragklep rlvldqlrcn gvlegiricr qgfpnrilfq
+      781 efrqryeilt pnaipkgfmd gkqacekmiq aleldpnlyr vgqskiffra gvlaqleeer
+      841 dlkvtdiivs fqaaargyla rrafqkrqqq qsalrvmqrn caaylklrhw qwwrlfikvk
+      901 pllqvtrqde vlqaraqelq kvqelqqqsa revgelqgrl aqleeertrl aeqlraeael
+      961 caeaeetrgr laarkqelel vvselearvg eeeectrqlq sdkkrlqqhi qdleshleae
+     1021 egarqklqle kvtteaklkk feedlllled qnaklskerk lleerlaefs sqaaeeeekv
+     1081 kslnklrlky eatiadmedr lrkeekgrqe leklkrrldg esselqeqma eqqqrgeelr
+     1141 aqlgrkeeel qaalarveee ggaraqllks lreaqaglae aqedleaera arakaekqrr
+     1201 dlgeelealr seledtldst naqqelrskr eqevtelkka leeetrvhev avqelrqrhg
+     1261 qalgelaeql eqarrskgtw ektrlalete vselrselss lqasrhegeq rrrrlesqlq
+     1321 evqgragdge raraeaaekl qraqaelenv sgalseaesr airlskelss seaqlhdaqe
+     1381 mlqeesrakl algskarale aevaglreql eeeaaarera grelqtaqaq lsewrrrqee
+     1441 eagaleagee arrraareae alslrlaekt eaverlergr rqlrqeldda tvdleqqrql
+     1501 vstlekkqrk fdqllaeeka avlraveere rveaegrere artlsltral eeeqeareel
+     1561 erqnralrae meallsskdd vgknaheler srraaeqtan dlraqvtele deltaaedak
+     1621 lrlevtvqal kaqherdlqs rdeageerrr qlakqlrdae verdeerkqr alavaarkkl
+     1681 eaevedlraq namgvqgkee avkqlrkmqt qmkelwreve etrssreeif aqnrenekrl
+     1741 kaleaevlrl qeelaasdra rrqiqqerde madevangsl sktaileekr qlegrlgqme
+     1801 eeleeeqsna ellndryrkl llqvesltte lsaersfsak aesgrqqler qiqelrgrlg
+     1861 eedagararq kmviaalesk laqaeeqleq esrerilsgk lvrraekrlk evvlqveeer
+     1921 rvadqlrdql eksnlrvkql krqleeaeee asraqsvrrr lqheledvte asesmnreln
+     1981 tlrnrlrrgp ltfttrtvrq vfrleegvas eeeveeaepg agpppepegp pvsqpq
+//
+

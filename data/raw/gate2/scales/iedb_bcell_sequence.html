@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B Cell - Sequence Input &mdash; Next-Generation (NG) IEDB Tools 0.1.0 documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/style.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/sphinx-design.5ea377869091fd0449014c60fc090103.min.css" type="text/css" />
+    <link rel="shortcut icon" href="../../_static/favicon.png"/>
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="../../_static/design-tabs.js"></script>
+        <script src="../../_static/js/mobile-nav.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex/" />
+    <link rel="search" title="Search" href="../../search/" />
+    <link rel="next" title="B Cell - Structure Input" href="../bcell_structure/" />
+    <link rel="prev" title="B Cell" href="../bcell/" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+            <a href="../../" class="icon icon-home"> Next-Generation (NG) IEDB Tools
+            <img src="../../_static/IEDB-white.png" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search/" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="../../overview/">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview/#design-philosophy">Design Philosophy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview/#notable-features">Notable Features</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../overview/#minimalistic-interface">Minimalistic Interface</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../overview/#integration-of-related-tools">Integration of Related Tools</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../overview/#pipelines">Pipelines</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview/#release-notes">Release Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../usage/">Getting Started</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#first-prediction">First Prediction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#sending-results-to-another-tool">Sending Results to Another Tool</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#input-sequence-formats">Input Sequence Formats</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#fasta">FASTA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#whitespace-separated">Whitespace-Separated</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#named-whitespace-separated">Named Whitespace-Separated</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#json">JSON</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#phosphorylated-residues">Phosphorylated Residues</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#prediction-parameters">Prediction Parameters</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#peptide-lengths">Peptide Lengths</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#mhc-alleles">MHC Alleles</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../usage/#allele-finder">Allele Finder</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#prediction-models">Prediction Models</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#running-a-prediction">Running a Prediction</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#returning-to-an-analysis">Returning to an Analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#warnings-and-errors">Warnings and Errors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#changing-parameters-after-a-prediction">Changing Parameters After a Prediction</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../usage/#tabular-results">Tabular Results</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#sorting">Sorting</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../usage/#sort-order-badges">Sort Order Badges</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#filtering">Filtering</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#table-states">Table States</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#show-hide-columns">Show/Hide Columns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../usage/#downloads">Downloads</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="../">Available Tools</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../bcell/">B Cell</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">B Cell - Sequence Input</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#results">Results</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../bcell_structure/">B Cell - Structure Input</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../bcell_structure/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../bcell_structure/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../bcell_structure/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../bcell_structure/#results">Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../tcell_group/">T Cell</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../tcell/">T cell class I</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../tcell/#binding-predictions">Binding Predictions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../tcell/#immunogenicity-predictions">Immunogenicity Predictions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../tcell/#processing-predictions">Processing Predictions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../tcell_ii/">T cell class II</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../tcell_ii/#binding-predictions">Binding Predictions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../tcell_ii/#immunogenicity-predictions">Immunogenicity Predictions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../tcell_ii/#processing-predictions">Processing Predictions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../axelf/">AXEL-F</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../axelf/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../axelf/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../axelf/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../axelf/#results">Results</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../phbr/">Patient Harmonic-mean Best Rank (PHBR)</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../phbr/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../phbr/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../phbr/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../phbr/#results">Results</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../pvc/">Peptide Variant Comparison</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../pvc/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pvc/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pvc/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pvc/#results">Results</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../population_coverage/">Population Coverage</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../population_coverage/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../population_coverage/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../population_coverage/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../population_coverage/#results">Results</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../rate/">RATE</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../rate/#methods">Methods</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../rate/#input-data">Input Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../rate/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../rate/#results">Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../cluster/">Cluster</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../cluster/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../cluster/#input-data">Input Data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../cluster/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../cluster/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../cluster/#tabular-results">Tabular Results</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../cluster/#cluster-visualization">Cluster Visualization</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../cluster/#interpreting-results">Interpreting Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../mpg/">Mutated Peptide Generator</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../mpg/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../mpg/#input-data">Input Data</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../mpg/#recommended-strip-unnecessary-annotations">Recommended: Strip Unnecessary Annotations</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../mpg/#recommended-decomposition-and-normalization">Recommended: Decomposition and Normalization</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../mpg/#recommended-snpeff-annotation">Recommended: SNPEff annotation</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../mpg/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../mpg/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../mpg/#tabular-results">Tabular Results</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../mpg/#interpreting-results">Interpreting Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../pepmatch/">PEPMatch</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../pepmatch/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepmatch/#input-data">Input Data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepmatch/#parameter-selection">Parameter Selection</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../pepmatch/#maximum-number-of-mismatches">Maximum number of mismatches</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepmatch/#proteome">Proteome</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepmatch/#include-all-matches-or-best-match-per-peptide">Include all matches or best match per peptide</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepmatch/#include-unmatched-peptides">Include unmatched peptides</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../pepmatch/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../pepmatch/#interpreting-results">Interpreting Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../pepx/">PepX</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../pepx/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepx/#input-data">Input Data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepx/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepx/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../pepx/#peptide-table-gene">Peptide Table (Gene)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepx/#peptide-gene-summary-table">Peptide Gene Summary Table</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepx/#peptide-table-transcript">Peptide Table (Transcript)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../pepx/#peptide-transcript-summary-table">Peptide Transcript Summary Table</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../pepsysco/">PepSySco</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../pepsysco/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepsysco/#input-data">Input Data</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepsysco/#parameter-selection">Parameter Selection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../pepsysco/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../pepsysco/#interpreting-scores">Interpreting Scores</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../conservancy/">Conservancy</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../conservancy/#methods">Methods</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../conservancy/#input-data">Input Data</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#epitope-sequences">Epitope sequences</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#protein-sequences">Protein sequences</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../conservancy/#parameter-selection">Parameter Selection</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#analysis-type">Analysis type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#identity-threshold">Identity Threshold (%)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#duplicate-handling">Duplicate handling</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../conservancy/#results">Results</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../conservancy/#interpreting-results">Interpreting Results</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../pipelines/">Pipelines</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../pipelines/#building-a-pipeline">Building a Pipeline</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#passing-filtered-results-to-downstream-tool">Passing Filtered Results to Downstream Tool</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../pipelines/#pipeline-map">Pipeline Map</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pipelines/#saving-sharing-pipelines">Saving/Sharing Pipelines</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#pipeline-steps-with-data-pipeline-id">Pipeline Steps with Data (<code class="docutils literal notranslate"><span class="pre">pipeline_id</span></code>)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#pipeline-steps-without-data-pipeline-spec-id">Pipeline Steps without Data (<code class="docutils literal notranslate"><span class="pre">pipeline_spec_id</span></code>)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../pipelines/#pipeline-lifecycle">Pipeline Lifecycle</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../pipelines/#example-pipelines">Example Pipelines</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#one-step-pipeline">One-Step Pipeline</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#two-step-pipeline">Two-Step Pipeline</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../pipelines/#three-step-pipeline">Three-Step Pipeline</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../api/">API Usage</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../api/workflow/">Typical Workflow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../api/endpoints/">Core Endpoints</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/endpoints/#pipeline-post-for-submitting-predictions"><code class="docutils literal notranslate"><span class="pre">/pipeline</span></code> <code class="docutils literal notranslate"><span class="pre">POST</span></code> for Submitting Predictions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../api/endpoints/#retrieve-all-possible-parameters-from-each-tool">Retrieve All Possible Parameters from Each Tool</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../api/endpoints/#usage-examples">Usage Examples</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/endpoints/#pipeline-get-for-retrieving-pipeline-details"><code class="docutils literal notranslate"><span class="pre">/pipeline</span></code> <code class="docutils literal notranslate"><span class="pre">GET</span></code> for Retrieving Pipeline Details</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/endpoints/#stage-get-for-retrieving-stage-information"><code class="docutils literal notranslate"><span class="pre">/stage</span></code> <code class="docutils literal notranslate"><span class="pre">GET</span></code> for Retrieving Stage Information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/endpoints/#results-get-for-retrieving-stage-results"><code class="docutils literal notranslate"><span class="pre">/results</span></code> <code class="docutils literal notranslate"><span class="pre">GET</span></code> for Retrieving Stage Results</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../api/swagger/">Swagger Documentation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../api/swagger/#usage">Usage</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../api/swagger/#request-with-parameters">Request with Parameters</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../troubleshooting/">Troubleshooting</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../troubleshooting/#why-does-my-prediction-consistently-fail">Why does my prediction consistently fail?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../troubleshooting/#what-are-the-input-size-limits">What are the input size limits?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../troubleshooting/#how-do-i-get-more-personalized-support">How do I get more personalized support?</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../privacy/">Privacy Notice</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#information-we-collect">Information We Collect</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#how-we-use-your-information">How We Use Your Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#information-sharing">Information Sharing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#your-choices">Your Choices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#security">Security</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#changes-to-this-privacy-notice">Changes to This Privacy Notice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../privacy/#contact-us">Contact Us</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+  <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+  <a href="../../">Next-Generation (NG) IEDB Tools Documentation</a>
+
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../" class="icon icon-home"></a></li>
+          <li class="breadcrumb-item"><a href="../">Available Tools</a></li>
+          <li class="breadcrumb-item"><a href="../bcell/">B Cell</a></li>
+      <li class="breadcrumb-item active">B Cell - Sequence Input</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="b-cell-sequence-input">
+<h1>B Cell - Sequence Input<a class="headerlink" href="#b-cell-sequence-input" title="Permalink to this heading"></a></h1>
+<p>The <a class="reference external" href="https://nextgen-tools.iedb.org/pipeline?tool=bcell_sequence">B Cell - Sequence Input</a> tool allows for the prediction of linear B-cell epitopes from protein sequences using several different methods. The tool includes <strong>BepiPred-3.0</strong>, which utilizes advanced protein language models, alongside several classical scale-based methods.</p>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Permalink to this heading"></a></h2>
+<section id="ml-based-method">
+<h3>ML-based method<a class="headerlink" href="#ml-based-method" title="Permalink to this heading"></a></h3>
+<p>BepiPred-3.0 is currently the only ML-based method available.</p>
+<ul class="simple">
+<li><p><strong>Bepipred Linear Epitope Prediction 3.0</strong></p>
+<ul>
+<li><p><em>Epitope probability from neural network; higher scores = more likely epitope.</em></p></li>
+<li><p>The BepiPred-3.0 server predicts both linear and discontinuous B-cell epitopes from protein sequence. It uses neural networks trained on protein language embeddings of epitope and non-epitope amino acids from crystal structures. The method leverages the <strong>ESM-2</strong> protein language model (650M parameter version, <code class="docutils literal notranslate"><span class="pre">esm2_t33_650M_UR50D</span></code>) to generate numerical embeddings. These embeddings capture semantic and evolutionary information for each amino acid; the downstream neural network predicts epitope probability. A sequential smoothing (rolling mean) can be optionally used.<br />
+<a class="reference external" href="https://onlinelibrary.wiley.com/doi/10.1002/pro.4497">[DOI: 10.1002/pro.4497]</a></p></li>
+</ul>
+</li>
+</ul>
+</section>
+<hr class="docutils" />
+<section id="scale-based-methods">
+<h3>Scale-based methods<a class="headerlink" href="#scale-based-methods" title="Permalink to this heading"></a></h3>
+<p>Parameters such as hydrophilicity, flexibility, accessibility, turns, exposed surface, and polarity of polypeptide chains have been correlated with the location of continuous epitopes. All prediction calculations are based on scales for each of the 20 amino acids. Each scale consists of 20 values assigned to each amino acid residue based on their relative propensity to possess the property described by the scale.</p>
+<p>The general method for a given residue <em>i</em> is to compute the score using amino acids in an interval of chosen length centered around residue <em>i</em>. For a window size <em>n</em>, the <em>i</em> − (<em>n</em>−1)/2 neighboring residues on each side of residue <em>i</em> are used. Unless specified, the score for residue <em>i</em> is the average of the scale values for these amino acids. In general, a window size of 5 to 7 is appropriate for finding potentially antigenic regions.</p>
+<ul class="simple">
+<li><p><strong>Chou &amp; Fasman Beta-Turn Prediction</strong></p>
+<ul>
+<li><p><em>Beta-turn propensity scale; higher scores = more turn likelihood. Turns are often found in epitope regions.</em></p></li>
+<li><p>The rationale for predicting turns to predict antibody epitopes is based on <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/7688347/">Pellequer et al., Immunology Letters, 36 (1993) 83-99</a>. The Chou and Fasman scale is commonly used to predict beta turns.</p></li>
+<li><p><strong>Reference:</strong> Chou PY, Fasman GD. 1978. Prediction of the secondary structure of proteins from their amino acid sequence. Adv Enzymol Relat Areas Mol Biol 47:45-148. <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/364941/">[PMID: 364941]</a></p></li>
+<li><p><strong>Scale:</strong> Amino acid propensity values for Chou &amp; Fasman beta-turn scale.</p></li>
+</ul>
+</li>
+</ul>
+<div class="wy-table-responsive docutils">
+<table class="colwidths-auto docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>A</p></th>
+<th class="head"><p>C</p></th>
+<th class="head"><p>D</p></th>
+<th class="head"><p>E</p></th>
+<th class="head"><p>F</p></th>
+<th class="head"><p>G</p></th>
+<th class="head"><p>H</p></th>
+<th class="head"><p>I</p></th>
+<th class="head"><p>K</p></th>
+<th class="head"><p>L</p></th>
+<th class="head"><p>M</p></th>
+<th class="head"><p>N</p></th>
+<th class="head"><p>P</p></th>
+<th class="head"><p>Q</p></th>
+<th class="head"><p>R</p></th>
+<th class="head"><p>S</p></th>
+<th class="head"><p>T</p></th>
+<th class="head"><p>V</p></th>
+<th class="head"><p>W</p></th>
+<th class="head"><p>Y</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0.66</p></td>
+<td><p>1.19</p></td>
+<td><p>1.46</p></td>
+<td><p>0.74</p></td>
+<td><p>0.6</p></td>
+<td><p>1.56</p></td>
+<td><p>0.95</p></td>
+<td><p>0.47</p></td>
+<td><p>1.01</p></td>
+<td><p>0.59</p></td>
+<td><p>0.6</p></td>
+<td><p>1.56</p></td>
+<td><p>1.52</p></td>
+<td><p>0.98</p></td>
+<td><p>0.95</p></td>
+<td><p>1.43</p></td>
+<td><p>0.96</p></td>
+<td><p>0.5</p></td>
+<td><p>0.96</p></td>
+<td><p>1.14</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr class="docutils" />
+<ul class="simple">
+<li><p><strong>Emini Surface Accessibility Prediction</strong></p>
+<ul>
+<li><p><em>Surface accessibility; higher scores = more likely surface-exposed. S<sub>n</sub> &gt; 1.0 for hexapeptide indicates increased surface probability.</em></p></li>
+<li><p>The calculation uses a surface accessibility scale as a product (not a sum) within the window. The accessibility profile is obtained using the formula <em>S</em><sub>n</sub> = (<em>n</em>+4+<em>i</em>)(0.37)<sup>−6</sup>, where <em>S</em><sub>n</sub> is the surface probability and <em>i</em> varies from 1 to 6. A hexapeptide with <em>S</em><sub>n</sub> &gt; 1.0 indicates increased probability of being found on the surface.</p></li>
+<li><p><strong>Reference:</strong> Emini EA, Hughes JV, Perlow DS, Boger J. 1985. Induction of hepatitis A virus-neutralizing antibody by a virus-specific synthetic peptide. J Virol 55:836-839. <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/2991600/">[PMID: 2991600]</a></p></li>
+<li><p><strong>Scale:</strong> Amino acid propensity values for Emini surface accessibility.</p></li>
+</ul>
+</li>
+</ul>
+<div class="wy-table-responsive docutils">
+<table class="colwidths-auto docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>A</p></th>
+<th class="head"><p>C</p></th>
+<th class="head"><p>D</p></th>
+<th class="head"><p>E</p></th>
+<th class="head"><p>F</p></th>
+<th class="head"><p>G</p></th>
+<th class="head"><p>H</p></th>
+<th class="head"><p>I</p></th>
+<th class="head"><p>K</p></th>
+<th class="head"><p>L</p></th>
+<th class="head"><p>M</p></th>
+<th class="head"><p>N</p></th>
+<th class="head"><p>P</p></th>
+<th class="head"><p>Q</p></th>
+<th class="head"><p>R</p></th>
+<th class="head"><p>S</p></th>
+<th class="head"><p>T</p></th>
+<th class="head"><p>V</p></th>
+<th class="head"><p>W</p></th>
+<th class="head"><p>Y</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>0.49</p></td>
+<td><p>0.26</p></td>
+<td><p>0.81</p></td>
+<td><p>0.84</p></td>
+<td><p>0.42</p></td>
+<td><p>0.48</p></td>
+<td><p>0.66</p></td>
+<td><p>0.34</p></td>
+<td><p>0.97</p></td>
+<td><p>0.4</p></td>
+<td><p>0.48</p></td>
+<td><p>0.78</p></td>
+<td><p>0.75</p></td>
+<td><p>0.84</p></td>
+<td><p>0.95</p></td>
+<td><p>0.65</p></td>
+<td><p>0.7</p></td>
+<td><p>0.36</p></td>
+<td><p>0.51</p></td>
+<td><p>0.76</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr class="docutils" />
+<ul class="simple">
+<li><p><strong>Karplus &amp; Schulz Flexibility Prediction</strong></p>
+<ul>
+<li><p><em>Flexibility (B-factor mobility); higher scores = more flexible regions, often antigenic.</em></p></li>
+<li><p>A flexibility scale was constructed from temperature B factors of the α-carbons of 31 proteins of known structure. The calculation is similar to the classical method. The center is the first amino acid of the six-amino-acid window; three scales describe flexibility instead of one.</p></li>
+<li><p><strong>Reference:</strong> Karplus PA, Schulz GE. 1985. Prediction of chain flexibility in proteins. Naturwissenschaften 72:212-213. <a class="reference external" href="https://link.springer.com/article/10.1007/BF00495374">[Naturwissenschaften]</a></p></li>
+</ul>
+</li>
+</ul>
+<hr class="docutils" />
+<ul class="simple">
+<li><p><strong>Kolaskar &amp; Tongaonkar Antigenicity</strong></p>
+<ul>
+<li><p><em>Semi-empirical antigenicity (~75% accuracy); higher scores = higher predicted antigenicity.</em></p></li>
+<li><p>A semi-empirical method using physicochemical properties and frequencies in known segmental epitopes. Application to many proteins has shown ~75% accuracy for predicting antigenic determinants.</p></li>
+<li><p><strong>Reference:</strong> Kolaskar AS, Tongaonkar PC. 1990. A semi-empirical method for prediction of antigenic determinants on protein antigens. FEBS Lett 276:172-174. <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/1702393/">[PMID: 1702393]</a></p></li>
+<li><p><strong>Scale:</strong> Amino acid propensity values for Kolaskar &amp; Tongaonkar antigenicity.</p></li>
+</ul>
+</li>
+</ul>
+<div class="wy-table-responsive docutils">
+<table class="colwidths-auto docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>A</p></th>
+<th class="head"><p>C</p></th>
+<th class="head"><p>D</p></th>
+<th class="head"><p>E</p></th>
+<th class="head"><p>F</p></th>
+<th class="head"><p>G</p></th>
+<th class="head"><p>H</p></th>
+<th class="head"><p>I</p></th>
+<th class="head"><p>K</p></th>
+<th class="head"><p>L</p></th>
+<th class="head"><p>M</p></th>
+<th class="head"><p>N</p></th>
+<th class="head"><p>P</p></th>
+<th class="head"><p>Q</p></th>
+<th class="head"><p>R</p></th>
+<th class="head"><p>S</p></th>
+<th class="head"><p>T</p></th>
+<th class="head"><p>V</p></th>
+<th class="head"><p>W</p></th>
+<th class="head"><p>Y</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1.064</p></td>
+<td><p>1.412</p></td>
+<td><p>0.866</p></td>
+<td><p>0.851</p></td>
+<td><p>1.091</p></td>
+<td><p>0.874</p></td>
+<td><p>1.105</p></td>
+<td><p>1.152</p></td>
+<td><p>0.93</p></td>
+<td><p>1.25</p></td>
+<td><p>0.826</p></td>
+<td><p>0.776</p></td>
+<td><p>1.064</p></td>
+<td><p>1.015</p></td>
+<td><p>0.873</p></td>
+<td><p>1.012</p></td>
+<td><p>0.909</p></td>
+<td><p>1.383</p></td>
+<td><p>0.893</p></td>
+<td><p>1.161</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr class="docutils" />
+<ul class="simple">
+<li><p><strong>Parker Hydrophilicity Prediction</strong></p>
+<ul>
+<li><p><em>Hydrophilicity from HPLC retention; higher scores = more hydrophilic, surface-exposed, and antigenic.</em></p></li>
+<li><p>A hydrophilicity scale based on peptide retention times during HPLC on a reversed-phase column. A window of seven residues is used. The mean of the seven values is assigned to the fourth residue (<em>i</em>+3) in the segment.</p></li>
+<li><p><strong>Reference:</strong> Parker JM, Guo D, Hodges RS. 1986. New hydrophilicity scale derived from high-performance liquid chromatography peptide retention data: correlation of predicted surface residues with antigenicity and X-ray-derived accessible sites. Biochemistry 25:5425-5432. <a class="reference external" href="https://pubmed.ncbi.nlm.nih.gov/2430611/">[PMID: 2430611]</a></p></li>
+<li><p><strong>Scale:</strong> Amino acid propensity values for Parker hydrophilicity.</p></li>
+</ul>
+</li>
+</ul>
+<div class="wy-table-responsive docutils">
+<table class="colwidths-auto docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>A</p></th>
+<th class="head"><p>C</p></th>
+<th class="head"><p>D</p></th>
+<th class="head"><p>E</p></th>
+<th class="head"><p>F</p></th>
+<th class="head"><p>G</p></th>
+<th class="head"><p>H</p></th>
+<th class="head"><p>I</p></th>
+<th class="head"><p>K</p></th>
+<th class="head"><p>L</p></th>
+<th class="head"><p>M</p></th>
+<th class="head"><p>N</p></th>
+<th class="head"><p>P</p></th>
+<th class="head"><p>Q</p></th>
+<th class="head"><p>R</p></th>
+<th class="head"><p>S</p></th>
+<th class="head"><p>T</p></th>
+<th class="head"><p>V</p></th>
+<th class="head"><p>W</p></th>
+<th class="head"><p>Y</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>2.1</p></td>
+<td><p>1.4</p></td>
+<td><p>10.0</p></td>
+<td><p>7.8</p></td>
+<td><p>−9.2</p></td>
+<td><p>5.7</p></td>
+<td><p>2.1</p></td>
+<td><p>−8.0</p></td>
+<td><p>5.7</p></td>
+<td><p>−9.2</p></td>
+<td><p>−4.2</p></td>
+<td><p>7.0</p></td>
+<td><p>2.1</p></td>
+<td><p>6.0</p></td>
+<td><p>4.2</p></td>
+<td><p>6.5</p></td>
+<td><p>5.2</p></td>
+<td><p>−3.7</p></td>
+<td><p>−10.0</p></td>
+<td><p>−1.9</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="input-data">
+<h2>Input Data<a class="headerlink" href="#input-data" title="Permalink to this heading"></a></h2>
+<p><img alt="B-Cell Sequence Input" src="../../_images/bcell-sequence-input.png" /></p>
+<ul class="simple">
+<li><p><strong>Sequence Text</strong>: Enter protein sequences directly into the input field. This supports:</p>
+<ul>
+<li><p><strong>FASTA Format</strong>: Standard text-based format (e.g., <code class="docutils literal notranslate"><span class="pre">&gt;header\nSEQUENCE</span></code>).</p></li>
+<li><p><strong>Plain Text</strong>: Raw amino acid sequences (e.g., <code class="docutils literal notranslate"><span class="pre">MKAIL...</span></code>).
+*   <strong>UniProt IDs</strong>: To use a UniProt ID:</p></li>
+<li><p>Check the <strong>UniProt ID</strong> box.</p></li>
+<li><p>Enter the accession ID (e.g., <code class="docutils literal notranslate"><span class="pre">P02185</span></code>) to automatically retrieve the sequence.</p></li>
+</ul>
+</li>
+</ul>
+<div class="admonition-note admonition">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>Due to the scales for each of the 20 amino acids, the tool does not accept ambiguity codes such as X, B, Z, and J.</p></li>
+<li><p>File uploading is currently not supported in the UI.</p></li>
+</ul>
+</div>
+</section>
+<section id="parameter-selection">
+<h2>Parameter Selection<a class="headerlink" href="#parameter-selection" title="Permalink to this heading"></a></h2>
+<section id="method-selection">
+<h3>Method Selection<a class="headerlink" href="#method-selection" title="Permalink to this heading"></a></h3>
+<p>Select the desired prediction method from the dropdown menu. <strong>Bepipred Linear Epitope Prediction 3.0</strong> is the latest method.</p>
+</section>
+<section id="method-specific-parameters">
+<h3>Method-Specific Parameters<a class="headerlink" href="#method-specific-parameters" title="Permalink to this heading"></a></h3>
+<ul>
+<li><p><strong>Bepipred 3.0</strong>:
+<img alt="Bepipred 3.0 Parameters" src="../../_images/bcell-sequence-bepipred3-parameters.png" /></p>
+<ul class="simple">
+<li><p><strong>Window Size</strong>: The number of amino acids considered in the sliding window.</p></li>
+<li><p><strong>Prediction Scoring</strong>:</p>
+<ul>
+<li><p><strong>Majority Vote</strong>: Uses an ensemble of models to vote on the prediction.</p></li>
+<li><p><strong>Variable Threshold</strong>: Uses a specific threshold value for prediction.</p></li>
+</ul>
+</li>
+<li><p><strong>Include sequence length in ESM encodings</strong>: Adds sequence length as a feature to the ESM-2 embeddings (equivalent to <code class="docutils literal notranslate"><span class="pre">-add_seq_len</span></code> in CLI).</p></li>
+<li><p><strong>Threshold</strong>: (If Variable Threshold is selected) Adjust the sensitivity/specificity of the prediction. Higher thresholds result in fewer but more confident predictions.</p>
+<ul>
+<li><p>Default: 0.1512 (Corresponds to specificity &gt; 0.85)</p></li>
+</ul>
+</li>
+</ul>
+<!-- *   **Top Epitope Percentage Cutoff**: Specify a percentage cutoff for B-cell epitope predictions.
+    *   Options: 20% (Higher confidence), 50% (Moderate confidence), 70% (Lower confidence) -->
+<!-- *   **Smoothing**: Apply a rolling mean to smooth the prediction scores across adjacent residues. This helps identify contiguous stretches of high-scoring residues, which are more likely to correspond to linear epitopes than isolated high scores.
+    *   Default: No (Window size 9 if enabled) -->
+</li>
+<li><p><strong>scale-based methods (Chou-Fasman, Emini, Karplus &amp; Schulz, Kolaskar-Tongaonkar, Parker)</strong>:</p>
+<ul class="simple">
+<li><p><strong>Window Size</strong>: The number of amino acids considered in the sliding window.</p>
+<ul>
+<li><p>Default: 7 (except Emini which defaults to 6)</p></li>
+</ul>
+</li>
+<li><p><strong>Center Position</strong>: (Implicit in window size) The score is assigned to the central residue of the window.</p></li>
+</ul>
+</li>
+</ul>
+<section id="window-size-defaults-and-ranges">
+<h4>Window Size Defaults and Ranges<a class="headerlink" href="#window-size-defaults-and-ranges" title="Permalink to this heading"></a></h4>
+<table border="1" class="docutils">
+<thead>
+<tr>
+<th>Method</th>
+<th>Default window size</th>
+<th>Window size range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Emini</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Parker</td>
+<td>7</td>
+<td>1-25</td>
+</tr>
+<tr>
+<td>Karplus &amp; Schulz</td>
+<td>7</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Kolaskar &amp; Tongaonkar</td>
+<td>7</td>
+<td>1-25</td>
+</tr>
+<tr>
+<td>Chou &amp; Fasman</td>
+<td>7</td>
+<td>1-25</td>
+</tr>
+<tr>
+<td>BepiPred-3.0</td>
+<td>9</td>
+<td>1-50</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+<section id="results">
+<h2>Results<a class="headerlink" href="#results" title="Permalink to this heading"></a></h2>
+<section id="tabular-results">
+<h3>Tabular Results<a class="headerlink" href="#tabular-results" title="Permalink to this heading"></a></h3>
+<p>The following tables are available:</p>
+<ul class="simple">
+<li><p><strong>Residue Table</strong>: A detailed view of scores for each individual residue (center position of the window) in the sequence. Columns can be shown or hidden via “Display Columns”. Columns are grouped by method to mirror the Display Columns dialog.</p></li>
+</ul>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Core</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>seq #</strong>: Index of the input sequence among all input sequences.</p></li>
+<li><p class="sd-card-text"><strong>position</strong>: Position of the amino acid residue within the input sequence (1-based index).</p></li>
+<li><p class="sd-card-text"><strong>residue</strong>: Single-letter amino acid code at the specified position.</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Bcell_sequence (scores and residue relative ranks per method)</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<p class="sd-card-text"><strong>BepiPred-3.0</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>bepipred score</strong>: Epitope probability from neural network. Higher scores = more likely epitope.</p></li>
+<li><p class="sd-card-text"><strong>bepipred residue relative rank</strong>: BepiPred relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+<p class="sd-card-text"><strong>Chou &amp; Fasman</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>chou &amp; fasman score</strong>: Beta-turn propensity. Turns often in epitope regions; higher = more turn likelihood.</p></li>
+<li><p class="sd-card-text"><strong>chou &amp; fasman residue relative rank</strong>: Chou &amp; Fasman relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+<p class="sd-card-text"><strong>Emini</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>emini score</strong>: Surface accessibility (product-based, sliding window). Higher = more surface-exposed.</p></li>
+<li><p class="sd-card-text"><strong>emini residue relative rank</strong>: Emini relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+<p class="sd-card-text"><strong>Karplus &amp; Schulz</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>karplus &amp; schulz score</strong>: Flexibility from B-factor mobility. Higher = more flexible, often antigenic.</p></li>
+<li><p class="sd-card-text"><strong>karplus &amp; schulz residue relative rank</strong>: Karplus &amp; Schulz relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+<p class="sd-card-text"><strong>Kolaskar &amp; Tongaonkar</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>kolaskar &amp; tongaonkar score</strong>: Semi-empirical antigenicity (~75% accuracy). Higher = higher antigenicity.</p></li>
+<li><p class="sd-card-text"><strong>kolaskar &amp; tongaonkar residue relative rank</strong>: Kolaskar &amp; Tongaonkar relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+<p class="sd-card-text"><strong>Parker</strong></p>
+<ul class="simple">
+<li><p class="sd-card-text"><strong>parker score</strong>: Hydrophilicity from HPLC retention. Higher = more hydrophilic, surface-exposed.</p></li>
+<li><p class="sd-card-text"><strong>parker residue relative rank</strong>: Parker relative rank of particular residue compared to all residues of the input sequence.</p></li>
+</ul>
+</div>
+</details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Assignments (binary classification: epitope (E) or non-epitope (n) at selected thresholds)</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>bepipred assignment</strong></p></li>
+<li><p class="sd-card-text"><strong>chou &amp; fasman assignment</strong></p></li>
+<li><p class="sd-card-text"><strong>emini assignment</strong></p></li>
+<li><p class="sd-card-text"><strong>karplus &amp; schulz assignment</strong></p></li>
+<li><p class="sd-card-text"><strong>kolaskar &amp; tongaonkar assignment</strong></p></li>
+<li><p class="sd-card-text"><strong>parker assignment</strong></p></li>
+</ul>
+</div>
+</details><ul class="simple">
+<li><p><strong>Linear Epitope Table</strong>: Summarizes contiguous stretches of predicted epitopes.</p></li>
+</ul>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Linear Epitope Table columns</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Start</strong>: The starting position of the predicted epitope.</p></li>
+<li><p class="sd-card-text"><strong>End</strong>: The ending position of the predicted epitope.</p></li>
+<li><p class="sd-card-text"><strong>Peptide</strong>: The amino acid sequence of the predicted epitope.</p></li>
+<li><p class="sd-card-text"><strong>Length</strong>: The length of the predicted epitope.</p></li>
+<li><p class="sd-card-text"><strong>Method</strong>: (When multiple methods are run) The prediction method that produced the epitope.</p></li>
+<li><p class="sd-card-text"><strong>Average Score</strong>: The average score across the residues in the predicted epitope region for the method that predicted it.</p></li>
+</ul>
+</div>
+</details><div class="admonition-note admonition">
+<p class="admonition-title">Note</p>
+<p>Only regions with at least 5 consecutive epitope residues are shown in the linear epitope table.</p>
+</div>
+<ul class="simple">
+<li><p><strong>Sequence Table</strong>: One row per input sequence with aggregate statistics (e.g., sequence length, number of predicted epitopes). Available columns depend on the selected methods; use the app’s Display Columns to show or hide metrics.</p></li>
+</ul>
+</section>
+<section id="bcell-sequence-plots">
+<h3>Bcell Sequence Plots<a class="headerlink" href="#bcell-sequence-plots" title="Permalink to this heading"></a></h3>
+<p>Score profiles along the sequence; each method has its own plot.</p>
+<p><em>Example: Chou &amp; Fasman prediction plot</em></p>
+<p><img alt="Chou &amp; Fasman prediction plot example" src="../../_images/bcell-sequence-plot-example.png" /></p>
+<p><strong>Axes:</strong> X-axis = residue position; Y-axis = score averaged in the specified window for each residue.</p>
+<p><strong>Elements:</strong> Score line; red threshold line; green shading (positive prediction); pink shading (negative prediction).</p>
+</section>
+<section id="interpreting-scores">
+<h3>Interpreting Scores<a class="headerlink" href="#interpreting-scores" title="Permalink to this heading"></a></h3>
+<p>For all methods, <strong>higher scores indicate regions more likely to be epitopes</strong> (or epitope-correlated properties). BepiPred-3.0 and Kolaskar &amp; Tongaonkar directly predict epitope likelihood or antigenicity; Chou &amp; Fasman, Emini, Karplus &amp; Schulz, and Parker predict structural or physicochemical properties (beta-turns, surface accessibility, flexibility, hydrophilicity) that correlate with epitope location.</p>
+<div class="admonition-note admonition">
+<p class="admonition-title">Note</p>
+<p>The scale-based methods do not predict epitopes per se; they guide researchers to regions worth further exploration.</p>
+</div>
+<div class="sd-tab-set docutils">
+<input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
+<label class="sd-tab-label" for="sd-tab-item-0">
+Table</label><div class="sd-tab-content docutils">
+<p>The <strong>Residue Table</strong> displays per-residue scores and assignments.</p>
+<ul class="simple">
+<li><p><strong>Score columns</strong> (e.g., <code class="docutils literal notranslate"><span class="pre">bepipred</span> <span class="pre">score</span></code>, <code class="docutils literal notranslate"><span class="pre">chou</span> <span class="pre">&amp;</span> <span class="pre">fasman</span> <span class="pre">score</span></code>): Use these with percentile ranks to compare residues.</p></li>
+<li><p><strong>Assignment columns</strong> (E or n): Epitope vs non-epitope at the selected threshold.</p></li>
+</ul>
+<p><strong>Interpretation:</strong> Higher scores correspond to residues more likely to be part of an epitope.</p>
+</div>
+<input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
+<label class="sd-tab-label" for="sd-tab-item-1">
+Graph</label><div class="sd-tab-content docutils">
+<p>The <strong>Bcell Sequence Plots</strong> tab shows score profiles along the sequence.</p>
+<p><em>Example: Chou &amp; Fasman prediction plot</em></p>
+<p><img alt="Chou &amp; Fasman prediction plot example" src="../../_images/bcell-sequence-plot-example.png" /></p>
+<p>See <strong>Bcell Sequence Plots</strong> above for axes and elements (score line, threshold, green/pink shading). Higher peaks indicate stronger propensity; use the plot to identify contiguous high-scoring regions that may warrant further investigation.</p>
+</div>
+</div>
+<section id="per-method-details">
+<h4>Per-method details<a class="headerlink" href="#per-method-details" title="Permalink to this heading"></a></h4>
+<section id="bepipred-3-0">
+<h5>BepiPred-3.0<a class="headerlink" href="#bepipred-3-0" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = greater likelihood of epitope.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Epitope probability (0.0–1.0) from the FFNN trained on ESM-2 embeddings (<code class="docutils literal notranslate"><span class="pre">esm2_t33_650M_UR50D</span></code>).</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> Default 0.1512 (specificity &gt; 0.85). Adjust to trade sensitivity for specificity. Optimized for MCC on validation data.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="chou-fasman">
+<h5>Chou &amp; Fasman<a class="headerlink" href="#chou-fasman" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = greater turn propensity. Beta turns are often found in antigenic regions (Pellequer et al.).</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Beta-turn propensity scale.</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> No fixed threshold; use relative peaks.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="emini">
+<h5>Emini<a class="headerlink" href="#emini" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = more likely surface-exposed.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Surface accessibility (product-based, 6-residue window).</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> S<sub>n</sub> &gt; 1.0 for hexapeptide indicates increased surface probability.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="karplus-schulz">
+<h5>Karplus &amp; Schulz<a class="headerlink" href="#karplus-schulz" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = more flexible regions, often antigenic.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Flexibility (B-factor–based mobility; 6-residue window, three scales).</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> No fixed threshold.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="kolaskar-tongaonkar">
+<h5>Kolaskar &amp; Tongaonkar<a class="headerlink" href="#kolaskar-tongaonkar" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = higher predicted antigenicity. Based on physicochemical properties and frequencies in known epitopes.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Semi-empirical antigenicity (~75% accuracy).</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> No fixed threshold.</p></li>
+</ul>
+</div>
+</details></section>
+<section id="parker">
+<h5>Parker<a class="headerlink" href="#parker" title="Permalink to this heading"></a></h5>
+<p><strong>Interpretation:</strong> Higher scores = more hydrophilic, more likely surface-exposed and antigenic.</p>
+<details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
+<summary class="sd-summary-title sd-card-header">
+<span class="sd-summary-text">Score and threshold details</span><span class="sd-summary-state-marker sd-summary-chevron-right"><svg version="1.1" width="1.5em" height="1.5em" class="sd-octicon sd-octicon-chevron-right" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"></path></svg></span></summary><div class="sd-summary-content sd-card-body docutils">
+<ul class="simple">
+<li><p class="sd-card-text"><strong>Score:</strong> Hydrophilicity (HPLC retention times; 7-residue window, score on 4th residue).</p></li>
+<li><p class="sd-card-text"><strong>Threshold:</strong> No fixed threshold.</p></li>
+</ul>
+</div>
+</details></section>
+</section>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../bcell/" class="btn btn-neutral float-left" title="B Cell" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../bcell_structure/" class="btn btn-neutral float-right" title="B Cell - Structure Input" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+<jinja2.runtime.BlockReference object at 0x7f61475aee80>
+© 2005-2026 | <a href="https://nextgen-tools.iedb.org" target="_blank">NG IEDB Tools Home</a> | <a href="https://discuss.iedb.org" target="_blank">Discuss</a>
+
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

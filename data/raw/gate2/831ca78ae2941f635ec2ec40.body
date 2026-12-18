@@ -1,0 +1,266 @@
+LOCUS       NP_004985                707 aa            linear   PRI 04-JUN-2026
+DEFINITION  matrix metalloproteinase-9 preproprotein [Homo sapiens].
+ACCESSION   NP_004985
+VERSION     NP_004985.2
+DBSOURCE    REFSEQ: accession NM_004994.3
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 707)
+  AUTHORS   Khan,S., Khan,N.U., Khan,Y., Shehzad,I., Alanzi,A.R. and Chen,T.
+  TITLE     Preliminary investigation of MMP8 (rs11225395) and MMP9 (rs3787268)
+            polymorphisms association with breast cancer risk in pashtun women
+            of Pakistan
+  JOURNAL   Mol Biol Rep 51 (1), 1034 (2024)
+   PUBMED   39361067
+  REMARK    GeneRIF: Preliminary investigation of MMP8 (rs11225395) and MMP9
+            (rs3787268) polymorphisms association with breast cancer risk in
+            pashtun women of Pakistan.
+REFERENCE   2  (residues 1 to 707)
+  AUTHORS   Riguetto,C.M., Barbosa,E.B., Atihe,C.C., Reis,F., Alves,M. and
+            Zantut-Wittmann,D.E.
+  TITLE     Interaction of MMP-9 in the active phase of Graves' disease with
+            and without ophthalmopathy
+  JOURNAL   Am J Physiol Endocrinol Metab 327 (4), E577-E584 (2024)
+   PUBMED   39259164
+  REMARK    GeneRIF: Interaction of MMP-9 in the active phase of Graves'
+            disease with and without ophthalmopathy.
+REFERENCE   3  (residues 1 to 707)
+  AUTHORS   Xue,R., Fan,Z. and An,Y.
+  TITLE     Knockdown of PRDX2 Inhibits the Proliferation, Growth, Migration,
+            Invasion, and MMP9 Activity of Ewing's Sarcoma Cells Cultured In
+            Vitro
+  JOURNAL   Cancer Rep (Hoboken) 7 (9), e2122 (2024)
+   PUBMED   39234629
+  REMARK    GeneRIF: Knockdown of PRDX2 Inhibits the Proliferation, Growth,
+            Migration, Invasion, and MMP9 Activity of Ewing's Sarcoma Cells
+            Cultured In Vitro.
+REFERENCE   4  (residues 1 to 707)
+  AUTHORS   Chiu,K.L., He,J.L., Chen,G.L., Shen,T.C., Chen,L.H., Chen,J.C.,
+            Tsai,C.W., Chang,W.S., Hsia,T.C. and Bau,D.T.
+  TITLE     Impacts of Matrix Metalloproteinase-9 Promoter Genotypes on Asthma
+            Risk
+  JOURNAL   In Vivo 38 (5), 2144-2151 (2024)
+   PUBMED   39187355
+  REMARK    GeneRIF: Impacts of Matrix Metalloproteinase-9 Promoter Genotypes
+            on Asthma Risk.
+REFERENCE   5  (residues 1 to 707)
+  AUTHORS   Ishibashi,R., Itani,M., Kawashima,A., Arakawa,Y. and Aoki,T.
+  TITLE     JNK2-MMP-9 axis facilitates the progression of intracranial
+            aneurysms
+  JOURNAL   Sci Rep 14 (1), 19458 (2024)
+   PUBMED   39169203
+  REMARK    GeneRIF: JNK2-MMP-9 axis facilitates the progression of
+            intracranial aneurysms.
+            Erratum:[Sci Rep. 2025 Sep 18;15(1):32593. doi:
+            10.1038/s41598-025-17846-w. PMID: 40968147]
+REFERENCE   6  (residues 1 to 707)
+  AUTHORS   Triebel,S., Blaser,J., Reinke,H. and Tschesche,H.
+  TITLE     A 25 kDa alpha 2-microglobulin-related protein is a component of
+            the 125 kDa form of human gelatinase
+  JOURNAL   FEBS Lett 314 (3), 386-388 (1992)
+   PUBMED   1281792
+REFERENCE   7  (residues 1 to 707)
+  AUTHORS   Okada,Y., Gonoji,Y., Naka,K., Tomita,K., Nakanishi,I., Iwata,K.,
+            Yamashita,K. and Hayakawa,T.
+  TITLE     Matrix metalloproteinase 9 (92-kDa gelatinase/type IV collagenase)
+            from HT 1080 human fibrosarcoma cells. Purification and activation
+            of the precursor and enzymic properties
+  JOURNAL   J Biol Chem 267 (30), 21712-21719 (1992)
+   PUBMED   1400481
+REFERENCE   8  (residues 1 to 707)
+  AUTHORS   Ogata,Y., Enghild,J.J. and Nagase,H.
+  TITLE     Matrix metalloproteinase 3 (stromelysin) activates the precursor
+            for the human matrix metalloproteinase 9
+  JOURNAL   J Biol Chem 267 (6), 3581-3584 (1992)
+   PUBMED   1371271
+REFERENCE   9  (residues 1 to 707)
+  AUTHORS   Tschesche,H., Knauper,V., Kramer,S., Michaelis,J., Oberhoff,R. and
+            Reinke,H.
+  TITLE     Latent collagenase and gelatinase from human neutrophils and their
+            activation
+  JOURNAL   Matrix Suppl 1, 245-255 (1992)
+   PUBMED   1480034
+REFERENCE   10 (residues 1 to 707)
+  AUTHORS   Masure,S., Proost,P., Van Damme,J. and Opdenakker,G.
+  TITLE     Purification and identification of 91-kDa neutrophil gelatinase.
+            Release by the activating peptide interleukin-8
+  JOURNAL   Eur J Biochem 198 (2), 391-398 (1991)
+   PUBMED   1645657
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from J05070.1, CN288579.1,
+            AW468235.1 and BC006093.1.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            On Sep 8, 2005 this sequence version replaced NP_004985.1.
+            
+            Summary: Proteins of the matrix metalloproteinase (MMP) family are
+            involved in the breakdown of extracellular matrix in normal
+            physiological processes, such as embryonic development,
+            reproduction, and tissue remodeling, as well as in disease
+            processes, such as arthritis and metastasis. Most MMP's are
+            secreted as inactive proproteins which are activated when cleaved
+            by extracellular proteinases. The enzyme encoded by this gene
+            degrades type IV and V collagens. Studies in rhesus monkeys suggest
+            that the enzyme is involved in IL-8-induced mobilization of
+            hematopoietic progenitor cells from bone marrow, and murine studies
+            suggest a role in tumor-associated tissue remodeling. [provided by
+            RefSeq, Jul 2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: J05070.1, BC006093.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000372330.3/ ENSP00000361405.3
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..707
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="20"
+                     /map="20q13.12"
+     Protein         1..707
+                     /product="matrix metalloproteinase-9 preproprotein"
+                     /EC_number="3.4.24.35"
+                     /note="type V collagenase; matrix metalloproteinase 9
+                     (gelatinase B, 92kDa gelatinase, 92kDa type IV
+                     collagenase); macrophage gelatinase; matrix
+                     metallopeptidase 9 (gelatinase B, 92kDa gelatinase, 92kDa
+                     type IV collagenase)"
+                     /calculated_mol_wt=76371
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2106
+     proprotein      20..707
+                     /product="matrix metalloproteinase-9 proprotein"
+                     /calculated_mol_wt=76371
+     Site            38
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (P14780.3)"
+     Site            59..60
+                     /site_type="cleavage"
+                     /note="Cleavage, by MMP3.
+                     /evidence=ECO:0000269|PubMed:1371271; propagated from
+                     UniProtKB/Swiss-Prot (P14780.3)"
+     Region          97..104
+                     /region_name="Cysteine switch.
+                     /evidence=ECO:0000303|PubMed:12077439"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     Site            106..107
+                     /site_type="cleavage"
+                     /note="Cleavage, by MMP3.
+                     /evidence=ECO:0000269|PubMed:1371271; propagated from
+                     UniProtKB/Swiss-Prot (P14780.3)"
+     mat_peptide     107..707
+                     /product="82 kDa matrix metalloproteinase-9.
+                     /evidence=ECO:0000305|PubMed:1371271. /id=PRO_0000028756"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+                     /calculated_mol_wt=66610
+     Region          115..444
+                     /region_name="Peptidase_M10"
+                     /note="Matrixin; pfam00413"
+                     /db_xref="CDD:425668"
+     Site            120
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (P14780.3)"
+     Site            127
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (P14780.3)"
+     Region          223..271
+                     /region_name="FN2"
+                     /note="Fibronectin type 2 domain; smart00059"
+                     /db_xref="CDD:128373"
+     Site            order(234,236,241,255,262,268,270)
+                     /site_type="active"
+                     /note="putative gelatin-binding site [active]"
+                     /db_xref="CDD:238019"
+     Region          281..329
+                     /region_name="FN2"
+                     /note="Fibronectin type 2 domain; smart00059"
+                     /db_xref="CDD:128373"
+     Site            order(292,294,299,313,320,326,328)
+                     /site_type="active"
+                     /note="putative gelatin-binding site [active]"
+                     /db_xref="CDD:238019"
+     Region          340..388
+                     /region_name="FN2"
+                     /note="Fibronectin type 2 domain; smart00059"
+                     /db_xref="CDD:128373"
+     Site            order(351,353,358,372,379,385,387)
+                     /site_type="active"
+                     /note="putative gelatin-binding site [active]"
+                     /db_xref="CDD:238019"
+     Region          431..508
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     Region          472..506
+                     /region_name="PT"
+                     /note="PT repeat; pfam04886"
+                     /db_xref="CDD:282710"
+     Region          514..704
+                     /region_name="HX"
+                     /note="Hemopexin-like repeats.; Hemopexin is a
+                     heme-binding protein that transports heme to the liver.
+                     Hemopexin-like repeats occur in vitronectin and some
+                     matrix metalloproteinases family (matrixins). The HX
+                     repeats of some matrixins bind tissue inhibitor of...;
+                     cd00094"
+                     /db_xref="CDD:238046"
+     Region          518..563
+                     /region_name="Hemopexin 1"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     Site            order(522,524,568,570,614,616,662,664)
+                     /site_type="metal-binding"
+                     /note="Metal binding sites [ion binding]"
+                     /db_xref="CDD:238046"
+     Region          564..608
+                     /region_name="Hemopexin 2"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     Region          610..657
+                     /region_name="Hemopexin 3"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     Region          658..704
+                     /region_name="Hemopexin 4"
+                     /note="propagated from UniProtKB/Swiss-Prot (P14780.3)"
+     CDS             1..707
+                     /gene="MMP9"
+                     /gene_synonym="CLG4B; GELB; MANDP2; MMP-9"
+                     /coded_by="NM_004994.3:20..2143"
+                     /db_xref="CCDS:CCDS13390.1"
+                     /db_xref="GeneID:4318"
+                     /db_xref="HGNC:HGNC:7176"
+                     /db_xref="MIM:120361"
+ORIGIN      
+        1 mslwqplvlv llvlgccfaa prqrqstlvl fpgdlrtnlt drqlaeeyly rygytrvaem
+       61 rgeskslgpa llllqkqlsl petgeldsat lkamrtprcg vpdlgrfqtf egdlkwhhhn
+      121 itywiqnyse dlpravidda farafalwsa vtpltftrvy srdadiviqf gvaehgdgyp
+      181 fdgkdgllah afppgpgiqg dahfdddelw slgkgvvvpt rfgnadgaac hfpfifegrs
+      241 ysacttdgrs dglpwcstta nydtddrfgf cpserlytqd gnadgkpcqf pfifqgqsys
+      301 acttdgrsdg yrwcattany drdklfgfcp tradstvmgg nsagelcvfp ftflgkeyst
+      361 ctsegrgdgr lwcattsnfd sdkkwgfcpd qgyslflvaa hefghalgld hssvpealmy
+      421 pmyrftegpp lhkddvngir hlygprpepe prppttttpq ptapptvcpt gpptvhpser
+      481 ptagptgpps agptgpptag pstattvpls pvddacnvni fdaiaeignq lylfkdgkyw
+      541 rfsegrgsrp qgpfliadkw palprkldsv feerlskklf ffsgrqvwvy tgasvlgprr
+      601 ldklglgadv aqvtgalrsg rgkmllfsgr rlwrfdvkaq mvdprsasev drmfpgvpld
+      661 thdvfqyrek ayfcqdrfyw rvssrselnq vdqvgyvtyd ilqcped
+//
+

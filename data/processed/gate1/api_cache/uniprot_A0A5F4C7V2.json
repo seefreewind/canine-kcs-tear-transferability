@@ -1,0 +1,19 @@
+{
+  "url": "https://rest.uniprot.org/uniprotkb/A0A5F4C7V2.json",
+  "retrieved_utc": "2026-12-15T23:23:18.422016+00:00",
+  "status": 200,
+  "final_url": "https://rest.uniprot.org/uniprotkb/A0A5F4C7V2.json",
+  "body": {
+    "entryType": "Inactive",
+    "primaryAccession": "A0A5F4C7V2",
+    "uniProtkbId": "A0A5F4C7V2_CANLF",
+    "annotationScore": 0.0,
+    "inactiveReason": {
+      "inactiveReasonType": "DELETED",
+      "deletedReason": "Deleted from sequence source (ENSEMBL)"
+    },
+    "extraAttributes": {
+      "uniParcId": "UPI001234EA08"
+    }
+  }
+}

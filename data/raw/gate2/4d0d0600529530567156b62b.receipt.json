@@ -1,0 +1,1 @@
+{"bytes": 2151, "final_url": "https://rest.uniprot.org/uniprotkb/Q7Z406-2.fasta", "headers": {"Content-Type": "text/plain;format=fasta"}, "ok": true, "params": null, "sha256": "214627ed8ee78f16257cf14fac8bdf8d679dcc7d66bce467d49d030d51e96a27", "status": 200, "url": "https://rest.uniprot.org/uniprotkb/Q7Z406-2.fasta", "utc": "2026-12-16T02:35:54.125016+00:00"}

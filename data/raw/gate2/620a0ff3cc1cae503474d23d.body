@@ -1,0 +1,162 @@
+LOCUS       NP_001091058             169 aa            linear   PRI 04-SEP-2026
+DEFINITION  small proline-rich protein 3 [Homo sapiens].
+ACCESSION   NP_001091058
+VERSION     NP_001091058.1
+DBSOURCE    REFSEQ: accession NM_001097589.2
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 169)
+  AUTHORS   Xie,Y., Li,H., Zhong,B., Zhu,X., Ye,R., Xie,B. and Zhang,J.
+  TITLE     SPRR3 Contributes to Aggressiveness of Pancreatic Cancer Cells via
+            NF-kappaB Signaling Pathway
+  JOURNAL   Biomed Res Int 2023, 7518744 (2023)
+   PUBMED   36685674
+  REMARK    GeneRIF: SPRR3 Contributes to Aggressiveness of Pancreatic Cancer
+            Cells via NF-kappaB Signaling Pathway.
+REFERENCE   2  (residues 1 to 169)
+  AUTHORS   Zhu,G., Cai,H., Ye,L., Mo,Y., Zhu,M., Zeng,Y., Song,X., Yang,C.,
+            Gao,X., Wang,J. and Jin,M.
+  TITLE     Small Proline-Rich Protein 3 Regulates IL-33/ILC2 Axis to Promote
+            Allergic Airway Inflammation
+  JOURNAL   Front Immunol 12, 758829 (2022)
+   PUBMED   35126350
+  REMARK    GeneRIF: Small Proline-Rich Protein 3 Regulates IL-33/ILC2 Axis to
+            Promote Allergic Airway Inflammation.
+REFERENCE   3  (residues 1 to 169)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Navarrete-Perea,J., Cannon,J.R.,
+            Baltier,K., Gebreab,F., Gygi,M.P., Thornock,A., Zarraga,G., Tam,S.,
+            Szpyt,J., Gassaway,B.M., Panov,A., Parzen,H., Fu,S., Golbazi,A.,
+            Maenpaa,E., Stricker,K., Guha Thakurta,S., Zhang,T., Rad,R.,
+            Pan,J., Nusinow,D.P., Paulo,J.A., Schweppe,D.K., Vaites,L.P.,
+            Harper,J.W. and Gygi,S.P.
+  TITLE     Dual proteome-scale networks reveal cell-specific remodeling of the
+            human interactome
+  JOURNAL   Cell 184 (11), 3022-3040 (2021)
+   PUBMED   33961781
+REFERENCE   4  (residues 1 to 169)
+  AUTHORS   Bae,J.E., Choi,H., Shin,D.W., Na,H.W., Park,N.Y., Kim,J.B.,
+            Jo,D.S., Cho,M.J., Lyu,J.H., Chang,J.H., Lee,E.H., Lee,T.R.,
+            Kim,H.J. and Cho,D.H.
+  TITLE     Fine particulate matter (PM2.5) inhibits ciliogenesis by increasing
+            SPRR3 expression via c-Jun activation in RPE cells and skin
+            keratinocytes
+  JOURNAL   Sci Rep 9 (1), 3994 (2019)
+   PUBMED   30850686
+  REMARK    GeneRIF: Fine particulate matter (PM2.5) inhibits ciliogenesis by
+            increasing SPRR3 expression via c-Jun activation in RPE cells and
+            skin keratinocytes.
+REFERENCE   5  (residues 1 to 169)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Paulo,J.A., Cannon,J.R., Ting,L.,
+            Baltier,K., Colby,G., Gebreab,F., Gygi,M.P., Parzen,H., Szpyt,J.,
+            Tam,S., Zarraga,G., Pontano-Vaites,L., Swarup,S., White,A.E.,
+            Schweppe,D.K., Rad,R., Erickson,B.K., Obar,R.A., Guruharsha,K.G.,
+            Li,K., Artavanis-Tsakonas,S., Gygi,S.P. and Harper,J.W.
+  TITLE     Architecture of the human interactome defines protein communities
+            and disease networks
+  JOURNAL   Nature 545 (7655), 505-509 (2017)
+   PUBMED   28514442
+REFERENCE   6  (residues 1 to 169)
+  AUTHORS   Steinert,P.M. and Marekov,L.N.
+  TITLE     Direct evidence that involucrin is a major early isopeptide
+            cross-linked component of the keratinocyte cornified cell envelope
+  JOURNAL   J Biol Chem 272 (3), 2021-2030 (1997)
+   PUBMED   8999895
+REFERENCE   7  (residues 1 to 169)
+  AUTHORS   Abraham,J.M., Wang,S., Suzuki,H., Jiang,H.Y., Rosenblum-Vos,L.S.,
+            Yin,J. and Meltzer,S.J.
+  TITLE     Esophagin cDNA cloning and characterization: a tissue-specific
+            member of the small proline-rich protein family that is not
+            expressed in esophageal tumors
+  JOURNAL   Cell Growth Differ 7 (7), 855-860 (1996)
+   PUBMED   8809402
+REFERENCE   8  (residues 1 to 169)
+  AUTHORS   Greco,M.A., Lorand,L., Lane,W.S., Baden,H.P., Parameswaran,K.N. and
+            Kvedar,J.C.
+  TITLE     The pancornulins: a group of small proline rich-related cornified
+            envelope precursors with bifunctional capabilities in isopeptide
+            bond formation
+  JOURNAL   J Invest Dermatol 104 (2), 204-210 (1995)
+   PUBMED   7829876
+REFERENCE   9  (residues 1 to 169)
+  AUTHORS   Robinson,P.A., Marley,J.J., High,A.S. and Hume,W.J.
+  TITLE     Differential expression of protease inhibitor and small
+            proline-rich protein genes between normal human oral tissue and
+            odontogenic keratocysts
+  JOURNAL   Arch Oral Biol 39 (3), 251-259 (1994)
+   PUBMED   8018055
+REFERENCE   10 (residues 1 to 169)
+  AUTHORS   Gibbs,S., Fijneman,R., Wiegant,J., van Kessel,A.G., van De Putte,P.
+            and Backendorf,C.
+  TITLE     Molecular characterization and evolution of the SPRR family of
+            keratinocyte differentiation markers encoding small proline-rich
+            proteins
+  JOURNAL   Genomics 16 (3), 630-637 (1993)
+   PUBMED   8325635
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DA763011.1, AL356867.23 and BM955458.1.
+            
+            Transcript Variant: This variant (2) lacks an alternate exon in the
+            5' UTR, compared to variant 1. Both variants 1 and 2 encode the
+            same protein.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC017802.1, AY118269.1 [ECO:0000332]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000295367.5/ ENSP00000295367.4
+            RefSeq Select criteria :: based on conservation, expression,
+                                      longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="1"
+                     /map="1q21.3"
+     Protein         1..169
+                     /product="small proline-rich protein 3"
+                     /note="esophagin; cornifin beta; 22 kDa pancornulin"
+                     /calculated_mol_wt=18023
+     Region          1..57
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UBC9.2)"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylserine.
+                     /evidence=ECO:0000269|PubMed:20599699; propagated from
+                     UniProtKB/Swiss-Prot (Q9UBC9.2)"
+     Region          38..167
+                     /region_name="Cornifin"
+                     /note="Cornifin (SPRR) family; pfam02389"
+                     /db_xref="CDD:280537"
+     Region          43..154
+                     /region_name="14 X 8 AA approximate tandem repeats"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UBC9.2)"
+     Region          150..169
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UBC9.2)"
+     CDS             1..169
+                     /gene="SPRR3"
+                     /coded_by="NM_001097589.2:65..574"
+                     /db_xref="CCDS:CCDS1033.1"
+                     /db_xref="GeneID:6707"
+                     /db_xref="HGNC:HGNC:11268"
+                     /db_xref="MIM:182271"
+ORIGIN      
+        1 mssyqqkqtf tpppqlqqqq vkqpsqpppq eifvpttkep chskvpqpgn tkipepgctk
+       61 vpepgctkvp epgctkvpep gctkvpepgc tkvpepgctk vpepgytkvp epgsikvpdq
+      121 gfikfpepga ikvpeqgytk vpvpgytklp epcpstvtpg paqqktkqk
+//
+

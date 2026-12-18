@@ -1,0 +1,74 @@
+LOCUS       XP_537759                298 aa            linear   MAM 06-JAN-2021
+DEFINITION  glyoxalase domain-containing protein 4 isoform X1 [Canis lupus
+            familiaris].
+ACCESSION   XP_537759
+VERSION     XP_537759.2
+DBLINK      BioProject: PRJNA12384
+DBSOURCE    REFSEQ: accession XM_537759.6
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_006591.4) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            On Aug 30, 2005 this sequence version replaced XP_537759.1.
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..298
+                     /organism="Canis lupus familiaris"
+                     /isolate="Tasha"
+                     /db_xref="taxon:9615"
+                     /chromosome="9"
+                     /sex="female"
+                     /breed="boxer"
+     Protein         1..298
+                     /product="glyoxalase domain-containing protein 4 isoform
+                     X1"
+                     /calculated_mol_wt=33344
+     Region          4..129
+                     /region_name="GLOD4_N"
+                     /note="N-terminal domain of human glyoxalase
+                     domain-containing protein 4 and similar proteins; cd08358"
+                     /db_xref="CDD:319946"
+     Region          140..255
+                     /region_name="GLOD4_C"
+                     /note="C-terminal domain of human glyoxalase
+                     domain-containing protein 4 and similar proteins; cd16357"
+                     /db_xref="CDD:319964"
+     Site            order(140,144,173,185,187,201,244,252,254)
+                     /site_type="active"
+                     /note="putative active site [active]"
+                     /db_xref="CDD:319964"
+     CDS             1..298
+                     /gene="GLOD4"
+                     /coded_by="XM_537759.6:72..968"
+                     /db_xref="GeneID:480640"
+                     /db_xref="VGNC:VGNC:55570"
+ORIGIN      
+        1 matrralhfv fkvgnrfqta rffrdvlgmk ilrheefeeg ckaacngpyd gkwsktmvgf
+       61 gpeddhfvae ltynygighy klgndfmgit lvssqavcna rklewplsev tegifeteap
+      121 ggykfylqdh sppesdpvlk vtlavsdlqk slnywsnllg mkiyekdeek qrvllgyadn
+      181 qcklelqgik gtidhaaafg riafscpqke lpdledlmkr enqkiltplv sldtpgkatv
+      241 qviiladpdg heicfvgdea frelskmdpe gsrllddama adksdewftk qnkskasg
+//
+

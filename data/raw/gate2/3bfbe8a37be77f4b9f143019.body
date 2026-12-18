@@ -1,0 +1,64 @@
+LOCUS       XP_038423630             442 aa            linear   MAM 06-JAN-2021
+DEFINITION  perilipin-3 isoform X1 [Canis lupus familiaris].
+ACCESSION   XP_038423630
+VERSION     XP_038423630.1
+DBLINK      BioProject: PRJNA643630
+DBSOURCE    REFSEQ: accession XM_038567702.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049241.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..442
+                     /organism="Canis lupus familiaris"
+                     /isolate="Mischka"
+                     /db_xref="taxon:9615"
+                     /chromosome="20"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="German Shepherd"
+     Protein         1..442
+                     /product="perilipin-3 isoform X1"
+                     /calculated_mol_wt=47623
+     Region          22..433
+                     /region_name="Perilipin"
+                     /note="Perilipin family; pfam03036"
+                     /db_xref="CDD:460784"
+     CDS             1..442
+                     /gene="PLIN3"
+                     /coded_by="XM_038567702.1:154..1482"
+                     /db_xref="GeneID:485031"
+                     /db_xref="VGNC:VGNC:44692"
+ORIGIN      
+        1 mstdgteatp eatastqatg eepvqqpsvv ervanmplis stcnmvsaay tstkeshphv
+       61 ktmcdaaekg vktltaaavs gaqpilskle pqiasaseya hrgldklegn lpilqqhtek
+      121 vladtkelvs skvsgareav sstvssakdt vasrvteavd vtrgavqsgv datksvvtsg
+      181 vqsvmgsrvg qmvlsgvdav lgkseewvdn hlpmtdaela rlatslegfd masvqqqrqe
+      241 qsyfvrlgsl serlrqrafa hslgklqltr qraqeslgql aqalslmetv kqgvdqklve
+      301 gqeklhqmwl nwnqkqlqgt eqtpakpeqv etqtltmfrd iaqqlqstca slgssiqglp
+      361 thvkdqlqqa rhqveglqat fsgihsfqdl sstvlmqsre qvakareald hmveyvaqnt
+      421 pitwlvgpfa pgvvekapee kk
+//
+

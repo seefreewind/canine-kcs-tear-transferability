@@ -1,0 +1,10 @@
+{
+  "decision": "No-Go",
+  "counts": {
+    "Canine-Baseline": 3,
+    "Canine-KCS": 2,
+    "Human-ADDE/SS-DED": 4,
+    "Human-EDE/MGD": 3
+  },
+  "unresolved_conserved_anchors": 0
+}

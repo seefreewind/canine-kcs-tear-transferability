@@ -1,0 +1,158 @@
+LOCUS       NP_001234930             266 aa            linear   PRI 07-JUL-2026
+DEFINITION  protein SET isoform 4 [Homo sapiens].
+ACCESSION   NP_001234930
+VERSION     NP_001234930.1
+DBSOURCE    REFSEQ: accession NM_001248001.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 266)
+  AUTHORS   Shao,F., Wang,R., Li,X., Hu,Y., Zhang,Z., Cai,J., Yang,J., Feng,X.,
+            Ren,S., Huang,Z. and Xie,Y.
+  TITLE     TTC36 promotes proliferation and drug resistance in hepatocellular
+            carcinoma cells by inhibiting c-Myc degradation
+  JOURNAL   Cell Death Dis 16 (1), 332 (2025)
+   PUBMED   40274799
+  REMARK    Erratum:[Cell Death Dis. 2026 Jan 28;17(1):148. doi:
+            10.1038/s41419-025-08407-0. PMID: 41605895]
+REFERENCE   2  (residues 1 to 266)
+  AUTHORS   Chen,J., Jiao,Z., Liu,Y., Zhang,M. and Wang,D.
+  TITLE     USP7 interacts with and destabilizes oncoprotein SET
+  JOURNAL   Biochem Biophys Res Commun 709, 149818 (2024)
+   PUBMED   38555840
+  REMARK    GeneRIF: USP7 interacts with and destabilizes oncoprotein SET.
+REFERENCE   3  (residues 1 to 266)
+  AUTHORS   Xu,W., Yao,H., Wu,Z., Yan,X., Jiao,Z., Liu,Y., Zhang,M. and Wang,D.
+  TITLE     Oncoprotein SET-associated transcription factor ZBTB11 triggers
+            lung cancer metastasis
+  JOURNAL   Nat Commun 15 (1), 1362 (2024)
+   PUBMED   38355937
+  REMARK    GeneRIF: Oncoprotein SET-associated transcription factor ZBTB11
+            triggers lung cancer metastasis.
+REFERENCE   4  (residues 1 to 266)
+  AUTHORS   Xu,H., Wu,D., Xiao,M., Lei,Y., Lei,Y., Yu,X. and Shi,S.
+  TITLE     PP2A complex disruptor SET prompts widespread hypertranscription of
+            growth-essential genes in the pancreatic cancer cells
+  JOURNAL   Sci Adv 10 (4), eadk6633 (2024)
+   PUBMED   38277454
+  REMARK    GeneRIF: PP2A complex disruptor SET prompts widespread
+            hypertranscription of growth-essential genes in the pancreatic
+            cancer cells.
+REFERENCE   5  (residues 1 to 266)
+  AUTHORS   Kohyanagi,N., Kitamura,N., Ikeda,S., Shibutani,S., Sato,K. and
+            Ohama,T.
+  TITLE     PP2A inhibitor SET promotes mTORC1 and Bmi1 signaling through Akt
+            activation and maintains the colony-formation ability of cancer
+            cells
+  JOURNAL   J Biol Chem 300 (1), 105584 (2024)
+   PUBMED   38141761
+  REMARK    GeneRIF: PP2A inhibitor SET promotes mTORC1 and Bmi1 signaling
+            through Akt activation and maintains the colony-formation ability
+            of cancer cells.
+REFERENCE   6  (residues 1 to 266)
+  AUTHORS   Nagata,K., Kawase,H., Handa,H., Yano,K., Yamasaki,M., Ishimi,Y.,
+            Okuda,A., Kikuchi,A. and Matsumoto,K.
+  TITLE     Replication factor encoded by a putative oncogene, set, associated
+            with myeloid leukemogenesis
+  JOURNAL   Proc Natl Acad Sci U S A 92 (10), 4279-4283 (1995)
+   PUBMED   7753797
+REFERENCE   7  (residues 1 to 266)
+  AUTHORS   Adachi,Y., Pavlakis,G.N. and Copeland,T.D.
+  TITLE     Identification of in vivo phosphorylation sites of SET, a nuclear
+            phosphoprotein encoded by the translocation breakpoint in acute
+            undifferentiated leukemia
+  JOURNAL   FEBS Lett 340 (3), 231-235 (1994)
+   PUBMED   8131851
+REFERENCE   8  (residues 1 to 266)
+  AUTHORS   Vaesen,M., Barnikol-Watanabe,S., Gotz,H., Awni,L.A., Cole,T.,
+            Zimmermann,B., Kratzin,H.D. and Hilschmann,N.
+  TITLE     Purification and characterization of two putative HLA class II
+            associated proteins: PHAPI and PHAPII
+  JOURNAL   Biol Chem Hoppe Seyler 375 (2), 113-126 (1994)
+   PUBMED   8192856
+REFERENCE   9  (residues 1 to 266)
+  AUTHORS   Adachi,Y., Pavlakis,G.N. and Copeland,T.D.
+  TITLE     Identification and characterization of SET, a nuclear
+            phosphoprotein encoded by the translocation break point in acute
+            undifferentiated leukemia
+  JOURNAL   J Biol Chem 269 (3), 2258-2262 (1994)
+   PUBMED   8294483
+REFERENCE   10 (residues 1 to 266)
+  AUTHORS   von Lindern,M., van Baal,S., Wiegant,J., Raap,A., Hagemeijer,A. and
+            Grosveld,G.
+  TITLE     Can, a putative oncogene associated with myeloid leukemogenesis,
+            may be activated by fusion of its 3' half to different genes:
+            characterization of the set gene
+  JOURNAL   Mol Cell Biol 12 (8), 3346-3355 (1992)
+   PUBMED   1630450
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL356481.16 and AL359678.15.
+            
+            Summary: The protein encoded by this gene inhibits acetylation of
+            nucleosomes, especially histone H4, by histone acetylases (HAT).
+            This inhibition is most likely accomplished by masking histone
+            lysines from being acetylated, and the consequence is to silence
+            HAT-dependent transcription. The encoded protein is part of a
+            complex localized to the endoplasmic reticulum but is found in the
+            nucleus and inhibits apoptosis following attack by cytotoxic T
+            lymphocytes. This protein can also enhance DNA replication of the
+            adenovirus genome. Several transcript variants encoding different
+            isoforms have been found for this gene. [provided by RefSeq, Oct
+            2011].
+            
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR14038191.204293.1,
+                                           SRR14038193.4143429.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1966682, SAMEA1968540
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..266
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="9"
+                     /map="9q34.11"
+     Protein         1..266
+                     /product="protein SET isoform 4"
+                     /note="SET translocation (myeloid leukemia-associated);
+                     protein phosphatase type 2A inhibitor; Template-Activating
+                     Factor-I, chromatin remodelling factor; inhibitor of
+                     granzyme A-activated DNase; HLA-DR-associated protein II;
+                     inhibitor-2 of protein phosphatase-2A; phosphatase 2A
+                     inhibitor I2PP2A; SET nuclear oncogene"
+                     /calculated_mol_wt=30993
+     Region          21..210
+                     /region_name="NAP"
+                     /note="Nucleosome assembly protein (NAP); pfam00956"
+                     /db_xref="CDD:460010"
+     CDS             1..266
+                     /gene="SET"
+                     /gene_synonym="2PP2A; I2PP2A; IGAAD; IPP2A2; MRD58;
+                     PHAPII; TAF-I; TAF-IBETA"
+                     /coded_by="NM_001248001.2:14..814"
+                     /note="isoform 4 is encoded by transcript variant 4"
+                     /db_xref="CCDS:CCDS59150.1"
+                     /db_xref="GeneID:6418"
+                     /db_xref="HGNC:HGNC:10760"
+                     /db_xref="MIM:600960"
+ORIGIN      
+        1 mmprshqppp pphekeqqea iehidevqne idrlneqase eilkveqkyn klrqpffqkr
+       61 seliakipnf wvttfvnhpq vsallgeede ealhyltrve vtefediksg yridfyfden
+      121 pyfenkvlsk efhlnesgdp ssksteikwk sgkdltkrss qtqnkasrkr qheepesfft
+      181 wftdhsdaga delgevikdd iwpnplqyyl vpdmddeege geedddddee eegledidee
+      241 gdedegeede dddegeegee degedd
+//
+

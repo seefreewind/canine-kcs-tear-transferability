@@ -1,0 +1,1 @@
+{"header":{"type":"elink","version":"0.3"},"linksets":[{"dbfrom":"gene","ids":["480640"],"linksetdbs":[{"dbto":"protein","linkname":"gene_protein_refseq","links":["1953416401","1953416399","1953254995","1953254993","1953098074","1953098072","1952927110","1952927108","1952780966","73967136"]}]}]}

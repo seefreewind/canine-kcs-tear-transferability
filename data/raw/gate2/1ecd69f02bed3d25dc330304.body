@@ -1,0 +1,238 @@
+LOCUS       NP_000691                346 aa            linear   PRI 02-FEB-2026
+DEFINITION  annexin A1 [Homo sapiens].
+ACCESSION   NP_000691
+VERSION     NP_000691.1
+DBSOURCE    REFSEQ: accession NM_000700.3
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 346)
+  AUTHORS   Abegunde,S.O., Grieve,S. and Reiman,T.
+  TITLE     TAZ downregulated ANXA1 expression to modulate myeloma cell
+            interactions with bone marrow mesenchymal stromal cells
+  JOURNAL   Exp Hematol 138, 104282 (2024)
+   PUBMED   39032857
+  REMARK    GeneRIF: TAZ downregulated ANXA1 expression to modulate myeloma
+            cell interactions with bone marrow mesenchymal stromal cells.
+REFERENCE   2  (residues 1 to 346)
+  AUTHORS   Fang,L., Liu,C., Jiang,Z.Z., Wang,M., Geng,K., Xu,Y., Zhu,Y.,
+            Fu,Y., Xue,J., Shan,W., Zhang,Q., Chen,J., Chen,J., Zhao,M.,
+            Guo,Y., Siu,K.W.M., Chen,Y.E., Xu,Y., Liu,D. and Zheng,L.
+  TITLE     Annexin A1 binds PDZ and LIM domain 7 to inhibit adipogenesis and
+            prevent obesity
+  JOURNAL   Signal Transduct Target Ther 9 (1), 218 (2024)
+   PUBMED   39174522
+  REMARK    GeneRIF: Annexin A1 binds PDZ and LIM domain 7 to inhibit
+            adipogenesis and prevent obesity.
+REFERENCE   3  (residues 1 to 346)
+  AUTHORS   Ge,L., Chen,W. and Wei,F.
+  TITLE     Annexin A1 protects epidermal stem cells against ultraviolet-B
+            irradiation-induced mitochondrial dysfunction
+  JOURNAL   Arch Dermatol Res 316 (7), 385 (2024)
+   PUBMED   38874830
+  REMARK    GeneRIF: Annexin A1 protects epidermal stem cells against
+            ultraviolet-B irradiation-induced mitochondrial dysfunction.
+REFERENCE   4  (residues 1 to 346)
+  AUTHORS   Xu,L., Zhang,F., Yu,B., Jia,S. and Fan,S.
+  TITLE     PRMT6 Promotes the Immune Evasion of Gastric Cancer by Upregulating
+            ANXA1
+  JOURNAL   Crit Rev Eukaryot Gene Expr 34 (5), 69-79 (2024)
+   PUBMED   38842205
+  REMARK    GeneRIF: PRMT6 Promotes the Immune Evasion of Gastric Cancer by
+            Upregulating ANXA1.
+REFERENCE   5  (residues 1 to 346)
+  AUTHORS   Kovacic,R.T., Tizard,R., Cate,R.L., Frey,A.Z. and Wallner,B.P.
+  TITLE     Correlation of gene and protein structure of rat and human
+            lipocortin I
+  JOURNAL   Biochemistry 30 (37), 9015-9021 (1991)
+   PUBMED   1832554
+REFERENCE   6  (residues 1 to 346)
+  AUTHORS   Ando,Y., Imamura,S., Owada,M.K. and Kannagi,R.
+  TITLE     Calcium-induced intracellular cross-linking of lipocortin I by
+            tissue transglutaminase in A431 cells. Augmentation by membrane
+            phospholipids
+  JOURNAL   J Biol Chem 266 (2), 1101-1108 (1991)
+   PUBMED   1670773
+REFERENCE   7  (residues 1 to 346)
+  AUTHORS   Blackwood,R.A. and Ernst,J.D.
+  TITLE     Characterization of Ca2(+)-dependent phospholipid binding, vesicle
+            aggregation and membrane fusion by annexins
+  JOURNAL   Biochem J 266 (1), 195-200 (1990)
+   PUBMED   2138016
+REFERENCE   8  (residues 1 to 346)
+  AUTHORS   Pepinsky,R.B., Sinclair,L.K., Chow,E.P. and O'Brine-Greco,B.
+  TITLE     A dimeric form of lipocortin-1 in human placenta
+  JOURNAL   Biochem J 263 (1), 97-103 (1989)
+   PUBMED   2532504
+REFERENCE   9  (residues 1 to 346)
+  AUTHORS   Varticovski,L., Chahwala,S.B., Whitman,M., Cantley,L.,
+            Schindler,D., Chow,E.P., Sinclair,L.K. and Pepinsky,R.B.
+  TITLE     Location of sites in human lipocortin I that are phosphorylated by
+            protein tyrosine kinases and protein kinases A and C
+  JOURNAL   Biochemistry 27 (10), 3682-3690 (1988)
+   PUBMED   2457390
+REFERENCE   10 (residues 1 to 346)
+  AUTHORS   Wallner,B.P., Mattaliano,R.J., Hession,C., Cate,R.L., Tizard,R.,
+            Sinclair,L.K., Foeller,C., Chow,E.P., Browing,J.L.,
+            Ramachandran,K.L. et al.
+  TITLE     Cloning and expression of human lipocortin, a phospholipase A2
+            inhibitor with potential anti-inflammatory activity
+  JOURNAL   Nature 320 (6057), 77-81 (1986)
+   PUBMED   2936963
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from X05908.1, AL359997.8 and
+            AA039737.1.
+            
+            Summary: This gene encodes a membrane-localized protein that binds
+            phospholipids. This protein inhibits phospholipase A2 and has
+            anti-inflammatory activity. Loss of function or expression of this
+            gene has been detected in multiple tumors. [provided by RefSeq, Dec
+            2014].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR5189652.120863.1,
+                                           SRR5189652.240234.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000257497.11/ ENSP00000257497.6
+            RefSeq Select criteria :: based on conservation, expression
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="9"
+                     /map="9q21.13"
+     Protein         1..346
+                     /product="annexin A1"
+                     /note="annexin I (lipocortin I); annexin-1; calpactin-2;
+                     calpactin II; chromobindin-9; phospholipase A2 inhibitory
+                     protein; epididymis secretory sperm binding protein"
+                     /calculated_mol_wt=38583
+     mat_peptide     2..26
+                     /product="Annexin Ac2-26.
+                     /evidence=ECO:0000269|PubMed:22879591. /id=PRO_0000454556"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04083.2)"
+                     /calculated_mol_wt=3047
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylalanine.
+                     /evidence=ECO:0000269|PubMed:3303336; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            5
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by TRPM7.
+                     /evidence=ECO:0000269|PubMed:15485879; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            21
+                     /site_type="phosphorylation"
+                     /note="Phosphotyrosine, by EGFR.
+                     /evidence=ECO:0000269|PubMed:2457390; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            26..27
+                     /site_type="cleavage"
+                     /note="Cleavage, by CTSG.
+                     /evidence=ECO:0000269|PubMed:22879591; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            27
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by PKC.
+                     /evidence=ECO:0000269|PubMed:2457390; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            34
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            37
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Site            41
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Region          42..113
+                     /region_name="Annexin 1.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU01245"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04083.2)"
+     Region          47..111
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Site            58
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P10107; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Region          114..185
+                     /region_name="Annexin 2.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU01245"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04083.2)"
+     Region          118..183
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Site            136
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Region          197..269
+                     /region_name="Annexin 3.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU01245"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04083.2)"
+     Region          202..267
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Site            239
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     Region          273..344
+                     /region_name="Annexin 4.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU01245"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04083.2)"
+     Region          277..342
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Site            312
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P04083.2)"
+     CDS             1..346
+                     /gene="ANXA1"
+                     /gene_synonym="ANX1; LPC1"
+                     /coded_by="NM_000700.3:75..1115"
+                     /db_xref="CCDS:CCDS6645.1"
+                     /db_xref="GeneID:301"
+                     /db_xref="HGNC:HGNC:533"
+                     /db_xref="MIM:151690"
+ORIGIN      
+        1 mamvseflkq awfieneeqe yvqtvksskg gpgsavspyp tfnpssdvaa lhkaimvkgv
+       61 deatiidilt krnnaqrqqi kaaylqetgk pldetlkkal tghleevvla llktpaqfda
+      121 delraamkgl gtdedtliei lasrtnkeir dinrvyreel krdlakdits dtsgdfrnal
+      181 lslakgdrse dfgvnedlad sdaralyeag errkgtdvnv fntilttrsy pqlrrvfqky
+      241 tkyskhdmnk vldlelkgdi ekcltaivkc atskpaffae klhqamkgvg trhkalirim
+      301 vsrseidmnd ikafyqkmyg islcqailde tkgdyekilv alcggn
+//
+

@@ -1,0 +1,150 @@
+LOCUS       NP_001003392             619 aa            linear   MAM 15-JUN-2026
+DEFINITION  keratin, type II cytoskeletal 1 [Canis lupus familiaris].
+ACCESSION   NP_001003392
+VERSION     NP_001003392.1
+DBSOURCE    REFSEQ: accession NM_001003392.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 619)
+  AUTHORS   Credille,K.M., Guyon,R., Andre,C., Murphy,K., Tucker,K.,
+            Barnhart,K.F. and Dunstan,R.W.
+  TITLE     Comparative sequence analysis and radiation hybrid mapping of two
+            epidermal type II keratin genes in the dog: keratin 1 and keratin
+            2e
+  JOURNAL   Cytogenet Genome Res 108 (4), 328-332 (2005)
+   PUBMED   15627753
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from AY318945.1.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AY318945.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMN11526767 [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..619
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="27"
+                     /map="27"
+     Protein         1..619
+                     /product="keratin, type II cytoskeletal 1"
+                     /note="epithelial keratin 1; K1; CK-1; cytokeratin-1;
+                     type-II keratin Kb1; keratin 1 (epidermolytic
+                     hyperkeratosis)"
+                     /calculated_mol_wt=63659
+     Region          1..180
+                     /region_name="Head. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            12
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            18
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            21
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P04264; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          28..49
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            45
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            68
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P04264; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          <146..177
+                     /region_name="Keratin_2_head"
+                     /note="Keratin type II head; pfam16208"
+                     /db_xref="CDD:465068"
+     Region          181..493
+                     /region_name="Filament"
+                     /note="Intermediate filament protein; pfam00038"
+                     /db_xref="CDD:459643"
+     Region          181..216
+                     /region_name="Coil 1A. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          217..235
+                     /region_name="Linker 1. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          236..327
+                     /region_name="Coil 1B. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            277
+                     /site_type="methylation"
+                     /note="N6,N6-dimethyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P04264; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          328..351
+                     /region_name="Linker 12. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            345
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P04264; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          352..490
+                     /region_name="Coil 2. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            434
+                     /site_type="other"
+                     /note="Stutter. /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          491..619
+                     /region_name="Tail. /evidence=ECO:0000255"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          494..>513
+                     /region_name="Keratin_2_tail"
+                     /note="Keratin type II cytoskeletal 1 tail; pfam16210"
+                     /db_xref="CDD:406591"
+     Site            519
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Region          559..619
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     Site            575
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (Q6EIY9.1)"
+     CDS             1..619
+                     /gene="KRT1"
+                     /gene_synonym="KER1"
+                     /coded_by="NM_001003392.1:1..1860"
+                     /db_xref="GeneID:444857"
+                     /db_xref="RGD:12230450"
+                     /db_xref="VGNC:VGNC:42515"
+ORIGIN      
+        1 msrhfssrsg frsgggfssg saglvsfqrr ttsssvrhsg ggggrfsggr cgggggggag
+       61 gggfgsrslv nlggsksisi svagggggrg gfgggygggg fggggfgggs ggfglgggfg
+      121 gggfggggfg gggfggggfg ggsfgpvcpp ggiqevtinq sllqplnvei dpeiqkvktr
+      181 ereqikslnn qfasfidkvr fleqqnqvlq tkwellqqvd tstrthslep yfenyisnlr
+      241 rrvdqlksdq srmdselknm qdlvedyrnk yedeinkrtn aenefvtikk dvdaafmnkv
+      301 dlqakvdnlq qeidflttly qaelsqmqtq isetnvilsm dnnrsldlds iisevkaqye
+      361 eiaqkskaea ealyqtkyee lqitagkhgd nlkstkmeis elnrvaqrlr seidsvkkqi
+      421 salqqsisda eqrgenalkd aqsklaeled alqkakedma rllrdyqelm ntklaldmei
+      481 atyrtllege esrmsgecap nvsvsvntsh ttisggggrg gggfgsvggg ggygggsygs
+      541 gggsygsggg gggsygsggg ggggygssss sgghrggsgg gsrsggssgg rgsssggikt
+      601 ssgsssvkfv stsysravr
+//
+

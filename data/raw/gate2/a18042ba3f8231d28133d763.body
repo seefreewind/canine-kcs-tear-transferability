@@ -1,0 +1,182 @@
+LOCUS       NP_150593                138 aa            linear   PRI 20-NOV-2025
+DEFINITION  extracellular glycoprotein lacritin precursor [Homo sapiens].
+ACCESSION   NP_150593
+VERSION     NP_150593.1
+DBSOURCE    REFSEQ: accession NM_033277.2
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 138)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 138)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Navarrete-Perea,J., Cannon,J.R.,
+            Baltier,K., Gebreab,F., Gygi,M.P., Thornock,A., Zarraga,G., Tam,S.,
+            Szpyt,J., Gassaway,B.M., Panov,A., Parzen,H., Fu,S., Golbazi,A.,
+            Maenpaa,E., Stricker,K., Guha Thakurta,S., Zhang,T., Rad,R.,
+            Pan,J., Nusinow,D.P., Paulo,J.A., Schweppe,D.K., Vaites,L.P.,
+            Harper,J.W. and Gygi,S.P.
+  TITLE     Dual proteome-scale networks reveal cell-specific remodeling of the
+            human interactome
+  JOURNAL   Cell 184 (11), 3022-3040 (2021)
+   PUBMED   33961781
+REFERENCE   3  (residues 1 to 138)
+  AUTHORS   Georgiev,G.A., Gh,M.S., Romano,J., Dias Teixeira,K.L., Struble,C.,
+            Ryan,D.S., Sia,R.K., Kitt,J.P., Harris,J.M., Hsu,K.L., Libby,A.,
+            Odrich,M.G., Suarez,T., McKown,R.L. and Laurie,G.W.
+  TITLE     Lacritin proteoforms prevent tear film collapse and maintain
+            epithelial homeostasis
+  JOURNAL   J Biol Chem 296, 100070 (2021)
+   PUBMED   33187980
+  REMARK    GeneRIF: Lacritin proteoforms prevent tear film collapse and
+            maintain epithelial homeostasis.
+REFERENCE   4  (residues 1 to 138)
+  AUTHORS   Dias-Teixeira,K., Horton,X., McKown,R., Romano,J. and Laurie,G.W.
+  TITLE     The Lacritin-Syndecan-1-Heparanase Axis in Dry Eye Disease
+  JOURNAL   Adv Exp Med Biol 1221, 747-757 (2020)
+   PUBMED   32274735
+  REMARK    GeneRIF: The Lacritin-Syndecan-1-Heparanase Axis in Dry Eye Disease
+            Review article
+REFERENCE   5  (residues 1 to 138)
+  AUTHORS   Aass,C., Norheim,I., Eriksen,E.F., Bornick,E.C., Thorsby,P.M. and
+            Pepaj,M.
+  TITLE     Establishment of a tear protein biomarker panel differentiating
+            between Graves' disease with or without orbitopathy
+  JOURNAL   PLoS One 12 (4), e0175274 (2017)
+   PUBMED   28419103
+  REMARK    GeneRIF: Data show increased levels of lysozyme C (LYZ), lacritin
+            (LACRT) and zinc-alpha-2 glycoprotein 1 (AZGP1) in pooled tear
+            fluid sample from Graves' disease (GD) patients with
+            moderate-to-severe Graves' orbitopathy (GO) compared with GD
+            patients without clinical signs of GO.
+REFERENCE   6  (residues 1 to 138)
+  AUTHORS   Koo,B.S., Lee,D.Y., Ha,H.S., Kim,J.C. and Kim,C.W.
+  TITLE     Comparative analysis of the tear protein expression in blepharitis
+            patients using two-dimensional electrophoresis
+  JOURNAL   J Proteome Res 4 (3), 719-724 (2005)
+   PUBMED   15952718
+  REMARK    GeneRIF: Lacritin is one of nine tear proteins downregulated in
+            patients suffering from blepharitis, or inflammation of the eyelid
+            often associated with dry eye.
+REFERENCE   7  (residues 1 to 138)
+  AUTHORS   Ozyildirim,A.M., Wistow,G.J., Gao,J., Wang,J., Dickinson,D.P.,
+            Frierson,H.F. Jr. and Laurie,G.W.
+  TITLE     The lacrimal gland transcriptome is an unusually rich source of
+            rare and poorly characterized gene transcripts
+  JOURNAL   Invest Ophthalmol Vis Sci 46 (5), 1572-1580 (2005)
+   PUBMED   15851553
+  REMARK    GeneRIF: Lacritin is the sixth most common transcript in the human
+            lacrimal gland based on EST sequencing, and is one of twenty-nine
+            'lacrimal preferred' genes.
+REFERENCE   8  (residues 1 to 138)
+  AUTHORS   Weigelt,B., Bosma,A.J. and van 't Veer,L.J.
+  TITLE     Expression of a novel lacrimal gland gene lacritin in human breast
+            tissues
+  JOURNAL   J Cancer Res Clin Oncol 129 (12), 735-736 (2003)
+   PUBMED   14574570
+  REMARK    GeneRIF: expressed in human breast tumors, breast cancer cell
+            lines, and normal breast
+REFERENCE   9  (residues 1 to 138)
+  AUTHORS   Kumar,R., Huebner,A. and Laurie,G.W.
+  TITLE     Genetic separation of the human lacritin gene ('LACRT') and triple
+            A (Allgrove) syndrome on 12q13
+  JOURNAL   Adv Exp Med Biol 506 (Pt A), 167-174 (2002)
+   PUBMED   12613904
+  REMARK    GeneRIF: Lacritin gene maps near but not within triple A syndome
+            region. Alacrimia in triple a syndrome not due to mutation in
+            lacritin gene.
+REFERENCE   10 (residues 1 to 138)
+  AUTHORS   Sanghi,S., Kumar,R., Lumsden,A., Dickinson,D., Klepeis,V.,
+            Trinkaus-Randall,V., Frierson,H.F. Jr. and Laurie,G.W.
+  TITLE     cDNA and genomic cloning of lacritin, a novel secretion enhancing
+            factor from the human lacrimal gland
+  JOURNAL   J Mol Biol 310 (1), 127-139 (2001)
+   PUBMED   11419941
+  REMARK    GeneRIF: Tissue microarray of seventy-five different human tissues,
+            including mammary gland, detected expression only in lacrimal
+            acinar and salivary ductal cells.  Thyroid immunostaining was
+            equivocal.  These data agree with Clonetech RNA dot blot analysis.
+            GeneRIF: Lacritin is detected in human tears and promotes tear
+            secretion in vitro when added to rat lacrimal acinar cells via a
+            pathway apparently independent of the M3 receptor.  It is mitogenic
+            at low ng/ml levels for salivary ductal cells.
+            GeneRIF: Lacritin binds several basment membrane components
+            (collagen IV, nidogen, fibronectin, laminin-1).  Also vitronectin,
+            but not collagen I or heparin.  Yet it is secreted apically and
+            possibly may form non-covalent complexes with tear fibronectin.
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC079310.20.
+            
+            Summary: The protein encoded by this gene is highly expressed in
+            the lacrimal glands and localized primarily to secretory granules
+            and secretory fluid. It augments lacrimal acinar cell secretion,
+            promotes ductal cell proliferation, and stimulates signaling
+            through tyrosine phosphorylation and release of calcium. [provided
+            by RefSeq, Jul 2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: CD724194.1, BC062217.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968832, SAMN03465412
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000257867.5/ ENSP00000257867.4
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..138
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="12"
+                     /map="12q13.2"
+     Protein         1..138
+                     /product="extracellular glycoprotein lacritin precursor"
+                     /note="extracellular glycoprotein lacritin"
+                     /calculated_mol_wt=12264
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2000
+     mat_peptide     20..138
+                     /product="extracellular glycoprotein lacritin"
+                     /calculated_mol_wt=12264
+     Region          20..79
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9GZZ8.1)"
+     Site            119
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16740002; propagated from
+                     UniProtKB/Swiss-Prot (Q9GZZ8.1)"
+     CDS             1..138
+                     /gene="LACRT"
+                     /coded_by="NM_033277.2:55..471"
+                     /db_xref="CCDS:CCDS8883.1"
+                     /db_xref="GeneID:90070"
+                     /db_xref="HGNC:HGNC:16430"
+                     /db_xref="MIM:607360"
+ORIGIN      
+        1 mkfttllfla avagalvyae dassdstgad paqeagtskp neeisgpaep asppetttta
+       61 qetsaaavqg takvtssrqe lnplksivek sillteqala kagkgmhggv pggkqfieng
+      121 sefaqkllkk fsllkpwa
+//
+

@@ -1,0 +1,555 @@
+LOCUS       NP_000468                609 aa            linear   PRI 27-APR-2025
+DEFINITION  albumin preproprotein [Homo sapiens].
+ACCESSION   NP_000468
+VERSION     NP_000468.1
+DBSOURCE    REFSEQ: accession NM_000477.7
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 609)
+  AUTHORS   Zelenovic,N., Ristic,P., Polovic,N., Todorovic,T., Kojadinovic,M.
+            and Popovic,M.
+  TITLE     A Multi-Spectroscopic and Molecular Docking Analysis of the
+            Biophysical Interaction between Food Polyphenols, Urolithins, and
+            Human Serum Albumin
+  JOURNAL   Molecules 29 (18), 4474 (2024)
+   PUBMED   39339470
+  REMARK    GeneRIF: A Multi-Spectroscopic and Molecular Docking Analysis of
+            the Biophysical Interaction between Food Polyphenols, Urolithins,
+            and Human Serum Albumin.
+REFERENCE   2  (residues 1 to 609)
+  AUTHORS   Cole,J., Guivarch,C., Wu,J., Stallcup,P., Pang,W.W., Zhang,C. and
+            Sacks,D.B.
+  TITLE     Plasma Glycated Albumin in Early Pregnancy and Gestational Diabetes
+            Mellitus: A Prospective and Longitudinal Study
+  JOURNAL   Diabetes Care 47 (9), 1593-1596 (2024)
+   PUBMED   38968411
+  REMARK    GeneRIF: Plasma Glycated Albumin in Early Pregnancy and Gestational
+            Diabetes Mellitus: A Prospective and Longitudinal Study.
+REFERENCE   3  (residues 1 to 609)
+  AUTHORS   Zirafi,O., Hermann,P.C. and Munch,J.
+  TITLE     Proteolytic processing of human serum albumin generates EPI-X4, an
+            endogenous antagonist of CXCR4
+  JOURNAL   J Leukoc Biol 99 (6), 863-868 (2016)
+   PUBMED   26965637
+  REMARK    Review article
+REFERENCE   4  (residues 1 to 609)
+  AUTHORS   Ha,C.E. and Bhagavan,N.V.
+  TITLE     Novel insights into the pleiotropic effects of human serum albumin
+            in health and disease
+  JOURNAL   Biochim Biophys Acta 1830 (12), 5486-5493 (2013)
+   PUBMED   23602811
+  REMARK    Review article
+REFERENCE   5  (residues 1 to 609)
+  AUTHORS   Sugio,S., Kashima,A., Mochizuki,S., Noda,M. and Kobayashi,K.
+  TITLE     Crystal structure of human serum albumin at 2.5 A resolution
+  JOURNAL   Protein Eng 12 (6), 439-446 (1999)
+   PUBMED   10388840
+REFERENCE   6  (residues 1 to 609)
+  AUTHORS   Urano,Y., Watanabe,K., Sakai,M. and Tamaoki,T.
+  TITLE     The human albumin gene. Characterization of the 5' and 3' flanking
+            regions and the polymorphic gene transcripts
+  JOURNAL   J Biol Chem 261 (7), 3244-3251 (1986)
+   PUBMED   2419329
+REFERENCE   7  (residues 1 to 609)
+  AUTHORS   Hawkins,J.W. and Dugaiczyk,A.
+  TITLE     The human serum albumin gene: structure of a unique locus
+  JOURNAL   Gene 19 (1), 55-58 (1982)
+   PUBMED   6292049
+REFERENCE   8  (residues 1 to 609)
+  AUTHORS   Dugaiczyk,A., Law,S.W. and Dennison,O.E.
+  TITLE     Nucleotide sequence and the encoded amino acids of human serum
+            albumin mRNA
+  JOURNAL   Proc Natl Acad Sci U S A 79 (1), 71-75 (1982)
+   PUBMED   6275391
+REFERENCE   9  (residues 1 to 609)
+  AUTHORS   Heaney-Kieras,J. and King,T.P.
+  TITLE     Limited pepsin digestion of human plasma albumin
+  JOURNAL   J Biol Chem 252 (12), 4326-4329 (1977)
+   PUBMED   325004
+REFERENCE   10 (residues 1 to 609)
+  AUTHORS   Meloun,B., Moravek,L. and Kostka,V.
+  TITLE     Complete amino acid sequence of human serum albumin
+  JOURNAL   FEBS Lett 58 (1), 134-137 (1975)
+   PUBMED   1225573
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DB186399.1, DA642320.1,
+            DQ986150.1, N53869.1 and AC108157.3.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            Summary: This gene encodes the most abundant protein in human
+            blood. This protein functions in the regulation of blood plasma
+            colloid osmotic pressure and acts as a carrier protein for a wide
+            range of endogenous molecules including hormones, fatty acids, and
+            metabolites, as well as exogenous drugs. Additionally, this protein
+            exhibits an esterase-like activity with broad substrate
+            specificity. The encoded preproprotein is proteolytically processed
+            to generate the mature protein. A peptide derived from this
+            protein, EPI-X4, is an endogenous inhibitor of the CXCR4 chemokine
+            receptor. [provided by RefSeq, Jul 2016].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC036003.1, SRR5189664.159361.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1970526, SAMEA2142680
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            coronavirus related                :: relevant for COVID-19
+                                                  prognosis
+            gene product(s) localized to mito. :: inferred from homology
+            MANE Ensembl match                 :: ENST00000295897.9/
+                                                  ENSP00000295897.4
+            RefSeq Select criteria             :: based on single
+                                                  protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..609
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="4"
+                     /map="4q13.3"
+     Protein         1..609
+                     /product="albumin preproprotein"
+                     /note="serum albumin"
+                     /calculated_mol_wt=67245
+     sig_peptide     1..18
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2141
+     Region          21..204
+                     /region_name="ALBUMIN"
+                     /note="serum albumin; smart00103"
+                     /db_xref="CDD:214517"
+     mat_peptide     25..609
+                     /product="Albumin. /id=PRO_0000001068"
+                     /note="propagated from UniProtKB/Swiss-Prot (P02768.2)"
+                     /calculated_mol_wt=66473
+     Site            28
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            29
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            36
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            44
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            order(51,55,70,91,95,98,123,126..127)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            65
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            75
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            82
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039,
+                     ECO:0007744|PubMed:18318008, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P02768.2)"
+     Site            88
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            89
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            97
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            107
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            117
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            130
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            order(159,162..163,166,182,185)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            160
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            161
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            183
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            186
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            198
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            205
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Region          214..396
+                     /region_name="ALBUMIN"
+                     /note="serum albumin; smart00103"
+                     /db_xref="CDD:214517"
+     Site            214
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            219
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            223
+                     /site_type="other"
+                     /note="Aspirin-acetylated lysine; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            223
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:3759977,
+                     ECO:0000269|PubMed:6853480; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            229
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            236
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            order(243,247,262,281,285,288,311,314..315)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            249
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            257
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:15047055,
+                     ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            264
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            286
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            297
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P07724; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            298
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            300
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            305
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            310
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            337
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            341
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            342
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine, in variant
+                     Redhill. /id=CAR_000226; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            347
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            order(351,354..355,358,374,377)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            375
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:15047055,
+                     ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            383
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            396
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            402
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Region          404..594
+                     /region_name="ALBUMIN"
+                     /note="serum albumin; smart00103"
+                     /db_xref="CDD:214517"
+     Site            413
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            426
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     mat_peptide     432..447
+                     /product="EPI-X4"
+                     /experiment="EXISTENCE:mass spectrometry evidence
+                     [ECO:0001096][PMID:15054046]"
+                     /exception="alternative processing"
+                     /calculated_mol_wt=1830
+     Site            order(435,439,454,477,481,484,509,512..513)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            437
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            438
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            443
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            444
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            446
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            456
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            460
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            463
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            468
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            490
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            499
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            513
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            518
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine, in variant
+                     Casebrook. /id=CAR_000069; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            524
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            543
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            548
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            order(549,552..553,556,572,575)
+                     /site_type="binding"
+                     /db_xref="CDD:237982"
+     Site            549
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine.
+                     /evidence=ECO:0000269|PubMed:15047055,
+                     ECO:0000269|PubMed:3759977, ECO:0000269|PubMed:6706980,
+                     ECO:0000269|PubMed:6853480; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            558
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, alternate.
+                     /evidence=ECO:0000269|PubMed:3759977; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            558
+                     /site_type="methylation"
+                     /note="N6-methyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:24129315; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            560
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            562
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            565
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            569
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            581
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            584
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            588
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            597
+                     /site_type="glycosylation"
+                     /note="N-linked (Glc) (glycation) lysine, in vitro.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     Site            598
+                     /site_type="other"
+                     /note="Not glycated.
+                     /evidence=ECO:0000269|PubMed:15047055; propagated from
+                     UniProtKB/Swiss-Prot (P02768.2)"
+     CDS             1..609
+                     /gene="ALB"
+                     /gene_synonym="FDAHT; HSA; PRO0883; PRO0903; PRO1341"
+                     /coded_by="NM_000477.7:42..1871"
+                     /db_xref="CCDS:CCDS3555.1"
+                     /db_xref="GeneID:213"
+                     /db_xref="HGNC:HGNC:399"
+                     /db_xref="MIM:103600"
+ORIGIN      
+        1 mkwvtfisll flfssaysrg vfrrdahkse vahrfkdlge enfkalvlia faqylqqcpf
+       61 edhvklvnev tefaktcvad esaencdksl htlfgdklct vatlretyge madccakqep
+      121 ernecflqhk ddnpnlprlv rpevdvmcta fhdneetflk kylyeiarrh pyfyapellf
+      181 fakrykaaft eccqaadkaa cllpkldelr degkassakq rlkcaslqkf gerafkawav
+      241 arlsqrfpka efaevsklvt dltkvhtecc hgdllecadd radlakyice nqdsissklk
+      301 eccekpllek shciaevend empadlpsla adfveskdvc knyaeakdvf lgmflyeyar
+      361 rhpdysvvll lrlaktyett lekccaaadp hecyakvfde fkplveepqn likqncelfe
+      421 qlgeykfqna llvrytkkvp qvstptlvev srnlgkvgsk cckhpeakrm pcaedylsvv
+      481 lnqlcvlhek tpvsdrvtkc cteslvnrrp cfsalevdet yvpkefnaet ftfhadictl
+      541 sekerqikkq talvelvkhk pkatkeqlka vmddfaafve kcckaddket cfaeegkklv
+      601 aasqaalgl
+//
+

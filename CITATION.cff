@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this version of the code and processed-data archive."
+title: "Canine–human dry-eye tear proteomics: cross-species transferability audit"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/seefreewind/canine-kcs-tear-transferability"
+authors:
+  - family-names: Qiu
+    given-names: Ling
+    affiliation: The First Affiliated Hospital of Wenzhou Medical University
+  - family-names: Zhang
+    given-names: Yu
+    affiliation: The Second Affiliated Hospital of Wenzhou Medical University
+  - family-names: Xu
+    given-names: Sisi
+    affiliation: The First Affiliated Hospital of Wenzhou Medical University
+doi: "10.5281/zenodo.25367174"

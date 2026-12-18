@@ -1,0 +1,81 @@
+LOCUS       NP_001273899             345 aa            linear   MAM 17-JAN-2021
+DEFINITION  annexin A1 [Canis lupus familiaris].
+ACCESSION   NP_001273899 XP_533524
+VERSION     NP_001273899.1
+DBSOURCE    REFSEQ: accession NM_001286970.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 345)
+  AUTHORS   Chutipongtanate S, Fong-ngern K, Peerapen P and Thongboonkerd V.
+  TITLE     High calcium enhances calcium oxalate crystal binding capacity of
+            renal tubular cells via increased surface annexin A1 but impairs
+            their proliferation and healing
+  JOURNAL   J. Proteome Res. 11 (7), 3650-3663 (2012)
+   PUBMED   22640262
+  REMARK    GeneRIF: Annexin A1 (ANXA1), a membrane-associated calcium-binding
+            protein, was markedly increased on the apical surface of
+            high-calcium-exposed cells.
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            DN380016.1, DN870932.1, DN377829.1 and AJ536898.1.
+            
+            On Nov 21, 2013 this sequence version replaced XP_533524.2.
+            
+            Sequence Note: This RefSeq record was created from transcript data
+            from different breeds because no single transcript from the same
+            breed was available for the full length of the gene. The extent of
+            this transcript is supported by transcript alignments and
+            orthologous data.
+            
+            ##Evidence-Data-START##
+            RNAseq introns :: mixed/partial sample support SAMEA4547738,
+                              SAMEA4547739 [ECO:0000350]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            inferred exon combination :: based on alignments, homology
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..345
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="1"
+                     /map="1"
+     Protein         1..345
+                     /product="annexin A1"
+                     /note="annexin I"
+                     /calculated_mol_wt=38495
+     Region          47..111
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Region          118..183
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Region          202..267
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     Region          277..342
+                     /region_name="Annexin"
+                     /note="pfam00191"
+                     /db_xref="CDD:395139"
+     CDS             1..345
+                     /gene="ANXA1"
+                     /coded_by="NM_001286970.1:147..1184"
+                     /db_xref="GeneID:476322"
+                     /db_xref="VGNC:VGNC:37937"
+ORIGIN      
+        1 mamvseflkq awfieneeqe yietvkgskg gpgsavspyp sfnpssdvaa lhnaitvkgv
+       61 deatiidilt krnnaqrqqi kaaylqekgk pldealkkal sghleevvla llktpaqfda
+      121 delrgamkgl gtdedtldei lasrtnkeir einrvyreel krdlakdits dtsgdyrnal
+      181 lslakgdrse dfgvnddlad tdaralyeag errkgtdvnv fitilttray phlrqvfqky
+      241 rkyskhdmnk vldlemkgdi ekcltaivkc atskpmffae klheamkgsg trhktlirim
+      301 vsrseidmnd ikacyqklyg vslcqailde tkgdyekilv alcgd
+//
+

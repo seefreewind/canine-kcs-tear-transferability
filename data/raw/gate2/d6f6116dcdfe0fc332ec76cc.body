@@ -1,0 +1,228 @@
+LOCUS       NP_001129173             245 aa            linear   PRI 20-NOV-2025
+DEFINITION  14-3-3 protein zeta/delta [Homo sapiens].
+ACCESSION   NP_001129173
+VERSION     NP_001129173.1
+DBSOURCE    REFSEQ: accession NM_001135701.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 245)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 245)
+  AUTHORS   Khoroshkin,M., Buyan,A., Dodel,M., Navickas,A., Yu,J., Trejo,F.,
+            Doty,A., Baratam,R., Zhou,S., Lee,S.B., Joshi,T., Garcia,K.,
+            Choi,B., Miglani,S., Subramanyam,V., Modi,H., Carpenter,C.,
+            Markett,D., Corces,M.R., Mardakheh,F.K., Kulakovskiy,I.V. and
+            Goodarzi,H.
+  TITLE     Systematic identification of post-transcriptional regulatory
+            modules
+  JOURNAL   Nat Commun 15 (1), 7872 (2024)
+   PUBMED   39251607
+  REMARK    Erratum:[Nat Commun. 2024 Oct 28;15(1):9277. doi:
+            10.1038/s41467-024-52903-4. PMID: 39468017]
+REFERENCE   3  (residues 1 to 245)
+  AUTHORS   Lughmani,H., Patel,H. and Chakravarti,R.
+  TITLE     Structural Features and Physiological Associations of Human
+            14-3-3zeta Pseudogenes
+  JOURNAL   Genes (Basel) 15 (4), 399 (2024)
+   PUBMED   38674334
+  REMARK    GeneRIF: Structural Features and Physiological Associations of
+            Human 14-3-3zeta Pseudogenes.
+REFERENCE   4  (residues 1 to 245)
+  AUTHORS   Shi,L., Wang,X., Guo,S., Gou,H., Shang,H., Jiang,X., Wei,C.,
+            Wang,J., Li,C., Wang,L., Zhao,Z., Yu,W. and Yu,J.
+  TITLE     TMEM65 promotes gastric tumorigenesis by targeting YWHAZ to
+            activate PI3K-Akt-mTOR pathway and is a therapeutic target
+  JOURNAL   Oncogene 43 (13), 931-943 (2024)
+   PUBMED   38341472
+  REMARK    GeneRIF: TMEM65 promotes gastric tumorigenesis by targeting YWHAZ
+            to activate PI3K-Akt-mTOR pathway and is a therapeutic target.
+REFERENCE   5  (residues 1 to 245)
+  AUTHORS   Mukherjee,S., Roy,S., Mukherjee,S., Harikishore,A., Bhunia,A. and
+            Mandal,A.K.
+  TITLE     14-3-3 interaction with phosphodiesterase 8A sustains PKA signaling
+            and downregulates the MAPK pathway
+  JOURNAL   J Biol Chem 300 (3), 105725 (2024)
+   PUBMED   38325743
+  REMARK    GeneRIF: 14-3-3 interaction with phosphodiesterase 8A sustains PKA
+            signaling and downregulates the MAPK pathway.
+REFERENCE   6  (residues 1 to 245)
+  AUTHORS   Koyama,S., Williams,L.T. and Kikuchi,A.
+  TITLE     Characterization of the interaction of Raf-1 with ras p21 or 14-3-3
+            protein in intact cells
+  JOURNAL   FEBS Lett 368 (2), 321-325 (1995)
+   PUBMED   7628630
+REFERENCE   7  (residues 1 to 245)
+  AUTHORS   Liu,D., Bienkowska,J., Petosa,C., Collier,R.J., Fu,H. and
+            Liddington,R.
+  TITLE     Crystal structure of the zeta isoform of the 14-3-3 protein
+  JOURNAL   Nature 376 (6536), 191-194 (1995)
+   PUBMED   7603574
+REFERENCE   8  (residues 1 to 245)
+  AUTHORS   Sato,T., Irie,S., Kitada,S. and Reed,J.C.
+  TITLE     FAP-1: a protein tyrosine phosphatase that associates with Fas
+  JOURNAL   Science 268 (5209), 411-415 (1995)
+   PUBMED   7536343
+REFERENCE   9  (residues 1 to 245)
+  AUTHORS   Kawamoto,S., Shoji,M., Setoguchi,Y., Kato,M., Hashizume,S.,
+            Ichikawa,A., Osada,K., Katakura,Y., Tachibana,H. and Murakami,H.
+  TITLE     Molecular cloning of the 31 kDa cytosolic phospholipase A2, as an
+            antigen recognized by the lung cancer-specific human monoclonal
+            antibody, AE6F4
+  JOURNAL   Cytotechnology 17 (2), 103-108 (1995)
+   PUBMED   7547034
+REFERENCE   10 (residues 1 to 245)
+  AUTHORS   Zupan,L.A., Steffens,D.L., Berry,C.A., Landt,M. and Gross,R.W.
+  TITLE     Cloning and expression of a human 14-3-3 protein mediating
+            phospholipolysis. Identification of an arachidonoyl-enzyme
+            intermediate during catalysis
+  JOURNAL   J Biol Chem 267 (13), 8707-8710 (1992)
+   PUBMED   1577711
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from CR996247.1, CN276627.1,
+            BC072426.1, BM783874.1 and AC027373.11.
+            
+            Summary: This gene product belongs to the 14-3-3 family of proteins
+            which mediate signal transduction by binding to
+            phosphoserine-containing proteins. This highly conserved protein
+            family is found in both plants and mammals, and this protein is 99%
+            identical to the mouse, rat and sheep orthologs. The encoded
+            protein interacts with IRS1 protein, suggesting a role in
+            regulating insulin sensitivity. Several transcript variants that
+            differ in the 5' UTR but that encode the same protein have been
+            identified for this gene. [provided by RefSeq, Oct 2008].
+            
+            Transcript Variant: This variant (5) differs in the 5' UTR compared
+            to variant 2. All six transcripts encode the same protein.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803613.61505.1,
+                                           DRR138512.560119.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2145743 [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..245
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="8"
+                     /map="8q22.3"
+     Protein         1..245
+                     /product="14-3-3 protein zeta/delta"
+                     /note="14-3-3 delta; tyrosine 3-monooxygenase/tryptophan
+                     5-monooxygenase activation protein, delta polypeptide;
+                     14-3-3 zeta; phospholipase A2; protein kinase C inhibitor
+                     protein-1; tyrosine 3/tryptophan 5 -monooxygenase
+                     activation protein, zeta polypeptide; 14-3-3
+                     protein/cytosolic phospholipase A2; epididymis secretory
+                     protein Li 93; tyrosine 3-monooxygenase/tryptophan
+                     5-monooxygenase activation protein, zeta polypeptide;
+                     epididymis secretory protein Li 3; epididymis luminal
+                     protein 4"
+                     /calculated_mol_wt=27614
+     Site            1
+                     /site_type="acetylation"
+                     /note="N-acetylmethionine. /evidence=ECO:0000269|Ref.8,
+                     ECO:0007744|PubMed:22223895, ECO:0007744|PubMed:22814378,
+                     ECO:0007744|PubMed:25944712; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Region          2..230
+                     /region_name="14-3-3_beta_zeta"
+                     /note="14-3-3 beta and zeta isoforms of 14-3-3 protein;
+                     cd10022"
+                     /db_xref="CDD:206758"
+     Site            3
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            order(5,8..9,12..13,15..16,18,21,58,61,65,75,78..79,82,
+                     85..86,89)
+                     /site_type="other"
+                     /note="dimer interface [polypeptide binding]"
+                     /db_xref="CDD:206758"
+     Site            order(41..42,45..46,49,117,120,127..128,165,169,172..173,
+                     176,209..213,216..217,220,224)
+                     /site_type="other"
+                     /note="peptide binding site [polypeptide binding]"
+                     /db_xref="CDD:206758"
+     Site            56
+                     /site_type="other"
+                     /note="Interaction with phosphoserine on interacting
+                     protein. /evidence=ECO:0000250|UniProtKB:P63103;
+                     propagated from UniProtKB/Swiss-Prot (P63104.1)"
+     Site            58
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by PKA and PKB/AKT1.
+                     /evidence=ECO:0000269|PubMed:11956222,
+                     ECO:0000269|PubMed:12865427, ECO:0000269|PubMed:15883165,
+                     ECO:0000269|PubMed:16376338; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            68
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            127
+                     /site_type="other"
+                     /note="Interaction with phosphoserine on interacting
+                     protein. /evidence=ECO:0000250|UniProtKB:P63103;
+                     propagated from UniProtKB/Swiss-Prot (P63104.1)"
+     Site            184
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by MAPK8.
+                     /evidence=ECO:0000269|PubMed:15071501,
+                     ECO:0000269|PubMed:15696159; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            207
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            210
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P63102; propagated from
+                     UniProtKB/Swiss-Prot (P63104.1)"
+     Site            232
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by CK1.
+                     /evidence=ECO:0000269|PubMed:31024343,
+                     ECO:0000269|PubMed:9360956, ECO:0007744|PubMed:20068231;
+                     propagated from UniProtKB/Swiss-Prot (P63104.1)"
+     CDS             1..245
+                     /gene="YWHAZ"
+                     /gene_synonym="14-3-3-zeta; HEL-S-3; HEL-S-93; HEL4;
+                     KCIP-1; POPCHAS; YWHAD"
+                     /coded_by="NM_001135701.2:139..876"
+                     /db_xref="CCDS:CCDS6290.1"
+                     /db_xref="GeneID:7534"
+                     /db_xref="HGNC:HGNC:12855"
+                     /db_xref="MIM:601288"
+ORIGIN      
+        1 mdknelvqka klaeqaeryd dmaacmksvt eqgaelsnee rnllsvaykn vvgarrsswr
+       61 vvssieqkte gaekkqqmar eyrekietel rdicndvlsl lekflipnas qaeskvfylk
+      121 mkgdyyryla evaagddkkg ivdqsqqayq eafeiskkem qpthpirlgl alnfsvfyye
+      181 ilnspekacs laktafdeai aeldtlsees ykdstlimql lrdnltlwts dtqgdeaeag
+      241 eggen
+//
+

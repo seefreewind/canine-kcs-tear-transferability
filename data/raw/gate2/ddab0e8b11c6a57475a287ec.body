@@ -1,0 +1,407 @@
+LOCUS       NP_000055               1663 aa            linear   PRI 09-SEP-2026
+DEFINITION  complement C3 preproprotein [Homo sapiens].
+ACCESSION   NP_000055
+VERSION     NP_000055.2
+DBSOURCE    REFSEQ: accession NM_000064.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 1663)
+  AUTHORS   Li,Y., Perera,L., He,R.S., Baptissart,M., Petrovich,R.M. and
+            Morgan,M.
+  TITLE     TENT5C functions as a corepressor in the ligand-bound
+            glucocorticoid receptor and estrogen receptor alpha complexes
+  JOURNAL   FEBS J 292 (19), 5168-5184 (2025)
+   PUBMED   40421654
+REFERENCE   2  (residues 1 to 1663)
+  AUTHORS   Donado,C.A., Theisen,E., Zhang,F., Nathan,A., Fairfield,M.L.,
+            Rupani,K.V., Jones,D., Johannes,K.P., Raychaudhuri,S., Dwyer,D.F.,
+            Jonsson,A.H. and Brenner,M.B.
+  CONSRTM   Accelerating Medicines Partnership RA/SLE Network
+  TITLE     Granzyme K activates the entire complement cascade
+  JOURNAL   Nature 641 (8061), 211-221 (2025)
+   PUBMED   39914456
+REFERENCE   3  (residues 1 to 1663)
+  AUTHORS   Ge,T.Q., Guan,P.P. and Wang,P.
+  TITLE     Complement 3a induces the synapse loss via C3aR in
+            mitochondria-dependent NLRP3 activating mechanisms during the
+            development and progression of Alzheimer's disease
+  JOURNAL   Neurosci Biobehav Rev 165, 105868 (2024)
+   PUBMED   39218048
+  REMARK    GeneRIF: Complement 3a induces the synapse loss via C3aR in
+            mitochondria-dependent NLRP3 activating mechanisms during the
+            development and progression of Alzheimer's disease.
+            Review article
+REFERENCE   4  (residues 1 to 1663)
+  AUTHORS   Zimmer,J., Hobkirk,J., Mohamed,F., Browning,M.J. and Stover,C.M.
+  TITLE     On the Functional Overlap between Complement and Anti-Microbial
+            Peptides
+  JOURNAL   Front Immunol 5, 689 (2015)
+   PUBMED   25646095
+  REMARK    Review article
+REFERENCE   5  (residues 1 to 1663)
+  AUTHORS   Nordahl,E.A., Rydengard,V., Nyberg,P., Nitsche,D.P., Morgelin,M.,
+            Malmsten,M., Bjorck,L. and Schmidtchen,A.
+  TITLE     Activation of the complement system generates antibacterial
+            peptides
+  JOURNAL   Proc Natl Acad Sci U S A 101 (48), 16879-16884 (2004)
+   PUBMED   15550543
+  REMARK    GeneRIF: A peptide (C3a) derived from the complement C3 protein has
+            antimicrobial activity against E. coli, P. aeruginosa, E. faecalis,
+            and C. albicans.
+REFERENCE   6  (residues 1 to 1663)
+  AUTHORS   Martin,B. and Smith,R.J.H.
+  TITLE     C3 Glomerulopathy
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301598
+REFERENCE   7  (residues 1 to 1663)
+  AUTHORS   Noris,M., Bresin,E., Mele,C. and Remuzzi,G.
+  TITLE     Genetic Atypical Hemolytic-Uremic Syndrome
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301541
+REFERENCE   8  (residues 1 to 1663)
+  AUTHORS   de Bruijn,M.H. and Fey,G.H.
+  TITLE     Human complement component C3: cDNA coding sequence and derived
+            primary structure
+  JOURNAL   Proc Natl Acad Sci U S A 82 (3), 708-712 (1985)
+   PUBMED   2579379
+REFERENCE   9  (residues 1 to 1663)
+  AUTHORS   Fearon,D.T.
+  TITLE     Activation of the alternative complement pathway
+  JOURNAL   CRC Crit Rev Immunol 1 (1), 1-32 (1979)
+   PUBMED   162484
+  REMARK    Review article
+REFERENCE   10 (residues 1 to 1663)
+  AUTHORS   Schreiber,R.D., Pangburn,M.K., Lesavre,P.H. and
+            Muller-Eberhard,H.J.
+  TITLE     Initiation of the alternative pathway of complement: recognition of
+            activators by bound C3b and assembly of the entire pathway from six
+            isolated proteins
+  JOURNAL   Proc Natl Acad Sci U S A 75 (8), 3948-3952 (1978)
+   PUBMED   279011
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AK299114.1, K02765.1,
+            BC150179.1, BC150299.1, AC008760.7 and AA025232.1.
+            
+            On Sep 22, 2006 this sequence version replaced NP_000055.1.
+            
+            Summary: Complement component C3 plays a central role in the
+            activation of complement system. Its activation is required for
+            both classical and alternative complement activation pathways. The
+            encoded preproprotein is proteolytically processed to generate
+            alpha and beta subunits that form the mature protein, which is then
+            further processed to generate numerous peptide products. The C3a
+            peptide, also known as the C3a anaphylatoxin, modulates
+            inflammation and possesses antimicrobial activity. Mutations in
+            this gene are associated with atypical hemolytic uremic syndrome
+            and age-related macular degeneration in human patients. [provided
+            by RefSeq, Nov 2015].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC150299.1, SRR1660807.97673.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMN04284274 [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match                 :: ENST00000245907.11/
+                                                  ENSP00000245907.4
+            Protein has antimicrobial activity :: PMID: 15550543
+            RefSeq Select criteria             :: based on single
+                                                  protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..1663
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19p13.3"
+     Protein         1..1663
+                     /product="complement C3 preproprotein"
+                     /EC_number="3.4.21.43"
+                     /note="acylation-stimulating protein cleavage product;
+                     prepro-C3; C3a anaphylatoxin; complement component C3a;
+                     complement component C3b; epididymis secretory sperm
+                     binding protein Li 62p; C3 and PZP-like
+                     alpha-2-macroglobulin domain-containing protein 1;
+                     complement component 3"
+                     /calculated_mol_wt=184952
+     sig_peptide     1..22
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2215
+     mat_peptide     23..1663
+                     /product="Complement C3. /id=PRO_0000005907"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=184952
+     mat_peptide     23..667
+                     /product="Complement C3 beta chain.
+                     /evidence=ECO:0000305|PubMed:16177781. /id=PRO_0000005908"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=71317
+     Region          23..124
+                     /region_name="MG1"
+                     /note="Macroglobulin domain MG1; pfam17790"
+                     /db_xref="CDD:465508"
+     Site            38
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            70
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            85
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:12754519,
+                     ECO:0000269|PubMed:16263699, ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:17051150, ECO:0000269|PubMed:17684013,
+                     ECO:0000269|PubMed:19159218, ECO:0000269|PubMed:2579379;
+                     propagated from UniProtKB/Swiss-Prot (P01024.2)"
+     Region          <128..1338
+                     /region_name="YfaS"
+                     /note="Uncharacterized conserved protein YfaS,
+                     alpha-2-macroglobulin family [General function prediction
+                     only]; COG2373"
+                     /db_xref="CDD:441940"
+     Site            297
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            303
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            541..542
+                     /site_type="other"
+                     /note="(Microbial infection) Cleavage, by S.pyogenes SpeB.
+                     /evidence=ECO:0000269|PubMed:18160402; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     mat_peptide     569..667
+                     /product="C3-beta-c.
+                     /evidence=ECO:0000250|UniProtKB:P01026.
+                     /id=PRO_0000430430"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=10531
+     mat_peptide     672..1663
+                     /product="Complement C3 alpha chain. /id=PRO_0000005909"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=113029
+     mat_peptide     672..748
+                     /product="complement C3"
+                     /experiment="DESCRIPTION:antimicrobial
+                     peptide[PMID:15550543]"
+                     /exception="alternative processing"
+                     /calculated_mol_wt=9095
+     mat_peptide     672..747
+                     /product="Acylation stimulating protein.
+                     /id=PRO_0000419935"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=8939
+     Site            672
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            744..745
+                     /site_type="other"
+                     /note="(Microbial infection) Cleavage, by N.meningitidis
+                     NalP. /evidence=ECO:0000269|PubMed:24367091; propagated
+                     from UniProtKB/Swiss-Prot (P01024.2)"
+     Site            747..748
+                     /site_type="cleavage"
+                     /note="Cleavage, by carboxypeptidases.
+                     /evidence=ECO:0000269|PubMed:4098172,
+                     ECO:0000269|PubMed:6968751; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            748..749
+                     /site_type="cleavage"
+                     /note="Cleavage, by C3 convertase.
+                     /evidence=ECO:0000305|PubMed:16177781; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     mat_peptide     749..1663
+                     /product="Complement C3b.
+                     /evidence=ECO:0000305|PubMed:16177781. /id=PRO_0000005911"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=103952
+     mat_peptide     749..954
+                     /product="Complement C3c alpha' chain fragment 1.
+                     /id=PRO_0000005912"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=23590
+     Region          770..866
+                     /region_name="A2M"
+                     /note="Alpha-2-macroglobulin family; pfam00207"
+                     /db_xref="CDD:459711"
+     Site            939
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:17051150;
+                     propagated from UniProtKB/Swiss-Prot (P01024.2)"
+     Region          954..973
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+     Site            954..955
+                     /site_type="cleavage"
+                     /note="Cleavage, by factor I.
+                     /evidence=ECO:0000305|PubMed:28671664; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     mat_peptide     955..1303
+                     /product="Complement C3dg fragment. /id=PRO_0000005913"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=38906
+     mat_peptide     955..1001
+                     /product="Complement C3g fragment. /id=PRO_0000005914"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=5137
+     Site            968
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Region          996..1282
+                     /region_name="complement_C3_C4_C5"
+                     /note="Proteins similar to C3, C4 and C5 of vertebrate
+                     complement. The vertebrate complement system, comprised of
+                     a large number of distinct plasma proteins, is an effector
+                     of both the acquired and innate immune systems. The point
+                     of convergence of the...; cd02896"
+                     /db_xref="CDD:239226"
+     mat_peptide     1002..1303
+                     /product="Complement C3d fragment.
+                     /evidence=ECO:0000305|PubMed:9596584. /id=PRO_0000005915"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=33787
+     Site            order(1010,1012..1013,1016,1059,1069,1072,1123,1125..1126,
+                     1266)
+                     /site_type="other"
+                     /note="surface patch"
+                     /db_xref="CDD:239226"
+     Site            order(1010..1013,1126)
+                     /site_type="active"
+                     /db_xref="CDD:239226"
+     Site            1010..1013
+                     /site_type="active"
+                     /note="thioester region [active]"
+                     /db_xref="CDD:239226"
+     Site            order(1112,1116,1118,1126,1131..1132)
+                     /site_type="other"
+                     /note="specificity defining residues"
+                     /db_xref="CDD:239226"
+     Site            1303..1304
+                     /site_type="cleavage"
+                     /note="Cleavage, by factor I.
+                     /evidence=ECO:0000305|PubMed:28671664; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     mat_peptide     1304..1320
+                     /product="Complement C3f fragment.
+                     /evidence=ECO:0000269|PubMed:8376604. /id=PRO_0000005916"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=2021
+     Site            1320..1321
+                     /site_type="cleavage"
+                     /note="Cleavage, by factor I.
+                     /evidence=ECO:0000305|PubMed:28671664; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     mat_peptide     1321..1663
+                     /product="Complement C3c alpha' chain fragment 2.
+                     /id=PRO_0000273948"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+                     /calculated_mol_wt=39489
+     Site            1321
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Region          1396..1494
+                     /region_name="A2M_recep"
+                     /note="A-macroglobulin receptor binding domain; pfam07677"
+                     /db_xref="CDD:462226"
+     Region          1513..1661
+                     /region_name="NTR_complement_C3"
+                     /note="NTR/C345C domain, complement C3 subfamily; The NTR
+                     domain found in complement C3 is also known as the C345C
+                     domain because it occurs at the C-terminus of complement
+                     C3, C4 and C5. Complement C3 plays a pivotal role in the
+                     activation of the complement...; cd03583"
+                     /db_xref="CDD:239638"
+     Site            1573
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Site            1617
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16335952; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     Region          1634..1659
+                     /region_name="Interaction with CFP/properdin.
+                     /evidence=ECO:0000269|PubMed:28264884,
+                     ECO:0000269|PubMed:31507604"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01024.2)"
+     Site            1663
+                     /site_type="other"
+                     /note="Coordinates Mg(2+) for interaction with Complement
+                     factor B Bb fragment (CFB).
+                     /evidence=ECO:0000269|PubMed:28264884,
+                     ECO:0000269|PubMed:31507604; propagated from
+                     UniProtKB/Swiss-Prot (P01024.2)"
+     CDS             1..1663
+                     /gene="C3"
+                     /gene_synonym="AHUS5; ARMD9; ASP; C3a; C3b; CPAMD1;
+                     HEL-S-62p"
+                     /coded_by="NM_000064.4:62..5053"
+                     /db_xref="CCDS:CCDS32883.1"
+                     /db_xref="GeneID:718"
+                     /db_xref="HGNC:HGNC:1318"
+                     /db_xref="MIM:120700"
+ORIGIN      
+        1 mgptsgpsll llllthlpla lgspmysiit pnilrlesee tmvleahdaq gdvpvtvtvh
+       61 dfpgkklvls sektvltpat nhmgnvtfti panrefksek grnkfvtvqa tfgtqvvekv
+      121 vlvslqsgyl fiqtdktiyt pgstvlyrif tvnhkllpvg rtvmvnienp egipvkqdsl
+      181 ssqnqlgvlp lswdipelvn mgqwkirayy enspqqvfst efevkeyvlp sfevivepte
+      241 kfyyiynekg levtitarfl ygkkvegtaf vifgiqdgeq rislpeslkr ipiedgsgev
+      301 vlsrkvlldg vqnpraedlv gkslyvsatv ilhsgsdmvq aersgipivt spyqihftkt
+      361 pkyfkpgmpf dlmvfvtnpd gspayrvpva vqgedtvqsl tqgdgvakls inthpsqkpl
+      421 sitvrtkkqe lseaeqatrt mqalpystvg nsnnylhlsv lrtelrpget lnvnfllrmd
+      481 raheakiryy tylimnkgrl lkagrqvrep gqdlvvlpls ittdfipsfr lvayytliga
+      541 sgqrevvads vwvdvkdscv gslvvksgqs edrqpvpgqq mtlkiegdhg arvvlvavdk
+      601 gvfvlnkknk ltqskiwdvv ekadigctpg sgkdyagvfs dagltftsss gqqtaqrael
+      661 qcpqpaarrr rsvqltekrm dkvgkypkel rkccedgmre npmrfscqrr trfislgeac
+      721 kkvfldccny itelrrqhar ashlglarsn ldediiaeen ivsrsefpes wlwnvedlke
+      781 ppkngistkl mniflkdsit tweilavsms dkkgicvadp fevtvmqdff idlrlpysvv
+      841 rneqveirav lynyrqnqel kvrvellhnp afcslattkr rhqqtvtipp ksslsvpyvi
+      901 vplktglqev evkaavyhhf isdgvrkslk vvpegirmnk tvavrtldpe rlgregvqke
+      961 dippadlsdq vpdtesetri llqgtpvaqm tedavdaerl khlivtpsgc geqnmigmtp
+     1021 tviavhylde teqwekfgle krqgalelik kgytqqlafr qpssafaafv krapstwlta
+     1081 yvvkvfslav nliaidsqvl cgavkwlile kqkpdgvfqe dapvihqemi gglrnnnekd
+     1141 maltafvlis lqeakdicee qvnslpgsit kagdfleany mnlqrsytva iagyalaqmg
+     1201 rlkgpllnkf lttakdknrw edpgkqlynv eatsyallal lqlkdfdfvp pvvrwlneqr
+     1261 yygggygstq atfmvfqala qyqkdapdhq elnldvslql psrsskithr ihwesasllr
+     1321 seetkenegf tvtaegkgqg tlsvvtmyha kakdqltcnk fdlkvtikpa petekrpqda
+     1381 kntmileict ryrgdqdatm sildismmtg fapdtddlkq langvdryis kyeldkafsd
+     1441 rntliiyldk vshseddcla fkvhqyfnve liqpgavkvy ayynleesct rfyhpekedg
+     1501 klnklcrdel crcaeencfi qksddkvtle erldkacepg vdyvyktrlv kvqlsndfde
+     1561 yimaieqtik sgsdevqvgq qrtfispikc realkleekk hylmwglssd fwgekpnlsy
+     1621 iigkdtwveh wpeedecqde enqkqcqdlg aftesmvvfg cpn
+//
+

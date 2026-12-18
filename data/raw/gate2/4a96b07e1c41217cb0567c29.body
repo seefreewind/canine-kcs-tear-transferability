@@ -1,0 +1,61 @@
+LOCUS       XP_038357653             289 aa            linear   MAM 06-JAN-2021
+DEFINITION  14-3-3 protein zeta/delta-like isoform X2 [Canis lupus familiaris].
+ACCESSION   XP_038357653
+VERSION     XP_038357653.1
+DBLINK      BioProject: PRJNA643631
+DBSOURCE    REFSEQ: accession XM_038501725.1
+KEYWORDS    RefSeq; includes ab initio.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049278.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            ab initio :: 15% of CDS bases
+            ##RefSeq-Attributes-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..289
+                     /organism="Canis lupus familiaris"
+                     /isolate="Zoey"
+                     /sub_species="familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="18"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="Great Dane"
+     Protein         1..289
+                     /product="14-3-3 protein zeta/delta-like isoform X2"
+                     /calculated_mol_wt=32525
+     CDS             1..289
+                     /gene="LOC100855903"
+                     /coded_by="XM_038501725.1:1..870"
+                     /db_xref="GeneID:100855903"
+ORIGIN      
+        1 mtpkavsdrv yelpsqswcq rivlstrqnv ekkmvsssvn iyetghknel vqkaklaeqa
+       61 eryddmaacm ksvteqgael sneernllsv ayknvvgarr sswrvvssie qktegaekkq
+      121 qmareyreki etelrdicnd vlsllekfli pnasqaeskv fclkmkgdyy rylaevaagd
+      181 dkkgivdqsq qanqeafeis kkemqpthpi rlglalnfsv fyyeilnspe kacslaktaf
+      241 deaiaeldtl seesykdstl imqllrdnlt lwtsdtqgde aeageggen
+//
+

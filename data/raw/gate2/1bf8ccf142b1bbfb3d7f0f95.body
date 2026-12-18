@@ -1,0 +1,65 @@
+LOCUS       NP_001332964             597 aa            linear   MAM 03-FEB-2021
+DEFINITION  keratin, type II cytoskeletal 5 [Canis lupus familiaris].
+ACCESSION   NP_001332964 XP_003433559
+VERSION     NP_001332964.1
+DBSOURCE    REFSEQ: accession NM_001346035.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            JAAUVH010000362.1.
+            
+            On Sep 21, 2016 this sequence version replaced XP_003433559.1.
+            
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+            
+            ##Evidence-Data-START##
+            RNAseq introns :: single sample supports all introns SAMEA4547742,
+                              SAMN11526747 [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            inferred exon combination :: based on alignments, homology
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..597
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="27"
+                     /map="27"
+                     /breed="Labrador retriever"
+     Protein         1..597
+                     /product="keratin, type II cytoskeletal 5"
+                     /calculated_mol_wt=62686
+     Region          16..165
+                     /region_name="Keratin_2_head"
+                     /note="Keratin type II head; pfam16208"
+                     /db_xref="CDD:465068"
+     Region          168..481
+                     /region_name="Filament"
+                     /note="Intermediate filament protein; pfam00038"
+                     /db_xref="CDD:459643"
+     CDS             1..597
+                     /gene="KRT5"
+                     /coded_by="NM_001346035.1:113..1906"
+                     /db_xref="GeneID:100687760"
+ORIGIN      
+        1 msrqssvsfr sggsrsfsaa saitpsvsrt sftsvsrsgg ggggfgrvsl ggacgaggyg
+       61 srslynlggs krisistsgg gfrnrfgaga gagggygfgg gagsgfgfgg gagagfglgg
+      121 gagfgggfgg pgfpvcppgg iqevtvnqsl ltplnlqidp tiqrvrteer eqiktlnnkf
+      181 asfidkvrfl eqqnkvldtk wtllqeqgtk tvrqnleplf eqyinnlrrq ldsilgergr
+      241 ldselrnmqd lvedfknkye deinkrttae nefvmlkkdv daaymnkvel eakvdalmde
+      301 infmkmffea elsqmqthvs dtsvvlsmdn nrsldldsii aevkaqyedi anrsrteaes
+      361 wyqtkyeelq qtagrhgddl rntkqeisem nrmiqrlrae idnvkkqcan lqnaiadaeq
+      421 rgelalkdak nklaeleeal qkakqdmarl lreyqelmnt klaldveiat yrkllegeec
+      481 rlsgegvgpv nisvitnsms saygggsgfg ggsgfggglg gglggglggg lggggsgsyy
+      541 ssssggvglg gglsvggsgf sagsgrslgm gfgsgggsss svkfvsttss srksfks
+//
+

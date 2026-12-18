@@ -1,0 +1,19 @@
+canine_group	ortholog_key	human_gene_symbol	consensus_direction	n_parent_studies	parent_studies	source_directions_json	source_protein_names
+Canine-CsA	HSPB1	HSPB1	DOWN	1	10.14202/vetworld.2021.1711-1717	"[""DOWN""]"	Heat shock protein beta-1
+Canine-CsA	S100A12	S100A12	DOWN	1	10.14202/vetworld.2021.1711-1717	"[""DOWN""]"	Protein S100-A12
+Canine-KCS	ALB	ALB	UP	1	10.3390/ani16020160	"[""UP""]"	Serum albumin
+Canine-KCS	HSPB1	HSPB1	UP	1	10.14202/vetworld.2021.1711-1717	"[""UP""]"	Heat shock protein beta-1
+Canine-KCS	KRT1	KRT1	UP	1	10.14202/vetworld.2021.1711-1717	"[""UP""]"	Keratin, type II cytoskeletal 1
+Canine-KCS	KRT5	KRT5	UP	1	10.14202/vetworld.2021.1711-1717	"[""UP""]"	Keratin, type II cytoskeletal 5
+Canine-KCS	LTF	LTF	UP	1	10.3390/ani16020160	"[""UP""]"	Lactotransferrin isoform 1
+Canine-KCS	LYZ	LYZ	DOWN	1	10.14202/vetworld.2021.1711-1717	"[""DOWN""]"	Lysozyme C
+Canine-KCS	S100A12	S100A12	UP	1	10.14202/vetworld.2021.1711-1717	"[""UP""]"	Protein S100-A12
+Canine-NonKCS-Control	FLOT1	FLOT1	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Flotillin-1
+Canine-NonKCS-Control	GCC2	GCC2	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	GRIP and coiled-coil domain-containing protein 2
+Canine-NonKCS-Control	LMNA	LMNA	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Prelamin A/C,
+Canine-NonKCS-Control	PARP12	PARP12	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Protein mono-ADP ribosyltransferase
+Canine-NonKCS-Control	PI4K2A	PI4K2A	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Phosphatidylinositol 4-kinase type 2-alpha
+Canine-NonKCS-Control	PMCH	PMCH	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Pro-MCH
+Canine-NonKCS-Control	SERPINB3	SERPINB3	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Serpin B3
+Canine-NonKCS-Control	SRCIN1	SRCIN1	UP	1	10.3390/ani10122416	"[""UP""]"	SRC kinase signaling inhibitor 1
+Canine-NonKCS-Control	TTC36	TTC36	DOWN	1	10.3390/ani10122416	"[""DOWN""]"	Tetratricopeptide repeat protein 36

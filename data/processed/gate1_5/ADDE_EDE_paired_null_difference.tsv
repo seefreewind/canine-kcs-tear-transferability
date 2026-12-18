@@ -1,0 +1,17 @@
+scope_analysis	estimand	background	contrast	A_overlap_n	B_overlap_n	overlap_count_delta	sign_rate_delta	p_overlap_delta_empirical	p_sign_delta_empirical	null_valid_paired_sign_replicates	permutation_B	seed	fdr_overlap_delta_empirical	fdr_sign_delta_empirical	fdr_family_size	source_sensitivity
+bidirectional_only	directional_core	U_union	A_minus_B	1	0	1	NA	0.03699630037	NA	72	10000	20261216	0.151133822788	NA	192	primary_include_flagged_source
+bidirectional_only	directional_core	U_L1_baseline	A_minus_B	1	0	1	NA	0.032296770323	NA	0	10000	20261216	0.134803910913	NA	192	primary_include_flagged_source
+bidirectional_only	all_reported_directional	U_union	A_minus_B	6	4	2	0.25	0.0801919808019	0.171855088294	5492	10000	20261216	0.233285762333	0.439949026033	192	primary_include_flagged_source
+bidirectional_only	all_reported_directional	U_L1_baseline	A_minus_B	4	3	1	0.166666666667	0.118788121188	0.12854368932	2574	10000	20261216	0.34040775027	0.362946887493	192	primary_include_flagged_source
+all_scopes	directional_core	U_union	A_minus_B	1	0	1	NA	0.145885411459	NA	103	10000	20261216	0.400142842859	NA	192	primary_include_flagged_source
+all_scopes	directional_core	U_L1_baseline	A_minus_B	1	0	1	NA	0.032296770323	NA	0	10000	20261216	0.134803910913	NA	192	primary_include_flagged_source
+all_scopes	all_reported_directional	U_union	A_minus_B	6	4	2	0.25	0.159684031597	0.253326421289	5786	10000	20261216	0.414315325224	0.565565963808	192	primary_include_flagged_source
+all_scopes	all_reported_directional	U_L1_baseline	A_minus_B	4	3	1	0.166666666667	0.148285171483	0.139805825243	2574	10000	20261216	0.400996520066	0.389024905023	192	primary_include_flagged_source
+bidirectional_only	directional_core	U_union	A_minus_B	0	0	0	NA	0.988901109889	NA	0	10000	20261216	1	NA	192	exclude_count_discrepancy_parent
+bidirectional_only	directional_core	U_L1_baseline	A_minus_B	0	0	0	NA	1	NA	0	10000	20261216	1	NA	192	exclude_count_discrepancy_parent
+bidirectional_only	all_reported_directional	U_union	A_minus_B	3	3	0	0.333333333333	0.811418858114	0.325088339223	565	10000	20261216	1	0.717436334836	192	exclude_count_discrepancy_parent
+bidirectional_only	all_reported_directional	U_L1_baseline	A_minus_B	2	2	0	0.5	0.97100289971	0.403436988543	1221	10000	20261216	1	0.851207712092	192	exclude_count_discrepancy_parent
+all_scopes	directional_core	U_union	A_minus_B	0	0	0	NA	0.986401359864	NA	3	10000	20261216	1	NA	192	exclude_count_discrepancy_parent
+all_scopes	directional_core	U_L1_baseline	A_minus_B	0	0	0	NA	1	NA	0	10000	20261216	1	NA	192	exclude_count_discrepancy_parent
+all_scopes	all_reported_directional	U_union	A_minus_B	3	3	0	0.333333333333	0.902209779022	0.329856584094	1533	10000	20261216	1	0.719687092568	192	exclude_count_discrepancy_parent
+all_scopes	all_reported_directional	U_L1_baseline	A_minus_B	2	2	0	0.5	0.971202879712	0.40931372549	1223	10000	20261216	1	0.854219948849	192	exclude_count_discrepancy_parent

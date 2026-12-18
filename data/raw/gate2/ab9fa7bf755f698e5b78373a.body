@@ -1,0 +1,61 @@
+LOCUS       XP_038418416             115 aa            linear   MAM 06-JAN-2021
+DEFINITION  60S acidic ribosomal protein P2 [Canis lupus familiaris].
+ACCESSION   XP_038418416
+VERSION     XP_038418416.1
+DBLINK      BioProject: PRJNA643630
+DBSOURCE    REFSEQ: accession XM_038562488.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049239.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..115
+                     /organism="Canis lupus familiaris"
+                     /isolate="Mischka"
+                     /db_xref="taxon:9615"
+                     /chromosome="18"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="German Shepherd"
+     Protein         1..115
+                     /product="60S acidic ribosomal protein P2"
+                     /calculated_mol_wt=11532
+     Region          1..>66
+                     /region_name="Ribosomal_P2"
+                     /note="Ribosomal protein P2. This subfamily represents the
+                     eukaryotic large ribosomal protein P2. Eukaryotic P1 and
+                     P2 are functionally equivalent to the bacterial protein
+                     L7/L12, but are not homologous to L7/L12. P2 is located in
+                     the L12 stalk, with proteins...; cd05833"
+                     /db_xref="CDD:100111"
+     CDS             1..115
+                     /gene="RPLP2"
+                     /coded_by="XM_038562488.1:164..511"
+                     /db_xref="GeneID:475991"
+ORIGIN      
+        1 mryvasylla alggntspsa kdikkildsv gieadddrln kviselngkn iedviaqgig
+       61 klasvpagga vavsaapgsa apaagaapaa aeekkdekke eseesdddmg fglfd
+//
+

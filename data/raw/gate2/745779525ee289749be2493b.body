@@ -1,0 +1,514 @@
+LOCUS       NP_005372                710 aa            linear   PRI 12-APR-2026
+DEFINITION  nucleolin [Homo sapiens].
+ACCESSION   NP_005372 XP_002342316
+VERSION     NP_005372.2
+DBSOURCE    REFSEQ: accession NM_005381.3
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 710)
+  AUTHORS   Jiang,C., Huang,Y., Gui,H., Liu,X., Li,H., Han,M. and Huang,S.
+  TITLE     TLR4 TIR domain and nucleolin GAR domain synergistically mediate
+            RSV infection and induce neuronal inflammatory damage in SH-SY5Y
+            cells
+  JOURNAL   J Med Virol 96 (4), e29570 (2024)
+   PUBMED   38558098
+  REMARK    GeneRIF: TLR4 TIR domain and nucleolin GAR domain synergistically
+            mediate RSV infection and induce neuronal inflammatory damage in
+            SH-SY5Y cells.
+REFERENCE   2  (residues 1 to 710)
+  AUTHORS   Sengar,A.S., Kumar,M., Rai,C., Chakraborti,S., Kumar,D., Kumar,P.,
+            Mukherjee,S., Mondal,K., Stewart,A. and Maity,B.
+  TITLE     RGS6 drives cardiomyocyte death following nucleolar stress by
+            suppressing Nucleolin/miRNA-21
+  JOURNAL   J Transl Med 22 (1), 204 (2024)
+   PUBMED   38409136
+  REMARK    GeneRIF: RGS6 drives cardiomyocyte death following nucleolar stress
+            by suppressing Nucleolin/miRNA-21.
+REFERENCE   3  (residues 1 to 710)
+  AUTHORS   Peggion,C., Massimino,M.L., Pereira,D., Granuzzo,S., Righetto,F.,
+            Bortolotto,R., Agostini,J., Sartori,G., Bertoli,A. and Lopreiato,R.
+  TITLE     Structural Integrity of Nucleolin Is Required to Suppress
+            TDP-43-Mediated Cytotoxicity in Yeast and Human Cell Models
+  JOURNAL   Int J Mol Sci 24 (24), 17466 (2023)
+   PUBMED   38139294
+  REMARK    GeneRIF: Structural Integrity of Nucleolin Is Required to Suppress
+            TDP-43-Mediated Cytotoxicity in Yeast and Human Cell Models.
+REFERENCE   4  (residues 1 to 710)
+  AUTHORS   Ezzatifar,F., Rafiei,A. and Jeddi-Tehrani,M.
+  TITLE     Nucleolin; A tumor associated antigen as a potential lung cancer
+            biomarker
+  JOURNAL   Pathol Res Pract 240, 154160 (2022)
+   PUBMED   36335647
+  REMARK    GeneRIF: Nucleolin; A tumor associated antigen as a potential lung
+            cancer biomarker.
+            Review article
+REFERENCE   5  (residues 1 to 710)
+  AUTHORS   Cangelosi,D., Brignole,C., Bensa,V., Tamma,R., Malaguti,F.,
+            Carlini,B., Giusto,E., Calarco,E., Perri,P., Ribatti,D.,
+            Fonseca,N.A., Moreira,J.N., Eva,A., Amoroso,L., Conte,M.,
+            Garaventa,A., Sementa,A.R., Corrias,M.V., Ponzoni,M. and
+            Pastorino,F.
+  TITLE     Nucleolin expression has prognostic value in neuroblastoma patients
+  JOURNAL   EBioMedicine 85, 104300 (2022)
+   PUBMED   36209521
+  REMARK    GeneRIF: Nucleolin expression has prognostic value in neuroblastoma
+            patients.
+REFERENCE   6  (residues 1 to 710)
+  AUTHORS   Tuteja,N., Huang,N.W., Skopac,D., Tuteja,R., Hrvatic,S., Zhang,J.,
+            Pongor,S., Joseph,G., Faucher,C., Amalric,F. et al.
+  TITLE     Human DNA helicase IV is nucleolin, an RNA helicase modulated by
+            phosphorylation
+  JOURNAL   Gene 160 (2), 143-148 (1995)
+   PUBMED   7642087
+REFERENCE   7  (residues 1 to 710)
+  AUTHORS   Pasternack,M.S., Bleier,K.J. and McInerney,T.N.
+  TITLE     Granzyme A binding to target cell proteins. Granzyme A binds to and
+            cleaves nucleolin in vitro
+  JOURNAL   J Biol Chem 266 (22), 14703-14708 (1991)
+   PUBMED   1860869
+REFERENCE   8  (residues 1 to 710)
+  AUTHORS   Srivastava,M., McBride,O.W., Fleming,P.J., Pollard,H.B. and
+            Burns,A.L.
+  TITLE     Genomic organization and chromosomal localization of the human
+            nucleolin gene
+  JOURNAL   J Biol Chem 265 (25), 14922-14931 (1990)
+   PUBMED   2394707
+REFERENCE   9  (residues 1 to 710)
+  AUTHORS   Srivastava,M., Fleming,P.J., Pollard,H.B. and Burns,A.L.
+  TITLE     Cloning and sequencing of the human nucleolin cDNA
+  JOURNAL   FEBS Lett 250 (1), 99-105 (1989)
+   PUBMED   2737305
+REFERENCE   10 (residues 1 to 710)
+  AUTHORS   Erard,M.S., Belenguer,P., Caizergues-Ferrer,M., Pantaloni,A. and
+            Amalric,F.
+  TITLE     A major nucleolar protein, nucleolin, induces chromatin
+            decondensation by binding to histone H1
+  JOURNAL   Eur J Biochem 175 (3), 525-530 (1988)
+   PUBMED   3409881
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BM761058.1, AK001314.1,
+            AK000221.1, BQ001029.1 and AC017104.8.
+            
+            On or before Oct 3, 2009 this sequence version replaced
+            XP_002342316.1, NP_005372.1.
+            
+            Summary: Nucleolin (NCL), a eukaryotic nucleolar phosphoprotein, is
+            involved in the synthesis and maturation of ribosomes. It is
+            located mainly in dense fibrillar regions of the nucleolus. Human
+            NCL gene consists of 14 exons with 13 introns and spans
+            approximately 11kb. The intron 11 of the NCL gene encodes a small
+            nucleolar RNA, termed U20. [provided by RefSeq, Jul 2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1660805.71306.1,
+                                           SRR1803614.53299.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMN03267761, SAMN03267766
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000322723.9/ ENSP00000318195.4
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..710
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="2"
+                     /map="2q37.1"
+     Protein         1..710
+                     /product="nucleolin"
+                     /calculated_mol_wt=76484
+     Region          1..303
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            9
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            15
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            16
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            28
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            34
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            41
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            42
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          58..135
+                     /region_name="8 X 8 AA tandem repeats of X-T-P-X-K-K-X-X"
+                     /note="propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            67
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:21406692,
+                     ECO:0007744|PubMed:23186163, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            69
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:21406692;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            76
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:17924679,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:23186163;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            84
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            92
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            96
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            99
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            102
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            106
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            109
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            113
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            116
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            121
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:17924679,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:23186163;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            124
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            145
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17081983,
+                     ECO:0007744|PubMed:17487921, ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            153
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17081983,
+                     ECO:0007744|PubMed:17487921, ECO:0007744|PubMed:23186163;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            184
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17487921,
+                     ECO:0007744|PubMed:18669648, ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            206
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17487921,
+                     ECO:0007744|PubMed:18669648, ECO:0007744|PubMed:23186163;
+                     propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            214
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:18669648; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            301
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          307..381
+                     /region_name="RRM1_NCL"
+                     /note="RNA recognition motif 1 (RRM1) found in vertebrate
+                     nucleolin; cd12403"
+                     /db_xref="CDD:409837"
+     Site            order(308,310,319..320,324,342..343,345..347,349,351,377,
+                     379,381)
+                     /site_type="other"
+                     /note="RNA binding site [nucleotide binding]"
+                     /db_xref="CDD:409837"
+     Site            318
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            348
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            356
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            367
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            377
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          390..465
+                     /region_name="RRM2_NCL"
+                     /note="RNA recognition motif 2 (RRM2) found in vertebrate
+                     nucleolin; cd12404"
+                     /db_xref="CDD:409838"
+     Site            order(390..391,396,398,420..423,429,431..433,462,464)
+                     /site_type="other"
+                     /note="RNA binding site [nucleotide binding]"
+                     /db_xref="CDD:409838"
+     Site            398
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            403
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            405
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            427
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            444
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            458
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            460
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            467
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            477
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          485..557
+                     /region_name="RRM3_NCL"
+                     /note="RNA recognition motif 3 (RRM3) found in vertebrate
+                     nucleolin; cd12405"
+                     /db_xref="CDD:409839"
+     Site            513
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            521
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            563
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17081983,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:21406692,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          572..649
+                     /region_name="RRM4_NCL"
+                     /note="RNA recognition motif 4 (RRM4) found in vertebrate
+                     nucleolin; cd12406"
+                     /db_xref="CDD:409840"
+     Site            572
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            577
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            580
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:16964243,
+                     ECO:0007744|PubMed:21406692, ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            591
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            619
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:21406692, ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Region          640..710
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P19338.3)"
+     Site            646
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            656
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            660
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            666
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            670
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            673
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            679
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            681
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            687
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            691
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P08199; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     Site            694
+                     /site_type="methylation"
+                     /note="Asymmetric dimethylarginine, alternate.
+                     /evidence=ECO:0000250|UniProtKB:P08199;
+                     Omega-N-methylarginine, alternate.
+                     /evidence=ECO:0000250|UniProtKB:P09405; propagated from
+                     UniProtKB/Swiss-Prot (P19338.3)"
+     CDS             1..710
+                     /gene="NUCLEOLIN"
+                     /gene_synonym="C23; NCL; Nsr1"
+                     /coded_by="NM_005381.3:132..2264"
+                     /db_xref="CCDS:CCDS33397.1"
+                     /db_xref="GeneID:4691"
+                     /db_xref="HGNC:HGNC:7667"
+                     /db_xref="MIM:164035"
+ORIGIN      
+        1 mvklakagkn qgdpkkmapp pkeveedsed eemsedeedd ssgeevvipq kkgkkaaats
+       61 akkvvvsptk kvavatpakk aavtpgkkaa atpakktvtp akavttpgkk gatpgkalva
+      121 tpgkkgaaip akgakngkna kkedsdeeed ddseedeedd ededededei epaamkaaaa
+      181 apasededde ddeddedddd deeddseeea mettpakgkk aakvvpvkak nvaededeee
+      241 ddededdddd eddedddded deeeeeeeee epvkeapgkr kkemakqkaa peakkqkveg
+      301 tepttafnlf vgnlnfnksa pelktgisdv fakndlavvd vrigmtrkfg yvdfesaedl
+      361 ekaleltglk vfgneiklek pkgkdskker dartllaknl pykvtqdelk evfedaaeir
+      421 lvskdgkskg iayiefktea daektfeekq gteidgrsis lyytgekgqn qdyrggknst
+      481 wsgesktlvl snlsysatee tlqevfekat fikvpqnqng kskgyafief asfedakeal
+      541 nscnkreieg rairlelqgp rgspnarsqp sktlfvkgls edtteetlke sfdgsvrari
+      601 vtdretgssk gfgfvdfnse edakaakeam edgeidgnkv tldwakpkge ggfggrgggr
+      661 ggfggrgggr ggrggfggrg rggfggrggf rggrggggdh kpqgkktkfe
+//
+

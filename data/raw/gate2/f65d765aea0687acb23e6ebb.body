@@ -1,0 +1,107 @@
+LOCUS       NP_001274005             708 aa            linear   MAM 03-FEB-2021
+DEFINITION  lactotransferrin precursor [Canis lupus familiaris].
+ACCESSION   NP_001274005 XP_541903
+VERSION     NP_001274005.1
+DBSOURCE    REFSEQ: accession NM_001287076.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 708)
+  AUTHORS   Morinha F, Albuquerque C, Requicha J, Dias I, Leitao J, Gut I,
+            Guedes-Pinto H, Viegas C and Bastos E.
+  TITLE     Analysis of new lactotransferrin gene variants in a case-control
+            study related to periodontal disease in dog
+  JOURNAL   Mol Biol Rep 39 (4), 4673-4681 (2012)
+   PUBMED   21947848
+  REMARK    GeneRIF: The sequence variant L/15_g.411C > T leads to an aminoacid
+            change (Proline to Leucine) and was predicted to be possibly
+            damaging to the LTF protein.
+REFERENCE   2  (residues 1 to 708)
+  AUTHORS   Berlov MN, Korableva ES, Andreeva YV, Ovchinnikova TV and Kokryakov
+            VN.
+  TITLE     Lactoferrin from canine neutrophils: isolation and physicochemical
+            and antimicrobial properties
+  JOURNAL   Biochemistry (Mosc) 72 (4), 445-451 (2007)
+   PUBMED   17511610
+  REMARK    GeneRIF: study shows that canine lactoferrin resembles the human
+            homolog in some physicochemical properties: molecular weight,
+            carbohydrate presence & conditions of protein-iron complex
+            dissociation; bactericidal activity is similar to that of human
+            lactoferrin
+REFERENCE   3  (residues 1 to 708)
+  AUTHORS   Kida K, Baba E, Torii R, Kawate N, Hatoya S, Wijewardana V, Sugiura
+            K, Sawada T, Tamada H and Inaba T.
+  TITLE     Lactoferrin expression in the canine uterus during the estrous
+            cycle and with pyometra
+  JOURNAL   Theriogenology 66 (5), 1325-1333 (2006)
+   PUBMED   16730786
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            JAAUVH010000291.1.
+            
+            On Nov 26, 2013 this sequence version replaced XP_541903.2.
+            
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments and orthologous data.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR10915302.2652587.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA4547738, SAMEA4547739
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..708
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="20"
+                     /map="20"
+                     /breed="Labrador retriever"
+     Protein         1..708
+                     /product="lactotransferrin precursor"
+                     /note="lactoferrin"
+                     /calculated_mol_wt=75323
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:4.0"
+                     /calculated_mol_wt=1991
+     Region          24..351
+                     /region_name="PBP2_transferrin_N"
+                     /note="The N-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13618"
+                     /db_xref="CDD:270336"
+     Site            order(79,111,136,140..143,211,272)
+                     /site_type="active"
+                     /db_xref="CDD:270336"
+     Region          361..692
+                     /region_name="PBP2_transferrin_C"
+                     /note="The C-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13617"
+                     /db_xref="CDD:270335"
+     Site            order(414,452,478,482..485,545,614)
+                     /site_type="active"
+                     /db_xref="CDD:270335"
+     CDS             1..708
+                     /gene="LTF"
+                     /coded_by="NM_001287076.1:102..2228"
+                     /db_xref="GeneID:484787"
+                     /db_xref="VGNC:VGNC:42861"
+ORIGIN      
+        1 mklvfpallf lgalglclaa prknvrwctt skaeakkcsk fqvnmkkvgg pivsctrkas
+       61 rqeciqaika nkadavtldg glvfeaglep nklrpiaaev ygtqtkqqih yyavaiakkg
+      121 tnfqlnqlqg vrschtglgr sagwnipigt lrpflnwtgp pepleeavak ffsascvpca
+      181 dgkqypnlcr lcagteqnkc acssqepyfg ysgafkclqd gagdvafvrd stvfenlpdk
+      241 adqdkyellc lnntrkpvda fkdchlarvp shavvarsvg gkedliwrll qkaqenfgkd
+      301 kssafqlfgs psgekdllfk dsaigflrip snidselylg fnyinaiqsl kekdsdsaer
+      361 rarvawcavg eaeqrkcerw vrasggsvsc vsapsgedci alvlkgkada lsldggliyv
+      421 agkcglvpvl aenqksqnps dvdcvdrlae gylavavvrk sdadltwntl rgrkschtav
+      481 grtagwnipm gllfnqlgsc kfdeffsqsc apgadpkssl calcigdekg enkcapnnse
+      541 ryfgytgafr claekagdva fvrdstilqn tnggnpepwa rdlkledfel lcldgtrqpv
+      601 tkarrchlam apnhavvsre ekaehlkqvl llqqtrfgrn gtkcpsefcl fqsetknllf
+      661 ndnteclakl qgkntyeeyl gsayvtavan lrqcsaspll eacaflrr
+//
+

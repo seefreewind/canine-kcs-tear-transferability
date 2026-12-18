@@ -1,0 +1,170 @@
+LOCUS       NP_002643                146 aa            linear   PRI 28-APR-2025
+DEFINITION  prolactin-inducible protein precursor [Homo sapiens].
+ACCESSION   NP_002643
+VERSION     NP_002643.1
+DBSOURCE    REFSEQ: accession NM_002652.3
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 146)
+  AUTHORS   Urbaniak,A., Jablonska,K., Suchanski,J., Partynska,A.,
+            Szymczak-Kulus,K., Matkowski,R., Maciejczyk,A., Ugorski,M. and
+            Dziegiel,P.
+  TITLE     Prolactin-induced protein (PIP) increases the sensitivity of breast
+            cancer cells to drug-induced apoptosis
+  JOURNAL   Sci Rep 13 (1), 6574 (2023)
+   PUBMED   37085653
+  REMARK    GeneRIF: Prolactin-induced protein (PIP) increases the sensitivity
+            of breast cancer cells to drug-induced apoptosis.
+REFERENCE   2  (residues 1 to 146)
+  AUTHORS   Lee,H.W., Shin,J., Wilson,B.S. and Oh,J.W.
+  TITLE     Peripheral immune tolerance by prolactin-induced protein originated
+            from human invariant natural killer T cells
+  JOURNAL   Bioengineered 12 (1), 461-475 (2021)
+   PUBMED   33509033
+  REMARK    GeneRIF: Peripheral immune tolerance by prolactin-induced protein
+            originated from human invariant natural killer T cells.
+REFERENCE   3  (residues 1 to 146)
+  AUTHORS   Chivasso,C., Nesverova,V., Jarva,M., Blanchard,A., Rose,K.L.,
+            Oberg,F.K., Wang,Z., Martin,M., Lhotellerie,F., Zindy,E.,
+            Junqueira,B., Leroy,K., Vanhollebeke,B., Delforge,V., Bolaky,N.,
+            Perret,J., Soyfoo,M.S., Moscato,S., Baldini,C., Chaumont,F.,
+            Mattii,L., Schey,K.L., Myal,Y., Tornroth-Horsefield,S. and
+            Delporte,C.
+  TITLE     Unraveling Human AQP5-PIP Molecular Interaction and Effect on AQP5
+            Salivary Glands Localization in SS Patients
+  JOURNAL   Cells 10 (8), 2108 (2021)
+   PUBMED   34440877
+  REMARK    GeneRIF: Unraveling Human AQP5-PIP Molecular Interaction and Effect
+            on AQP5 Salivary Glands Localization in SS Patients.
+REFERENCE   4  (residues 1 to 146)
+  AUTHORS   Haenig,C., Atias,N., Taylor,A.K., Mazza,A., Schaefer,M.H., Russ,J.,
+            Riechers,S.P., Jain,S., Coughlin,M., Fontaine,J.F., Freibaum,B.D.,
+            Brusendorf,L., Zenkner,M., Porras,P., Stroedicke,M., Schnoegl,S.,
+            Arnsburg,K., Boeddrich,A., Pigazzini,L., Heutink,P., Taylor,J.P.,
+            Kirstein,J., Andrade-Navarro,M.A., Sharan,R. and Wanker,E.E.
+  TITLE     Interactome Mapping Provides a Network of Neurodegenerative Disease
+            Proteins and Uncovers Widespread Protein Aggregation in Affected
+            Brains
+  JOURNAL   Cell Rep 32 (7), 108050 (2020)
+   PUBMED   32814053
+REFERENCE   5  (residues 1 to 146)
+  AUTHORS   Ruffenach,G., Umar,S., Vaillancourt,M., Hong,J., Cao,N., Sarji,S.,
+            Moazeni,S., Cunningham,C.M., Ardehali,A., Reddy,S.T., Saggar,R.,
+            Fishbein,G. and Eghbali,M.
+  TITLE     Histological hallmarks and role of Slug/PIP axis in pulmonary
+            hypertension secondary to pulmonary fibrosis
+  JOURNAL   EMBO Mol Med 11 (9), e10061 (2019)
+   PUBMED   31468711
+  REMARK    GeneRIF: The increased vascular wall thickness in pulmonary
+            hypertension secondary to pulmonary fibrosis patients is
+            concomitant with a significantly increased expression of the
+            transcription factor Slug within the macrophages and its target
+            prolactin-induced protein.
+REFERENCE   6  (residues 1 to 146)
+  AUTHORS   Autiero,M., Bouchier,C., Basmaciogullari,S., Zaborski,P., el
+            Marhomy,S., Martin,M., Guardiola,J. and Piatier-Tonneau,D.
+  TITLE     Isolation from a human seminal vesicle library of the cDNA for
+            gp17, a CD4 binding factor
+  JOURNAL   Immunogenetics 46 (4), 345-348 (1997)
+   PUBMED   9218538
+REFERENCE   7  (residues 1 to 146)
+  AUTHORS   Myal,Y., Robinson,D.B., Iwasiow,B., Tsuyuki,D., Wong,P. and
+            Shiu,R.P.
+  TITLE     The prolactin-inducible protein (PIP/GCDFP-15) gene: cloning,
+            structure and regulation
+  JOURNAL   Mol Cell Endocrinol 80 (1-3), 165-175 (1991)
+   PUBMED   1955075
+REFERENCE   8  (residues 1 to 146)
+  AUTHORS   Schaller,J., Akiyama,K., Kimura,H., Hess,D., Affolter,M. and
+            Rickli,E.E.
+  TITLE     Primary structure of a new actin-binding protein from human seminal
+            plasma
+  JOURNAL   Eur J Biochem 196 (3), 743-750 (1991)
+   PUBMED   2013294
+REFERENCE   9  (residues 1 to 146)
+  AUTHORS   Myal,Y., Gregory,C., Wang,H., Hamerton,J.L. and Shiu,R.P.
+  TITLE     The gene for prolactin-inducible protein (PIP), uniquely expressed
+            in exocrine organs, maps to chromosome 7
+  JOURNAL   Somat Cell Mol Genet 15 (3), 265-270 (1989)
+   PUBMED   2727805
+REFERENCE   10 (residues 1 to 146)
+  AUTHORS   Murphy,L.C., Tsuyuki,D., Myal,Y. and Shiu,R.P.
+  TITLE     Isolation and sequencing of a cDNA clone for a prolactin-inducible
+            protein (PIP). Regulation of PIP gene expression in the human
+            breast cancer cell line, T-47D
+  JOURNAL   J Biol Chem 262 (31), 15236-15241 (1987)
+   PUBMED   3667631
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AC093659.4 and Y10179.1.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BP334025.1, BP334523.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968540, SAMEA1968832
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000291009.4/ ENSP00000291009.3
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..146
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="7"
+                     /map="7q34"
+     Protein         1..146
+                     /product="prolactin-inducible protein precursor"
+                     /note="prolactin-inducible protein; SABP; secretory
+                     actin-binding protein; gross cystic disease fluid protein
+                     15; apocrine"
+                     /calculated_mol_wt=13523
+     sig_peptide     1..28
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=3068
+     Region          4..126
+                     /region_name="SVA"
+                     /note="Seminal vesicle autoantigen (SVA); pfam05326"
+                     /db_xref="CDD:398804"
+     mat_peptide     29..146
+                     /product="Prolactin-inducible protein.
+                     /evidence=ECO:0000269|PubMed:2013294. /id=PRO_0000024288"
+                     /note="propagated from UniProtKB/Swiss-Prot (P12273.1)"
+                     /calculated_mol_wt=13523
+     Site            29
+                     /site_type="pyrrolidone-carboxylic-acid"
+                     /note="Pyrrolidone carboxylic acid.
+                     /evidence=ECO:0000269|PubMed:2013294,
+                     ECO:0000269|PubMed:25946035; propagated from
+                     UniProtKB/Swiss-Prot (P12273.1)"
+     Site            105
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16740002,
+                     ECO:0000269|PubMed:18780401, ECO:0000269|PubMed:18930737,
+                     ECO:0000269|PubMed:2013294; propagated from
+                     UniProtKB/Swiss-Prot (P12273.1)"
+     CDS             1..146
+                     /gene="PIP"
+                     /gene_synonym="BRST-2; GCDFP-15; GCDFP15; GPIP4"
+                     /coded_by="NM_002652.3:41..481"
+                     /db_xref="CCDS:CCDS34768.1"
+                     /db_xref="GeneID:5304"
+                     /db_xref="HGNC:HGNC:8993"
+                     /db_xref="MIM:176720"
+ORIGIN      
+        1 mrllqllfra spatlllvlc lqlgankaqd ntrkiiiknf dipksvrpnd evtavlavqt
+       61 elkecmvvkt ylissiplqg afnykytacl cddnpktfyw dfytnrtvqi aavvdvirel
+      121 gicpddaavi piknnrfyti eilkve
+//
+

@@ -1,0 +1,67 @@
+LOCUS       XP_054172684             406 aa            linear   PRI 10-NOV-2026
+DEFINITION  26S proteasome regulatory subunit 8 isoform X2 [Homo sapiens].
+ACCESSION   XP_054172684
+VERSION     XP_054172684.1
+DBLINK      BioProject: PRJNA807723
+DBSOURCE    REFSEQ: accession XM_054316709.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_060941) annotated using gene prediction method: Gnomon,
+            supported by mRNA and EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_009914755.1-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..406
+                     /organism="Homo sapiens"
+                     /isolate="CHM13"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /sex="female"
+                     /cell_line="CHM13htert"
+                     /tissue_type="hydatidiform mole"
+                     /note="haploid cell line"
+     Protein         1..406
+                     /product="26S proteasome regulatory subunit 8 isoform X2"
+                     /calculated_mol_wt=45495
+     Region          24..400
+                     /region_name="PRK03992"
+                     /note="proteasome-activating nucleotidase; Provisional"
+                     /db_xref="CDD:179699"
+     CDS             1..406
+                     /gene="PSMC5"
+                     /gene_synonym="p45; p45/SUG; RPT6; S8; SUG-1; SUG1; TBP10;
+                     TRIP1; YKNS"
+                     /coded_by="XM_054316709.1:139..1359"
+                     /db_xref="GeneID:5705"
+                     /db_xref="HGNC:HGNC:9552"
+                     /db_xref="MIM:601681"
+ORIGIN      
+        1 maldgpeqme leegkagsgl rqyylskiee lqlivndksq nlrrlqaqrn elnakvrllr
+       61 eelqllqeqg syvgevvram dkkkvlvkvh pegkfvvdvd knidindvtp ncrvalrnds
+      121 ytlhkilpnk vdplvslmmv ekvpdstyem iggldkqike ikevielpvk hpelfealgi
+      181 aqpkgvllyg ppgtgktlla ravahhtdct firvsgselv qkfigegarm vrelfvmare
+      241 hapsiifmde idsigssrle ggsggdsevq rtmlellnql dgfeatknik vimatnridi
+      301 ldsallrpgr idrkiefppp neearldilk ihsrkmnltr ginlrkiael mpgasgaevk
+      361 gvcteagmya lrerrvhvtq edfemavakv mqkdseknms ikklwk
+//
+

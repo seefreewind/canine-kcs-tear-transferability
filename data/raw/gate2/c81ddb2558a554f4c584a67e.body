@@ -1,0 +1,76 @@
+LOCUS       XP_054217158             245 aa            linear   PRI 10-NOV-2026
+DEFINITION  14-3-3 protein zeta/delta isoform X1 [Homo sapiens].
+ACCESSION   XP_054217158
+VERSION     XP_054217158.1
+DBLINK      BioProject: PRJNA807723
+DBSOURCE    REFSEQ: accession XM_054361183.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_060932) annotated using gene prediction method: Gnomon,
+            supported by mRNA and EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_009914755.1-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..245
+                     /organism="Homo sapiens"
+                     /isolate="CHM13"
+                     /db_xref="taxon:9606"
+                     /chromosome="8"
+                     /sex="female"
+                     /cell_line="CHM13htert"
+                     /tissue_type="hydatidiform mole"
+                     /note="haploid cell line"
+     Protein         1..245
+                     /product="14-3-3 protein zeta/delta isoform X1"
+                     /calculated_mol_wt=27614
+     Region          2..230
+                     /region_name="14-3-3_beta_zeta"
+                     /note="14-3-3 beta and zeta isoforms of 14-3-3 protein;
+                     cd10022"
+                     /db_xref="CDD:206758"
+     Site            order(5,8..9,12..13,15..16,18,21,58,61,65,75,78..79,82,
+                     85..86,89)
+                     /site_type="other"
+                     /note="dimer interface [polypeptide binding]"
+                     /db_xref="CDD:206758"
+     Site            order(41..42,45..46,49,117,120,127..128,165,169,172..173,
+                     176,209..213,216..217,220,224)
+                     /site_type="other"
+                     /note="peptide binding site [polypeptide binding]"
+                     /db_xref="CDD:206758"
+     CDS             1..245
+                     /gene="YWHAZ"
+                     /gene_synonym="14-3-3-zeta; HEL-S-3; HEL-S-93; HEL4;
+                     KCIP-1; POPCHAS; YWHAD"
+                     /coded_by="XM_054361183.1:49..786"
+                     /db_xref="GeneID:7534"
+                     /db_xref="HGNC:HGNC:12855"
+                     /db_xref="MIM:601288"
+ORIGIN      
+        1 mdknelvqka klaeqaeryd dmaacmksvt eqgaelsnee rnllsvaykn vvgarrsswr
+       61 vvssieqkte gaekkqqmar eyrekietel rdicndvlsl lekflipnas qaeskvfylk
+      121 mkgdyyryla evaagddkkg ivdqsqqayq eafeiskkem qpthpirlgl alnfsvfyye
+      181 ilnspekacs laktafdeai aeldtlsees ykdstlimql lrdnltlwts dtqgdeaeag
+      241 eggen
+//
+

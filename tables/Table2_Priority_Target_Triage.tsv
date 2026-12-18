@@ -1,0 +1,26 @@
+Target	Triage Category	Canine KCS	Canine Evidence Type	Human Subtypes (Primary: A / B / C)	Human Subtypes (No-IOVS: A / B / C)	Mature Identity (%)	Predicted Surface (%)	Sequence Risk	Context Risk
+ALB	CAT2	↑	Qualitative 2DE spot volume	A: ↑; B: Mix; C: ↑	A: ↑; B: ↓; C: ↑	79.7	72.7	Moderate	Moderate
+HSPB1	CAT2	↑	Pooled 2DE (omnibus ANOVA)	A: ↓; B: ↓; C: ↓	A: ↓; B: ↓; C: ↓	NA	NA	NA	NA
+KRT1	CAT2	↑	Pooled 2DE (omnibus ANOVA)	A: ↓; B: ↓; C: Mix	A: ↓; B: ↓; C: Mix	NA	NA	NA	NA
+KRT5	CAT2	↑	Pooled 2DE (omnibus ANOVA)	A: NS; B: NS; C: ↓	A: NR; B: NR; C: ↓	NA	NA	NA	NA
+LTF	CAT2	↑	Qualitative 2DE spot volume	A: ↓; B: ↓; C: Mix	A: NS; B: NS; C: Mix	NA	NA	NA	NA
+LYZ	CAT2	↓	Pooled 2DE (omnibus ANOVA)	A: ↓; B: ↓; C: Mix	A: NS; B: NS; C: Mix	NA	NA	NA	NA
+S100A12	CAT2	↑	Pooled 2DE (omnibus ANOVA)	A: ↑; B: NS; C: ↓	A: NR; B: NR; C: ↓	NA	NA	NA	NA
+IgG	CAT4	↑	Qualitative 2DE spot volume	A: NR; B: NR; C: NR	A: NR; B: NR; C: NR	NA	NA	NA	High
+LCN1	CAT4	NR	Not reported in KCS	A: ↓; B: ↓; C: Mix	A: NR; B: ↓; C: Mix	56.3	57.4	High	High
+OPRPN	CAT5	NR	Not reported in KCS	A: ↓; B: ↓; C: Mix	A: ↓; B: ↓; C: Mix	NA	NA	NA	High
+PRR4	CAT5	NR	Not reported in KCS	A: ↓; B: NS; C: ↓	A: ↓; B: NS; C: ↓	NA	NA	NA	High
+ANXA1	CAT3	NR	Not reported in KCS	A: ↑; B: NS; C: ↑	A: ↑; B: NS; C: ↑	NA	NA	NA	NA
+C3	CAT3	NR	Not reported in KCS	A: ↑; B: NS; C: ↑	A: ↑; B: NS; C: ↑	NA	NA	NA	NA
+CFH	CAT3	NR	Not reported in KCS	A: ↑; B: ↑; C: ↑	A: ↑; B: NS; C: ↑	59.7	58.0	High	High
+DMBT1	CAT3	NR	Not reported in KCS	A: ↓; B: NS; C: Mix	A: ↓; B: NS; C: Mix	46.1	40.3	High	High
+LACRT	CAT3	NR	Not reported in KCS	A: ↓; B: ↓; C: Mix	A: ↓; B: NS; C: Mix	NA	NA	NA	NA
+MMP9	CAT3	NR	Not reported in KCS	A: ↑; B: NS; C: NS	A: ↑; B: NR; C: NS	80.4	74.4	Moderate	Moderate
+ORM1	CAT3	NR	Not reported in KCS	A: ↑; B: ↑; C: ↑	A: ↑; B: NS; C: ↑	53.5	54.2	High	High
+PDIA4	CAT3	NR	Not reported in KCS	A: ↑; B: ↑; C: ↑	A: NR; B: NR; C: ↑	84.3	80.7	Low	Low
+PIP	CAT3	NR	Not reported in KCS	A: ↓; B: ↓; C: Mix	A: NR; B: NR; C: Mix	44.9	51.6	High	High
+S100A8	CAT3	NR	Not reported in KCS	A: ↑; B: ↑; C: Mix	A: ↑; B: ↑; C: Mix	NA	NA	NA	NA
+S100A9	CAT3	NR	Not reported in KCS	A: ↑; B: NS; C: Mix	A: ↑; B: NS; C: Mix	NA	NA	NA	NA
+SERPINA1	CAT3	NR	Not reported in KCS	A: ↑; B: Mix; C: Mix	A: ↑; B: Mix; C: Mix	73.9	69.7	Moderate	Moderate
+TF	CAT3	NR	Not reported in KCS	A: ↑; B: ↑; C: Mix	A: ↑; B: NS; C: Mix	NA	NA	NA	NA
+ZG16B	CAT3	NR	Not reported in KCS	A: ↓; B: ↓; C: Mix	A: ↓; B: ↓; C: Mix	NA	NA	NA	NA

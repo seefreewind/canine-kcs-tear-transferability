@@ -1,0 +1,52 @@
+{
+  "source_doc": {
+    "path": "data/processed/gate1_5/curation/assets/PMC4951640/srep29629-s1.doc",
+    "sha256": "fa3105e4cc40c5237cbccf3136a4f1a4cb5dd38008a8923284ff0249ea0177b3"
+  },
+  "converted_docx": {
+    "path": "data/processed/gate1_5/curation/perumal_libreoffice/srep29629-s1.docx",
+    "sha256": "34a911d82cd8da99631a550133e7bb36f567541acc07917f4d9f5e98b89fdf49"
+  },
+  "method": "LibreOffice DOC\u2192DOCX preserves vector EMF. Read exact Unicode EMR_EXTTEXTOUTW records, coordinate bins for source cells. No numeric t-test recomputation.",
+  "printed_p_boundary_audit": [
+    {
+      "gene": "HSPA1A",
+      "comparison": "DRYaq vsCTRL",
+      "source_label": "decrement",
+      "printed_p": "1.0E-02",
+      "decision": "Preserve author label; printed rounded boundary is not unrounded p"
+    }
+  ],
+  "column_order_visual_evidence": "data/processed/gate1_5/curation/perumal_libreoffice/page_7.png",
+  "column_order": "Data1B DRYlip vsCTRL; DRYaq vsCTRL; DRYaqlip vsCTRL; iBAQ CTRL,DRYlip,DRYaq,DRYaqlip. Source P<0.01 header visually verified.",
+  "mineru_attempt": "flash pages7,8 failed PDF render worker disconnected; fallback pymupdf Markdown+render consulted",
+  "fallback_markdown": "data/processed/gate1_5/curation/perumal_libreoffice/fallback.md",
+  "counts": {
+    "DRYlip": {
+      "NOT_DETECTED_OR_NOT_REPORTED": 121,
+      "QUANTIFIED_NS": 57,
+      "SIG_DOWN": 15,
+      "SIG_UP": 7
+    },
+    "DRYaq": {
+      "NOT_DETECTED_OR_NOT_REPORTED": 121,
+      "SIG_UP": 37,
+      "QUANTIFIED_NS": 21,
+      "SIG_DOWN": 21
+    },
+    "DRYaqlip": {
+      "NOT_DETECTED_OR_NOT_REPORTED": 121,
+      "SIG_UP": 41,
+      "SIG_DOWN": 26,
+      "QUANTIFIED_NS": 12
+    }
+  },
+  "discovery_vs_targeted": "Data1A/1B discovery LFQ separate from Data1E AIMS; same DOI parent, no new-parent quota",
+  "limitations": [
+    "20 pooled biological samples pergroup;3technical replicates are not independent patient-level replication",
+    "79 union DEG table includes direct source non-significance for other comparisons; remaining121 identified LFQ proteins do not acquire NS",
+    "No expression fold change inferred from iBAQ fraction or LFQ rounded replicate means"
+  ],
+  "source_fulltext_path": "data/raw/pmc_papers/PMC4951640_ncbi.xml",
+  "source_fulltext_sha256": "a7f0584a870527fb2cc77a5f64b18a90f6f50292aee6c94d6c020cbcf1e597c4"
+}

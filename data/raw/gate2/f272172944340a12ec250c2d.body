@@ -1,0 +1,79 @@
+LOCUS       XP_038528819             415 aa            linear   MAM 07-JAN-2021
+DEFINITION  alpha-1-antitrypsin isoform X1 [Canis lupus familiaris].
+ACCESSION   XP_038528819
+VERSION     XP_038528819.1
+DBLINK      BioProject: PRJNA681562
+DBSOURCE    REFSEQ: accession XM_038672891.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_051812.1) annotated using gene prediction method: Gnomon,
+            supported by mRNA and EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..415
+                     /organism="Canis lupus familiaris"
+                     /isolate="SID07034"
+                     /db_xref="taxon:9615"
+                     /chromosome="8"
+                     /sex="male"
+                     /tissue_type="fibroblast, soft palate"
+                     /dev_stage="adult"
+                     /breed="Labrador retriever"
+     Protein         1..415
+                     /product="alpha-1-antitrypsin isoform X1"
+                     /calculated_mol_wt=46175
+     Region          47..414
+                     /region_name="serpinA1_A1AT"
+                     /note="serpin family A member 1, alpha-1-antitrypsin;
+                     cd02056"
+                     /db_xref="CDD:381012"
+     Site            order(48,52,56,59,65..67,69..76,120,124,211,228..231,
+                     233..234,237,241,250,261,264,267..278,281,284..285,288,
+                     293,305..310,312..313,359,368..370,383..398,400..412)
+                     /site_type="other"
+                     /note="trimer interface [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            order(245,301,374..382)
+                     /site_type="other"
+                     /note="trypsin binding site [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            365..390
+                     /site_type="other"
+                     /note="reactive center loop (RCL)"
+                     /db_xref="CDD:381012"
+     CDS             1..415
+                     /gene="SERPINA1"
+                     /coded_by="XM_038672891.1:161..1408"
+                     /db_xref="GeneID:480422"
+                     /db_xref="VGNC:VGNC:51681"
+ORIGIN      
+        1 mpssitwgll llaglcclvp rslaeglqgd avqetddpeh qpachkiapn ladfafslyr
+       61 qvaqesnttn iffspvsiat afamlslgtk gdthtqimqg lgfnlterae revhqgfhql
+      121 lsilnqpdnq lqlttgsglf indtikllnk fledvrnlyh seaftinfrh teeakkqinn
+      181 yvekgtqgki vdlvkdlded tvfalvnyif fkgkwekpfe vehtteedfh vdehttvkvp
+      241 mmsrlgmfdi qhcatlsswv llmeyvgnat affilpdegk mqhleskltk evlakflekr
+      301 yarsaslrlp klsisgtydl ksvlskmgit kvfsaeadls giteegplml skglhkavlt
+      361 idekgteaag atfleaipms mppsvdfnkp fliiivdrdt ksplfmgkvv nptqk
+//
+

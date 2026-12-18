@@ -1,0 +1,38 @@
+{
+  "authorization": "Gate1.5 Go; reconstructed Gate2 only",
+  "permanently_cancelled": [
+    "CS-BTI weighted score",
+    "STRING/RWR propagation"
+  ],
+  "forbidden_outputs": [
+    "publication figures",
+    "PVJ manuscript"
+  ],
+  "tracks": [
+    "Primary_All_Bidirectional",
+    "Sensitivity_No_IOVS"
+  ],
+  "alignment": {
+    "mode": "global",
+    "matrix": "BLOSUM62",
+    "open_gap_score": -10,
+    "extend_gap_score": -0.5
+  },
+  "window": 15,
+  "mature_definition": "Remove exact officially annotated N-terminal Signal only; not all subsequent proteolytic processing. Missing annotation is not verified absence.",
+  "predicted_regions": "Local deterministic physicochemical proxies, not actual commercial antibody binding sites.",
+  "threshold_sensitivity": "shift each percentage cutoff by +/-5 percentage points; 0.50 window fraction by +/-0.05",
+  "historical_testing": "Frozen historical files unchanged; tests/conftest.py scopes only two pre-Gate2 inventory-set scans to their original namespaces. All registered-file hash checks remain active; Gate2 inventory exhaustive separately.",
+  "raw_cache_exception": "User Task2.1 explicitly requests data/raw/gate2; other task artifacts stay Gate2 processed, new src/tests, reports/gate2_* and new manifest.",
+  "rebuild_order": [
+    "gate2_fetch_sequences_and_domains.py",
+    "gate2_finalize_sequence_panel.py",
+    "gate2_correct_canonical_selection.py",
+    "gate2_summarize_primary_features.py",
+    "gate2_epitope_and_domain_audit.py",
+    "gate2_translational_triage.py",
+    "gate2_benchmark_and_clinical_summary.py",
+    "gate2_report.py",
+    "gate2_finalize.py"
+  ]
+}

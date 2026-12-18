@@ -1,0 +1,36 @@
+{
+  "title": "Canine–human dry-eye tear proteomics: cross-species transferability audit — code and processed data",
+  "upload_type": "software",
+  "description": "Research code and processed evidence tables for a secondary computational audit of canine KCS and human dry-eye tear proteomics. Includes dual-track human evidence, measured-background permutation results, domestic-dog sequence provenance, mature-chain and deterministic physicochemical surface-region audits, and transparent veterinary assay triage. These computational proxies are not commercial antibody epitope or diagnostic validation. Original publisher full texts, mass-spectrometry raw files, manuscript drafts, and redundant historical snapshots are excluded.",
+  "creators": [
+    {
+      "name": "Qiu, Ling",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Xu, Sisi",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University"
+    }
+  ],
+  "version": "v1.0.0",
+  "license": "mit",
+  "keywords": [
+    "canine keratoconjunctivitis sicca",
+    "dry eye",
+    "tear proteomics",
+    "cross-species transferability",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seefreewind/canine-kcs-tear-transferability",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "doi": "10.5281/zenodo.25367174"
+}

@@ -1,0 +1,6 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+pSS2017_tears	10.1186/s13075-017-1228-x	Homo sapiens	L3_Human_DED	Human-ADDE/SS-DED	Disease vs. Healthy Control		APEX1	DNA-(apurinic or apyrimidinic site) lyase	UP					true	data/raw/pmc_papers/PMC5264463_ncbi.xml#Tab5:row1
+pSS2017_tears	10.1186/s13075-017-1228-x	Homo sapiens	L3_Human_DED	Human-ADDE/SS-DED	Disease vs. Healthy Control		PRDX3	Thioredoxin-dependent peroxidase reductase	UP					true	data/raw/pmc_papers/PMC5264463_ncbi.xml#Tab5:row2
+pSS2017_tears	10.1186/s13075-017-1228-x	Homo sapiens	L3_Human_DED	Human-ADDE/SS-DED	Disease vs. Healthy Control		CPNE1	Copine 1	UP					true	data/raw/pmc_papers/PMC5264463_ncbi.xml#Tab5:row3
+pSS2017_tears	10.1186/s13075-017-1228-x	Homo sapiens	L3_Human_DED	Human-ADDE/SS-DED	Disease vs. Healthy Control		ACO2	Aconitate hydratase	UP					true	data/raw/pmc_papers/PMC5264463_ncbi.xml#Tab5:row4
+pSS2017_tears	10.1186/s13075-017-1228-x	Homo sapiens	L3_Human_DED	Human-ADDE/SS-DED	Disease vs. Healthy Control		LMO7	LIM domain only protein 7	UP					true	data/raw/pmc_papers/PMC5264463_ncbi.xml#Tab5:row5

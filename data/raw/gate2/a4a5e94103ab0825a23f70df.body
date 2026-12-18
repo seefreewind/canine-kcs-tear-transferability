@@ -1,0 +1,245 @@
+LOCUS       NP_001121172             418 aa            linear   PRI 09-NOV-2026
+DEFINITION  alpha-1-antitrypsin precursor [Homo sapiens].
+ACCESSION   NP_001121172
+VERSION     NP_001121172.1
+DBSOURCE    REFSEQ: accession NM_001127700.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 418)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 418)
+  AUTHORS   Poluzioroviene,E., Chorostowska-Wynimko,J., Petraitiene,S.,
+            Strumila,A., Rozy,A., Zdral,A. and Valiulis,A.
+  TITLE     Prevalence of Alpha-1 Antitrypsin Deficiency Alleles in a
+            Lithuanian Cohort of Wheezing Small Children
+  JOURNAL   Adv Respir Med 92 (4), 291-299 (2024)
+   PUBMED   39194420
+  REMARK    GeneRIF: Prevalence of Alpha-1 Antitrypsin Deficiency Alleles in a
+            Lithuanian Cohort of Wheezing Small Children.
+REFERENCE   3  (residues 1 to 418)
+  AUTHORS   Bai,X., Gao,J., Guan,X., Narum,D.E., Fornis,L.B., Griffith,D.E.,
+            Gao,B., Sandhaus,R.A., Huang,H. and Chan,E.D.
+  TITLE     Analysis of alpha-1-antitrypsin (AAT)-regulated, glucocorticoid
+            receptor-dependent genes in macrophages reveals a novel host
+            defense function of AAT
+  JOURNAL   Physiol Rep 12 (14), e16124 (2024)
+   PUBMED   39016119
+  REMARK    GeneRIF: Analysis of alpha-1-antitrypsin (AAT)-regulated,
+            glucocorticoid receptor-dependent genes in macrophages reveals a
+            novel host defense function of AAT.
+REFERENCE   4  (residues 1 to 418)
+  AUTHORS   Meseeha,M., Sankari,A. and Attia,M.
+  TITLE     Alpha-1 Antitrypsin Deficiency
+  JOURNAL   (in) ? (Ed.);
+            STATPEARLS;
+            (2024)
+   PUBMED   28723059
+REFERENCE   5  (residues 1 to 418)
+  AUTHORS   Manne,V. and Kowdley,K.V.
+  TITLE     Alpha1-Antitrypsin Deficiency: A Cause of Chronic Liver Disease
+  JOURNAL   Clin Liver Dis 24 (3), 483-492 (2020)
+   PUBMED   32620284
+  REMARK    Review article
+REFERENCE   6  (residues 1 to 418)
+  AUTHORS   Cortes-Lopez,R. and Barjaktarevic,I.
+  TITLE     Alpha-1 Antitrypsin Deficiency: a Rare Disease?
+  JOURNAL   Curr Allergy Asthma Rep 20 (9), 51 (2020)
+   PUBMED   32572624
+  REMARK    Review article
+            Erratum:[Curr Allergy Asthma Rep. 2020 Sep 12;20(11):71. doi:
+            10.1007/s11882-020-00966-w. PMID: 32918642]
+REFERENCE   7  (residues 1 to 418)
+  AUTHORS   Stoller,J.K., Hupertz,V. and Aboussouan,L.S.
+  TITLE     Alpha-1 Antitrypsin Deficiency
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301692
+REFERENCE   8  (residues 1 to 418)
+  AUTHORS   Niemann,M.A., Narkates,A.J. and Miller,E.J.
+  TITLE     Isolation and serine protease inhibitory activity of the
+            44-residue, C-terminal fragment of alpha 1-antitrypsin from human
+            placenta
+  JOURNAL   Matrix 12 (3), 233-241 (1992)
+   PUBMED   1406456
+REFERENCE   9  (residues 1 to 418)
+  AUTHORS   Nachman,R.L. and Harpel,P.C.
+  TITLE     Platelet alpha2-macroglobulin and alpha1-antitrypsin
+  JOURNAL   J Biol Chem 251 (15), 4512-4521 (1976)
+   PUBMED   59727
+REFERENCE   10 (residues 1 to 418)
+  AUTHORS   Cohen,A.B.
+  TITLE     The interaction of alpha-1-antitrypsin with chymotrypsin, trypsin
+            and elastase
+  JOURNAL   Biochim Biophys Acta 391 (1), 193-200 (1975)
+   PUBMED   1079736
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from DA427262.1, BX247968.1 and
+            AL132708.3.
+            
+            Summary: The protein encoded by this gene is a serine protease
+            inhibitor belonging to the serpin superfamily whose targets include
+            elastase, plasmin, thrombin, trypsin, chymotrypsin, and plasminogen
+            activator. This protein is produced in the liver, the bone marrow,
+            by lymphocytic and monocytic cells in lymphoid tissue, and by the
+            Paneth cells of the gut. Defects in this gene are associated with
+            chronic obstructive pulmonary disease, emphysema, and chronic liver
+            disease. Several transcript variants encoding the same protein have
+            been found for this gene. [provided by RefSeq, Aug 2020].
+            
+            Transcript Variant: This variant (4) differs in the 5' UTR compared
+            to variant 1. All eleven variants encode the same protein.
+            
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data because no single transcript was available
+            for the full length of the gene. The extent of this transcript is
+            supported by transcript alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803611.405558.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..418
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="14"
+                     /map="14q32.13"
+     Protein         1..418
+                     /product="alpha-1-antitrypsin precursor"
+                     /note="protease inhibitor 1 (anti-elastase),
+                     alpha-1-antitrypsin; serpin peptidase inhibitor, clade A
+                     (alpha-1 antiproteinase, antitrypsin), member 1; alpha-1
+                     antitrypsin; serine (or cysteine) proteinase inhibitor,
+                     clade A, member 1; alpha-1 proteinase inhibitor; serpin
+                     A1; epididymis secretory sperm binding protein;
+                     alpha-1-antiproteinase; alpha-1 protease inhibitor; serpin
+                     peptidase inhibitor clade A member 1; serpin peptidase
+                     inhibitor clade A (alpha-1antiproteinase, antitrypsin)
+                     member 1"
+                     /calculated_mol_wt=44325
+     sig_peptide     1..24
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2430
+     mat_peptide     25..418
+                     /product="Alpha-1-antitrypsin.
+                     /evidence=ECO:0000269|PubMed:6093867. /id=PRO_0000032377"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01009.3)"
+                     /calculated_mol_wt=44325
+     Site            38
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P01009.3)"
+     Region          50..417
+                     /region_name="serpinA1_A1AT"
+                     /note="serpin family A member 1, alpha-1-antitrypsin;
+                     cd02056"
+                     /db_xref="CDD:381012"
+     Site            order(51,55,59,62,68..70,72..79,123,127,214,231..234,
+                     236..237,240,244,253,264,267,270..281,284,287..288,291,
+                     296,308..313,315..316,362,371..373,386..401,403..415)
+                     /site_type="other"
+                     /note="trimer interface [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            70
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:12754519,
+                     ECO:0000269|PubMed:14760718, ECO:0000269|PubMed:15084671,
+                     ECO:0000269|PubMed:16263699, ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:16622833, ECO:0000269|PubMed:19159218,
+                     ECO:0000269|PubMed:19838169, ECO:0000269|PubMed:22171320;
+                     propagated from UniProtKB/Swiss-Prot (P01009.3)"
+     Site            107
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:16622833, ECO:0000269|PubMed:19139490,
+                     ECO:0000269|PubMed:19159218, ECO:0000269|PubMed:19838169;
+                     propagated from UniProtKB/Swiss-Prot (P01009.3)"
+     Site            order(248,304,377..385)
+                     /site_type="other"
+                     /note="trypsin binding site [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            271
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:12754519,
+                     ECO:0000269|PubMed:14760718, ECO:0000269|PubMed:15084671,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:16622833,
+                     ECO:0000269|PubMed:19139490, ECO:0000269|PubMed:19159218,
+                     ECO:0000269|PubMed:19838169, ECO:0000269|PubMed:22171320;
+                     propagated from UniProtKB/Swiss-Prot (P01009.3)"
+     Site            352..353
+                     /site_type="other"
+                     /note="(Microbial infection) Cleavage, by Staphylococcus
+                     aureus aureolysin/Aur.
+                     /evidence=ECO:0000269|PubMed:3533918; propagated from
+                     UniProtKB/Swiss-Prot (P01009.3)"
+     Site            354..355
+                     /site_type="other"
+                     /note="(Microbial infection) Cleavage, by Staphylococcus
+                     aureus serine and cysteine proteinases.
+                     /evidence=ECO:0000269|PubMed:3533918; propagated from
+                     UniProtKB/Swiss-Prot (P01009.3)"
+     Site            368..393
+                     /site_type="other"
+                     /note="reactive center loop (RCL)"
+                     /db_xref="CDD:381012"
+     Region          368..392
+                     /region_name="RCL"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01009.3)"
+     mat_peptide     375..418
+                     /product="Short peptide from AAT. /id=PRO_0000364030"
+                     /note="propagated from UniProtKB/Swiss-Prot (P01009.3)"
+                     /calculated_mol_wt=5068
+     Site            382..383
+                     /site_type="other"
+                     /note="Reactive bond; propagated from UniProtKB/Swiss-Prot
+                     (P01009.3)"
+     Site            383
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P01009.3)"
+     CDS             1..418
+                     /gene="SERPINA1"
+                     /gene_synonym="A1A; A1AT; AAT; alpha1AT; nNIF; PI; PI1;
+                     PRO2275"
+                     /coded_by="NM_001127700.2:221..1477"
+                     /db_xref="CCDS:CCDS9925.1"
+                     /db_xref="GeneID:5265"
+                     /db_xref="HGNC:HGNC:8941"
+                     /db_xref="MIM:107400"
+ORIGIN      
+        1 mpssvswgil llaglcclvp vslaedpqgd aaqktdtshh dqdhptfnki tpnlaefafs
+       61 lyrqlahqsn stniffspvs iatafamlsl gtkadthdei leglnfnlte ipeaqihegf
+      121 qellrtlnqp dsqlqlttgn glflseglkl vdkfledvkk lyhseaftvn fgdteeakkq
+      181 indyvekgtq gkivdlvkel drdtvfalvn yiffkgkwer pfevkdteee dfhvdqvttv
+      241 kvpmmkrlgm fniqhckkls swvllmkylg nataifflpd egklqhlene lthdiitkfl
+      301 enedrrsasl hlpklsitgt ydlksvlgql gitkvfsnga dlsgvteeap lklskavhka
+      361 vltidekgte aagamfleai pmsippevkf nkpfvflmie qntksplfmg kvvnptqk
+//
+

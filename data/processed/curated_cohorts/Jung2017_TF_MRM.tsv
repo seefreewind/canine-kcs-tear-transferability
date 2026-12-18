@@ -1,0 +1,4 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+Jung2017_TF_MRM	10.1038/s41598-017-13817-y	Homo sapiens	L3_Human_DED	Human-Mixed-DED	Disease vs. Healthy Control		GAA	Lysosomal alpha-glucosidase	UP		1.75	0.00		true	data/raw/pmc_papers/PMC5645331_ncbi.xml#Tab2:row1
+Jung2017_TF_MRM	10.1038/s41598-017-13817-y	Homo sapiens	L3_Human_DED	Human-Mixed-DED	Disease vs. Healthy Control		NQO1	NAD(P)H dehydrogenase [quinone] 1	UP		1.74	0.01		true	data/raw/pmc_papers/PMC5645331_ncbi.xml#Tab2:row2
+Jung2017_TF_MRM	10.1038/s41598-017-13817-y	Homo sapiens	L3_Human_DED	Human-Mixed-DED	Disease vs. Healthy Control		VCP	Transitional endoplasmic reticulum ATPase	UP		1.55	0.01		true	data/raw/pmc_papers/PMC5645331_ncbi.xml#Tab2:row3

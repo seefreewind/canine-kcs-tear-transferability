@@ -1,0 +1,6 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+Perumal2016_DRYlip	10.1038/srep29629	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control		PRR4	PRR4	DOWN			0.0004		true	data/raw/pmc_papers/PMC4951640_ncbi.xml#t2:row1
+Perumal2016_DRYlip	10.1038/srep29629	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control		ZG16B	ZG16B	DOWN			0.0016		true	data/raw/pmc_papers/PMC4951640_ncbi.xml#t2:row2
+Perumal2016_DRYlip	10.1038/srep29629	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control		PROL1	PROL1	DOWN			0.0081		true	data/raw/pmc_papers/PMC4951640_ncbi.xml#t2:row3
+Perumal2016_DRYlip	10.1038/srep29629	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control		S100A8	S100A8	UP			0.0229		true	data/raw/pmc_papers/PMC4951640_ncbi.xml#t2:row4
+Perumal2016_DRYlip	10.1038/srep29629	Homo sapiens	L3_Human_DED	Human-EDE/MGD	Disease vs. Healthy Control		S100A9	S100A9	UP			0.0001		true	data/raw/pmc_papers/PMC4951640_ncbi.xml#t2:row5

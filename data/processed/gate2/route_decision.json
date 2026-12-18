@@ -1,0 +1,24 @@
+{
+  "recommendation": "Go",
+  "scope": "Gate3 figures and manuscript assembly for a translational-bottleneck audit; no claim of clinical kit validity",
+  "targets": 41,
+  "protein_targets": 40,
+  "IgG_family_rows": 1,
+  "registered_gene_pairs": 44,
+  "primary_sequence_pairs_available": 41,
+  "primary_mature_pairs_evaluable": 11,
+  "formal_primary_pairs": 39,
+  "formal_mature_pairs_evaluable": 9,
+  "missing_dog_sequence": [
+    "OPRPN",
+    "PRR4",
+    "ZG16B"
+  ],
+  "ZG16B_status": "Verified gene ortholog but unresolved reliable protein accession bridge; not biological absence",
+  "primary_sequence_risk_unknown_targets": 32,
+  "annotation_limit": "Missing signal annotation remains unknown, not verified absence; full-length metrics remain available separately",
+  "historical_sensitivity": "Primary_All_Bidirectional and Sensitivity_No_IOVS preserved. A22→0/B18→4/C25→25/ALL78→34 cores; no historical permutation rerun.",
+  "identity_correction": "OBP2B and Can f1 same-gene named records, not supported as independent canine paralogs; P31025 human canonical and O18873 dog canonical used.",
+  "commercial_assay_status": "Specific proprietary antibody epitopes UNKNOWN; all local regions computational proxies.",
+  "gate3_started": false
+}

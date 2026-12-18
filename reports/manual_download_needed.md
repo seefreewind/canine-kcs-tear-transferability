@@ -1,0 +1,245 @@
+# 需人工核查的附表
+仅列出实测链接或 XML 标签；unknown 表示 API 没有提供编号，禁止猜测。
+
+- 10.3390/ani16020160 — animals-16-00160-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12837657/bin/animals-16-00160-s001.zip
+- 10.3390/biology15191761 — biology-15-01761-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13663543/bin/biology-15-01761-s001.zip
+- 10.1186/s12917-022-03543-7 — Additional file 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12917_2022_3543_MOESM1_ESM.docx
+- 10.3389/fvets.2022.975113 — unknown — OA_XML_DOWNLOAD_FAILED — 
+- 10.2478/jvetres-2022-0053 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — jvetres-66-629_sm.pdf
+- 10.1186/s12964-025-02476-6 — Supplementary Material 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12964_2025_2476_MOESM1_ESM.docx
+- 10.1371/journal.pone.0177656 — unknown — OA_XML_DOWNLOAD_FAILED — 
+- 10.1167/iovs.67.10.8 — Supplement 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446542/bin/iovs-67-10-8_s001.xlsx
+- 10.1167/iovs.67.10.8 — Supplement 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446542/bin/iovs-67-10-8_s002.xlsx
+- 10.1167/iovs.67.10.8 — Supplement 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446542/bin/iovs-67-10-8_s003.xlsx
+- 10.1167/iovs.67.10.8 — Supplement 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446542/bin/iovs-67-10-8_s004.xlsx
+- 10.1167/iovs.67.10.8 — Supplement 5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13446542/bin/iovs-67-10-8_s005.xlsx
+- 10.1186/s12886-026-04958-8 — Supplementary Material 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM1_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM2_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 3 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM3_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 4 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM4_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 5 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM5_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 6 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM6_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 7 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM7_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 8 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM8_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 9 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM9_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 10 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM10_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 11 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM11_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 12 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM12_ESM.pdf
+- 10.1186/s12886-026-04958-8 — Supplementary Material 13 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2026_4958_MOESM13_ESM.pdf
+- 10.1038/s43856-026-01757-6 — Transparent Peer Review file — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 43856_2026_1757_MOESM1_ESM.pdf
+- 10.1038/s43856-026-01757-6 — Supplemental Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 43856_2026_1757_MOESM2_ESM.pdf
+- 10.1038/s43856-026-01757-6 — Description of Additional Supplementary files — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 43856_2026_1757_MOESM3_ESM.docx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM4_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM5_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM6_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM7_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM8_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 6 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM9_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 8 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM10_ESM.xlsx
+- 10.1038/s43856-026-01757-6 — Supplementary Data 9 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13683407/bin/43856_2026_1757_MOESM11_ESM.xlsx
+- 10.1038/s41598-025-23048-1 — Supplementary Material 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2025_23048_MOESM1_ESM.pdf
+- 10.1038/s42003-026-10337-2 — Transparent Peer Review file — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 42003_2026_10337_MOESM1_ESM.pdf
+- 10.1038/s42003-026-10337-2 — Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 42003_2026_10337_MOESM2_ESM.pdf
+- 10.1038/s42003-026-10337-2 — Description of Additional Supplementary Files — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 42003_2026_10337_MOESM3_ESM.pdf
+- 10.1038/s42003-026-10337-2 — Supplementary Data — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13486718/bin/42003_2026_10337_MOESM4_ESM.xlsx
+- 10.1038/s42003-026-10337-2 — Reporting Summary — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 42003_2026_10337_MOESM5_ESM.pdf
+- 10.1186/s12886-025-04315-1 — Supplementary Material 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12886_2025_4315_MOESM1_ESM.tif
+- 10.1186/s12886-025-04315-1 — Supplementary Material 2. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12400718/bin/12886_2025_4315_MOESM2_ESM.xlsx
+- 10.1186/s12886-025-04315-1 — Supplementary Material 3. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12400718/bin/12886_2025_4315_MOESM3_ESM.xlsx
+- 10.1186/s12886-025-04315-1 — Supplementary Material 4. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12400718/bin/12886_2025_4315_MOESM4_ESM.xlsx
+- 10.1186/s12886-025-04315-1 — Supplementary Material 5. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12400718/bin/12886_2025_4315_MOESM5_ESM.xlsx
+- 10.3390/ijms27031590 — ijms-27-01590-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12898181/bin/ijms-27-01590-s001.zip
+- 10.3390/proteomes13030029 — proteomes-13-00029-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12286239/bin/proteomes-13-00029-s001.zip
+- 10.1186/s13287-025-04292-8 — Additional file 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13287_2025_4292_MOESM1_ESM.pdf
+- 10.3389/fimmu.2026.1824524 — Table1.docx — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Table1.docx
+- 10.3389/fimmu.2026.1824524 — Table2.docx — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Table2.docx
+- 10.3389/fimmu.2026.1824524 — Table3.xlsx — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13388467/bin/Table3.xlsx
+- 10.20517/evcna.2025.177 — Supplementary Materials — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — evcna-7-2-927-SupplementaryMaterials.pdf
+- 10.1038/s41531-026-01504-7 — Supplementary Figures — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41531_2026_1504_MOESM1_ESM.pdf
+- 10.1038/s41531-026-01504-7 — Supplementary Data 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13785610/bin/41531_2026_1504_MOESM2_ESM.xlsx
+- 10.1038/s41531-026-01504-7 — Supplementary Data 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13785610/bin/41531_2026_1504_MOESM3_ESM.xlsx
+- 10.1038/s41531-026-01504-7 — Supplementary Data 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13785610/bin/41531_2026_1504_MOESM4_ESM.xlsx
+- 10.1038/s41531-026-01504-7 — Supplementary Data 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC13785610/bin/41531_2026_1504_MOESM5_ESM.xlsx
+- 10.3390/ijms26136449 — ijms-26-06449-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12249518/bin/ijms-26-06449-s001.zip
+- 10.3390/ijms242015115 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10606780/bin/ijms-24-15115-s001.zip
+- 10.1002/prca.70023 — prca70023-supinfo-0001 — SUPPLEMENT_LINK_NOT_EXPOSED — 
+- 10.1002/prca.70023 — Supporting File 1 : prca70023‐sup‐0001‐TablesS1‐S9.xlsx — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12743588/bin/PRCA-20-e70023-s002.xlsx
+- 10.1002/prca.70023 — Supporting File 2 : prca70023‐sup‐0002‐FiguresS1‐S4.docx — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — PRCA-20-e70023-s001.docx
+- 10.1167/iovs.66.9.40 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-66-9-40_s001.pdf
+- 10.3389/ebm.2025.10864 — Supplementaryfile1.xlsx — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12833980/bin/Supplementaryfile1.xlsx
+- 10.3390/jcm14155525 — jcm-14-05525-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12347701/bin/jcm-14-05525-s001.zip
+- 10.1038/s41598-025-17105-y — Supplementary Material 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2025_17105_MOESM1_ESM.docx
+- 10.1038/s41598-025-17105-y — Supplementary Material 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2025_17105_MOESM2_ESM.docx
+- 10.1038/s41598-025-17105-y — Supplementary Material 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12379103/bin/41598_2025_17105_MOESM3_ESM.xlsx
+- 10.1038/s41598-025-17105-y — Supplementary Material 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12379103/bin/41598_2025_17105_MOESM4_ESM.xlsx
+- 10.1038/s41598-025-17105-y — Supplementary Material 5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12379103/bin/41598_2025_17105_MOESM5_ESM.xlsx
+- 10.1038/s41598-025-17105-y — Supplementary Material 6 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12379103/bin/41598_2025_17105_MOESM6_ESM.xlsx
+- 10.1167/iovs.66.14.11 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-66-14-11_s001.docx
+- 10.1186/s12964-026-02784-5 — Supplementary Material 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12964_2026_2784_MOESM1_ESM.docx
+- 10.1186/s12964-026-02784-5 — Supplementary Material 2. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12964_2026_2784_MOESM2_ESM.pdf
+- 10.1186/s12964-026-02784-5 — Supplementary Material 3. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12964_2026_2784_MOESM3_ESM.pdf
+- 10.1186/s12964-026-02784-5 — Supplementary Material 4. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12964_2026_2784_MOESM4_ESM.docx
+- 10.1021/acs.jproteome.4c00134 — pr4c00134_si_001.pdf — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — pr4c00134_si_001.pdf
+- 10.1021/acs.jproteome.4c00134 — pr4c00134_si_002.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC11165574/bin/pr4c00134_si_002.zip
+- 10.1038/s41598-023-50342-7 — Supplementary Information. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2023_50342_MOESM1_ESM.pdf
+- 10.1167/iovs.67.8.27 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-67-8-27_s001.docx
+- 10.1167/iovs.66.4.44 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-66-4-44_s001.pdf
+- 10.1167/iovs.66.4.44 — Supplement 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12013672/bin/iovs-66-4-44_s002.xlsx
+- 10.1167/iovs.66.4.44 — Supplement 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12013672/bin/iovs-66-4-44_s003.xlsx
+- 10.1167/iovs.66.4.44 — Supplement 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12013672/bin/iovs-66-4-44_s004.xlsx
+- 10.3389/fimmu.2024.1386344 — Table_1.docx — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Table_1.docx
+- 10.3390/metabo13111125 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10673540/bin/metabolites-13-01125-s001.zip
+- 10.3390/ijms26052041 — ijms-26-02041-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC11900304/bin/ijms-26-02041-s001.zip
+- 10.1186/s40478-025-02109-6 — Supplementary Material 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 40478_2025_2109_MOESM1_ESM.docx
+- 10.1186/s40478-025-02109-6 — Supplementary Material 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12403336/bin/40478_2025_2109_MOESM2_ESM.xlsx
+- 10.1186/s40478-025-02109-6 — Supplementary Material 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12403336/bin/40478_2025_2109_MOESM3_ESM.xlsx
+- 10.1186/s40478-025-02109-6 — Supplementary Material 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12403336/bin/40478_2025_2109_MOESM4_ESM.xlsx
+- 10.1186/s40478-025-02109-6 — Supplementary Material 5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12403336/bin/40478_2025_2109_MOESM5_ESM.xlsx
+- 10.3390/ijms25074019 — ijms-25-04019-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC11012581/bin/ijms-25-04019-s001.zip
+- 10.3389/ebm.2025.10866 — DataSheet1.pdf — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet1.pdf
+- 10.3389/ebm.2025.10866 — Supplementaryfile2.docx — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Supplementaryfile2.docx
+- 10.3389/ebm.2025.10866 — Supplementaryfile1.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12908170/bin/Supplementaryfile1.zip
+- 10.3390/ijms25031559 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10855525/bin/ijms-25-01559-s001.zip
+- 10.3390/molecules28020648 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9864693/bin/molecules-28-00648-s001.zip
+- 10.1167/iovs.65.3.2 — Supplement 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10916888/bin/iovs-65-3-2_s001.xlsx
+- 10.1186/s12014-024-09475-8 — Additional file1.   Supplementary figures, tables, and methods.  Fig. S1.  Distribution of p-values obtained from the Shapiro-Wilk normality test for each protein,  Fig. S2.  Specifications of SCLs used,  Fig. S3.  Total protein identification comparison,  Fig. S4.  Volcano plots of protein quantification between tear sampling methods,  Table S1.  Proteins identified by MS for SS, MCT, and SCL Sampling,  Table S2.  Quantitative Changes in Selected Reflex Tear Proteins Between Sampling Methods,  Table S3.  Schirmer Strip Wet Length by Subject,  Table S4.  Supplemental Mass Spectrometry Data,  Table S5.  Mass Spectrometry Settings & Details,  Table S6.  TMT10-plex Label Assignments,  Table S7.  Contaminants Identified In Subject Tears Using the Common Repository of Adventitious Proteins (cRAP) database,  Table S8.  Median Protein Values for Individual Proteins for Individual 10-plexes, and Supplementary Methods S1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12014_2024_9475_MOESM1_ESM.docx
+- 10.1167/iovs.64.13.13 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-64-13-13_s001.pdf
+- 10.1167/iovs.64.13.13 — Supplement 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10573576/bin/iovs-64-13-13_s002.xlsx
+- 10.1167/iovs.65.1.34 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-65-1-34_s001.pdf
+- 10.1167/iovs.65.1.34 — Supplement 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10807492/bin/iovs-65-1-34_s002.xlsx
+- 10.1167/iovs.65.1.34 — Supplement 3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10807492/bin/iovs-65-1-34_s003.xlsx
+- 10.3389/fmed.2021.797630 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image_1.JPEG
+- 10.3389/fmed.2021.797630 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8804220/bin/Table_1.XLSX
+- 10.3390/ijms25116257 — ijms-25-06257-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC11172891/bin/ijms-25-06257-s001.zip
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_1.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_2.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_3.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_4.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_5.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_6.xlsx
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_7.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9174990/bin/Table_8.XLSX
+- 10.3389/fmed.2022.873483 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Data_Sheet_1.docx
+- 10.3390/ijms22168997 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8396590/bin/ijms-22-08997-s001.zip
+- 10.1038/s41598-023-42104-2 — Supplementary Information 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2023_42104_MOESM1_ESM.docx
+- 10.1038/s41598-023-42104-2 — Supplementary Information 2. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10502076/bin/41598_2023_42104_MOESM2_ESM.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Figure S1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc1.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Figure S2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc2.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Figure S3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc3.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Figure S4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc4.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Figure S5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc5.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Supporting Figure S2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc6.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Supporting Figure S3 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc7.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Supporting Figure S4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc8.xlsx
+- 10.1074/jbc.ra120.015833 — Data files Supporting Figure S6 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7948570/bin/mmc9.xlsx
+- 10.1074/jbc.ra120.015833 — Figures S1-S6 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — mmc10.pdf
+- 10.3390/ijms23158647 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9369290/bin/ijms-23-08647-s001.zip
+- 10.1167/iovs.63.4.10 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-63-4-10_s001.pdf
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental figure 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — rmdopen-12-1-s001.pdf
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental figure 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — rmdopen-12-1-s002.pdf
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental figure 3 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — rmdopen-12-1-s003.pdf
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental figure 4 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — rmdopen-12-1-s004.pdf
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental file 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12778217/bin/rmdopen-12-1-s005.xlsx
+- 10.1136/rmdopen-2025-006312 — 10.1136/rmdopen-2025-006312 online supplemental file 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC12778217/bin/rmdopen-12-1-s006.xlsx
+- 10.1167/iovs.64.11.14 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-64-11-14_s001.pdf
+- 10.1167/iovs.64.11.14 — Supplement 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-64-11-14_s002.xls
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet2.PDF
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet4.PDF
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet6.PDF
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet7.docx
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image5.pdf
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image4.pdf
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image2.pdf
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet3.PDF
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image3.pdf
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — DataSheet5.PDF
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8689002/bin/Table1.xlsx
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image1.pdf
+- 10.3389/fphar.2021.787193 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8689002/bin/DataSheet1.XLSX
+- 10.1136/bjo-2024-325996 — 10.1136/bjo-2024-325996 online supplemental file 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — bjo-109-7-s001.pdf
+- 10.1136/bjo-2024-325996 — 10.1136/bjo-2024-325996 online supplemental file 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — bjo-109-7-s002.docx
+- 10.3390/ijms232314864 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9735929/bin/ijms-23-14864-s001.zip
+- 10.1167/iovs.64.4.5 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-64-4-5_s001.pdf
+- 10.3390/jcm11020404 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8779711/bin/jcm-11-00404-s001.zip
+- 10.3390/metabo12010002 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8778087/bin/metabolites-12-00002-s001.zip
+- 10.3390/ijms25158387 — ijms-25-08387-s001.zip — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC11312868/bin/ijms-25-08387-s001.zip
+- 10.1038/s41467-023-43995-5 — Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41467_2023_43995_MOESM1_ESM.pdf
+- 10.1038/s41467-023-43995-5 — Peer Review File — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41467_2023_43995_MOESM2_ESM.pdf
+- 10.1038/s41467-023-43995-5 — Description of Additional Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41467_2023_43995_MOESM3_ESM.pdf
+- 10.1038/s41467-023-43995-5 — Supplementary Data — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10710446/bin/41467_2023_43995_MOESM4_ESM.xlsx
+- 10.1038/s41467-023-43995-5 — Reporting Summary — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41467_2023_43995_MOESM5_ESM.pdf
+- 10.1038/s41467-023-43995-5 — Source Data — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10710446/bin/41467_2023_43995_MOESM6_ESM.xlsx
+- 10.1371/journal.pone.0200702 — S1 Table The identified proteins from MS-based proteomic analysis. (PDF) Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — pone.0200702.s001.pdf
+- 10.1186/s12014-020-09307-5 — Additional file 1: Table S1.  Proteins identified in keratoconus and control group tears. Gene names, protein names and ID, and Student´s t-test results comparing all proteins identified in keratoconus and control group. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7720622/bin/12014_2020_9307_MOESM1_ESM.xlsx
+- 10.1186/s12014-020-09307-5 — Additional file 2: Table S2.  Proteins identified in pterygium and control group tears. Gene names, protein names and ID, and Student´s t-test results comparing all proteins identified in pterygium and control group. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7720622/bin/12014_2020_9307_MOESM2_ESM.xlsx
+- 10.1186/s12014-020-09307-5 — Additional file 3: Table S3.  Proteins identified in GVHD and control group tears. Gene names, protein names and ID, and Student´s t-test results comparing all proteins identified in GVHD and control group. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7720622/bin/12014_2020_9307_MOESM3_ESM.xlsx
+- 10.1038/s41598-017-13817-y — Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2017_13817_MOESM1_ESM.pdf
+- 10.1038/s41598-017-13817-y — Supplementary Table S1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2017_13817_MOESM2_ESM.xls
+- 10.1038/s41598-017-13817-y — Supplementary Table S2. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2017_13817_MOESM3_ESM.xls
+- 10.1038/s41598-017-13817-y — Supplementary Table S3. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC5645331/bin/41598_2017_13817_MOESM4_ESM.xlsx
+- 10.1038/s41598-017-13817-y — Supplementary Table S4. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC5645331/bin/41598_2017_13817_MOESM5_ESM.xlsx
+- 10.1038/s41598-017-13817-y — Supplementary Table S5. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC5645331/bin/41598_2017_13817_MOESM6_ESM.xlsx
+- 10.1038/s41598-017-13817-y — Supplementary Table S6. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2017_13817_MOESM7_ESM.xls
+- 10.1038/s41598-017-13817-y — Supplementary Table S7. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2017_13817_MOESM8_ESM.xls
+- 10.1016/j.jare.2020.11.001 — Supplementary data 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — mmc1.docx
+- 10.1016/j.bbrep.2022.101396 — Multimedia component 1 Multimedia component 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — mmc1.pptx
+- 10.7717/peerj.13701 — 10.7717/peerj.13701/supp-1 Supplemental Information 1 The protein content of samples and peptides OD280 value. Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — peerj-10-13701-s001.docx
+- 10.7717/peerj.13701 — 10.7717/peerj.13701/supp-2 Supplemental Information 2 Detailed information on 313 proteins identified. Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9285480/bin/peerj-10-13701-s002.xlsx
+- 10.7717/peerj.13701 — 10.7717/peerj.13701/supp-3 Supplemental Information 3 List of 103 DAPs of tears between TAO group and HC group. Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — peerj-10-13701-s003.docx
+- 10.7717/peerj.13701 — 10.7717/peerj.13701/supp-4 Supplemental Information 4 Raw data of information of subjects. Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — peerj-10-13701-s004.docx
+- 10.3390/ijms232314653 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC9736253/bin/ijms-23-14653-s001.zip
+- 10.1186/s12014-019-9233-5 — Additional file 1.  Analysis results of proteins with unadjusted p-value < 0.05. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC6441198/bin/12014_2019_9233_MOESM1_ESM.xlsx
+- 10.1186/s12014-020-09303-9 — Additional file 1.  Number of peptides used in the quantitation of proteins. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7574433/bin/12014_2020_9303_MOESM1_ESM.xlsx
+- 10.1186/s12014-020-09303-9 — Additional file 2.  Proteins with significantly changed expression levels (adj. P-value < 0.05) between Vpre and Vpost time points. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7574433/bin/12014_2020_9303_MOESM2_ESM.xlsx
+- 10.1186/s12014-020-09303-9 — Additional file 3.  Proteins with significantly changed expression levels (adj. P-value < 0.05) between Vpost and V1m time points. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7574433/bin/12014_2020_9303_MOESM3_ESM.xlsx
+- 10.1186/s12014-020-09303-9 — Additional file 4.  Correlations between clinical variables and protein expression levels performed with Spearman's correlation. Listed are only proteins with Rho > 0.5 or < -0.5. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7574433/bin/12014_2020_9303_MOESM4_ESM.xlsx
+- 10.3389/fcell.2020.00344 — FIGURE S1 The metabolic pathways involved in dry eye disease at different ages. Eighteen metabolites were subjected to analysis with Metaboanalyst to generate a topology map  (A) , enrichment analysis network and table for the pathway-associated metabolite sets  (B,C) . Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image_1.tif
+- 10.3389/fcell.2020.00344 — FIGURE S2 The metabolic pathways involved in dry eye disease at different ages. Ten metabolites were subjected to analysis with Metaboanalyst to generate a topology map  (A) , enrichment analysis network and table for the pathway-associated metabolite sets  (B,C) . Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Image_2.tif
+- 10.3389/fcell.2020.00344 — TABLE S1 Inclusion and exclusion criteria. Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Table_1.docx
+- 10.3389/fcell.2020.00344 — TABLE S2 The relationship between metabolites and dry eye indexes. OSDI, Ocular Surface Disease Index; FBUT, fluorescein breakup time; DEQ-5, 5-Item Dry Eye Questionnaire; FL, corneal fluorescein staining; OR, odds ratio; CL, lower of confidence interval; CU, upper of confidence interval. Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — Table_2.docx
+- 10.1007/s13167-022-00272-7 — Supplementary file1 (XLSX 22 KB) — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8897537/bin/13167_2022_272_MOESM1_ESM.xlsx
+- 10.1007/s13167-022-00272-7 — Supplementary file2 (DOCX 167 KB) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13167_2022_272_MOESM2_ESM.docx
+- 10.1167/tvst.9.13.8 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — tvst-9-13-8_s001.tif
+- 10.1167/tvst.9.13.8 — Supplement 2 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — tvst-9-13-8_s002.tif
+- 10.1167/tvst.9.13.8 — Supplement 3 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — tvst-9-13-8_s003.jpg
+- 10.1167/tvst.9.13.8 — Supplement 4 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7718812/bin/tvst-9-13-8_s004.xlsx
+- 10.1167/tvst.9.13.8 — Supplement 5 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7718812/bin/tvst-9-13-8_s005.xlsx
+- 10.1167/tvst.9.13.8 — Supplement 6 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7718812/bin/tvst-9-13-8_s006.xlsx
+- 10.1167/tvst.9.13.8 — Supplement 7 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7718812/bin/tvst-9-13-8_s007.xlsx
+- 10.1186/s12917-021-03088-1 — Additional file 1. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12917_2021_3088_MOESM1_ESM.docx
+- 10.1186/s12917-021-03088-1 — Additional file 2. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 12917_2021_3088_MOESM2_ESM.docx
+- 10.1016/j.heliyon.2023.e16109 — Multimedia component 1 Multimedia component 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — mmc1.docx
+- 10.3390/ijms24087132 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC10139145/bin/ijms-24-07132-s001.zip
+- 10.1038/s41598-022-05229-4 — Supplementary Information. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2022_5229_MOESM1_ESM.pdf
+- 10.1167/tvst.10.11.18 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — tvst-10-11-18_s001.pdf
+- 10.1167/iovs.63.5.12 — Supplement 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — iovs-63-5-12_s001.pdf
+- 10.1186/s13287-021-02133-y — Additional file 1: Table S1.  The components of culture medium for lacrimal gland organoid.  Table S2.  The primers used for quantitative RT-PCR. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13287_2021_2133_MOESM1_ESM.docx
+- 10.3390/pathogens10070883 — Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC8308669/bin/pathogens-10-00883-s001.zip
+- 10.1167/tvst.9.9.3 — Supplement 1 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7442883/bin/tvst-9-9-3_s001.xlsx
+- 10.1167/iovs.16-19131 — Supplement 1 Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — i1552-5783-57-6-2472-s01.pdf
+- 10.1167/iovs.16-19131 — Supplement 2 Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — i1552-5783-57-6-2472-s02.pdf
+- 10.3390/ijms20061265 — Click here for additional data file. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — ijms-20-01265-s001.pdf
+- 10.1186/s12886-020-01626-3 — Additional file 1: Table S1.  Tear proteome of HSV-1 epithelial keratitis patients. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7461310/bin/12886_2020_1626_MOESM1_ESM.xlsx
+- 10.1186/s12886-020-01626-3 — Additional file 2: Table S2.  Tear proteome of healthy control subjects. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7461310/bin/12886_2020_1626_MOESM2_ESM.xlsx
+- 10.1186/s12886-020-01626-3 — Additional file 3: Table S3.  The 326 unique proteins of HSV-1 epithelial keratitis patients. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7461310/bin/12886_2020_1626_MOESM3_ESM.xlsx
+- 10.3892/etm.2020.9383 — Table SI. Differentially expressed proteins of orbital decompression for disfiguring exophthalmos in inactive thyroid associated ophthalmopathy. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7654220/bin/Supplementary_Data.xlsx
+- 10.1038/s41598-018-35096-x — Supplementary Tables S1-S4 accompanies this paper. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2018_35096_MOESM1_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 1: Figure S1. Upregulated protein expression of potential disease biomarkers identified in tear fluid of pSS patients. Considering the mean number of spectral counts for the proteins detected in the study groups included in our LC-MS analyses, the three most upregulated proteins in pSS patients (black) that are involved in immunological reactions, when compared to both non-SS subjects (grey) and healthy controls (white), were LMO7, HUWE1, and TPD52, in descending order. Statistical significance where  p  < 0.01 is indicated by (*), and  p  < 0.001 is highlighted by (**). (TIFF 10515 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM1_ESM.tiff
+- 10.1186/s13075-019-1961-4 — Additional file 2: Figure S2. Upregulation of potential disease biomarkers detected in stimulated whole saliva of pSS patients. In view of the mean number of spectral counts of the proteins identified when performing LC-MS analyses, the three most overexpressed proteins in the pSS patient group (black) when compared to the non-SS sicca participants (grey) were FKBP1A, CD44, and B2MG. Meanwhile, when comparing patients with pSS (black) to healthy controls (white), proteins SLUR1, B2MG, and CLUS were highly expressed in the patient group, in declining order. Statistical significance where  p  < 0.01 is indicated by (*), and  p  < 0.001 is highlighted by (**). (TIFF 11015 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM2_ESM.tiff
+- 10.1186/s13075-019-1961-4 — Additional file 3: Figure S3. Overexpression of proteins and potential disease biomarkers found in EVs isolated from stimulated whole saliva in pSS patients. Viewing the mean spectral counts of proteins identified in EVs of whole saliva, the three most upregulated proteins in patients with pSS (black), as related to non-SS sicca participants (grey), included CD44, MVP, and NGAL, also referred to as LCN2. Comparing the pSS patient group (black) with healthy controls (white) helped distinguish proteins FCN1, CD44 and ANXA4 as upregulated in the patient group, in decreasing order. Statistical significance where  p  < 0.01 is indicated by (*). (TIFF 10937 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM3_ESM.tiff
+- 10.1186/s13075-019-1961-4 — Additional file 4: Table S1. Upregulated proteins in tear fluid of non-SS subjects vs. pSS patients. (PDF 277 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM4_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 5: Table S2. Upregulated proteins in tear fluid of controls vs. pSS patients. (PDF 262 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM5_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 6: Table S3. Upregulated proteins in whole saliva of non-SS subjects vs. pSS patients. (PDF 177 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM6_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 7: Table S4. Upregulated proteins in whole saliva of controls vs. pSS patients. (PDF 40 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM7_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 8: Table S5. Upregulated proteins in EVs isolated from whole saliva of non-SS subjects vs. pSS patients. (PDF 206 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM8_ESM.pdf
+- 10.1186/s13075-019-1961-4 — Additional file 9: Table S6. Upregulated proteins in EVs isolated from whole saliva of controls vs. pSS patients. (PDF 211 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 13075_2019_1961_MOESM9_ESM.pdf
+- 10.1038/s41598-020-66442-7 — Supplementary Information. — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2020_66442_MOESM1_ESM.pdf
+- 10.1038/s41598-018-30032-5 — Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2018_30032_MOESM1_ESM.pdf
+- 10.7717/peerj.9250 — 10.7717/peerj.9250/supp-1 Supplemental Information 1 Supplemental Tables. Table S1  shows the optimal acquisition windows.  Table S2  shows the proteins with CV below 30%.  Table S3  shows all the 1797 detected proteins.  Table S4  shows the 51 proteins differentially expressed between the uveitis and the contralateral quiescent eyes. Click here for additional data file. — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC7307566/bin/peerj-08-9250-s001.xlsx
+- 10.1007/s00417-018-3984-y — ESM 1 (PDF 75 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 417_2018_3984_MOESM1_ESM.pdf
+- 10.1007/s00417-018-3984-y — ESM 2 (PDF 87 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 417_2018_3984_MOESM2_ESM.pdf
+- 10.1007/s00417-018-3984-y — ESM 3 (PDF 62 kb) — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 417_2018_3984_MOESM3_ESM.pdf
+- 10.1038/s41598-019-51837-y — Supplementary Figure 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2019_51837_MOESM1_ESM.pdf
+- 10.1038/s41598-019-51837-y — Supplementary file 1 — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — 41598_2019_51837_MOESM2_ESM.docx
+- 10.1038/s41598-019-51837-y — Supplementary file 2 — DOWNLOAD_OR_TABLE_PARSE_FAILED — https://pmc.ncbi.nlm.nih.gov/articles/PMC6817868/bin/41598_2019_51837_MOESM3_ESM.xlsx
+- 10.1038/srep29629 — Supplementary Information — NON_TABULAR_OR_UNRESOLVED_SUPPLEMENT — srep29629-s1.doc

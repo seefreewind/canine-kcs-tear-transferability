@@ -1,0 +1,1 @@
+{"bytes": 1347, "final_url": "https://rest.uniprot.org/uniprotkb/Q14203-3.fasta", "headers": {"Content-Type": "text/plain;format=fasta"}, "ok": true, "params": null, "sha256": "427559cf271bc1ad793c2afab3472c9b9e8a667161adf2e6c9defd14bbfc909b", "status": 200, "url": "https://rest.uniprot.org/uniprotkb/Q14203-3.fasta", "utc": "2026-12-16T02:35:49.494845+00:00"}

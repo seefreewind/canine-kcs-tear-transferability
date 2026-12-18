@@ -1,0 +1,365 @@
+LOCUS       NP_060049               2403 aa            linear   PRI 04-JUN-2026
+DEFINITION  scavenger receptor cysteine-rich domain-containing protein DMBT1
+            isoform c precursor [Homo sapiens].
+ACCESSION   NP_060049
+VERSION     NP_060049.2
+DBSOURCE    REFSEQ: accession NM_017579.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 2403)
+  AUTHORS   Gursoy,U.K., Gursoy,M., Loimaranta,V. and Rautava,J.
+  TITLE     Salivary Th17 cytokine, human beta-defensin 1-3, and salivary
+            scavenger and agglutinin levels in Crohn's disease
+  JOURNAL   Clin Oral Investig 28 (1), 108 (2024)
+   PUBMED   38246944
+  REMARK    GeneRIF: Salivary Th17 cytokine, human beta-defensin 1-3, and
+            salivary scavenger and agglutinin levels in Crohn's disease.
+REFERENCE   2  (residues 1 to 2403)
+  AUTHORS   Shao,X., Gomez,C.D., Kapoor,N., Considine,J.M., Grams,C., Gao,Y.T.
+            and Naba,A.
+  TITLE     MatrisomeDB 2.0: 2023 updates to the ECM-protein knowledge database
+  JOURNAL   Nucleic Acids Res 51 (D1), D1519-D1530 (2023)
+   PUBMED   36399478
+REFERENCE   3  (residues 1 to 2403)
+  AUTHORS   Koopaie,M., Ghafourian,M., Manifar,S., Younespour,S., Davoudi,M.,
+            Kolahdooz,S. and Shirkhoda,M.
+  TITLE     Evaluation of CSTB and DMBT1 expression in saliva of gastric cancer
+            patients and controls
+  JOURNAL   BMC Cancer 22 (1), 473 (2022)
+   PUBMED   35488257
+  REMARK    GeneRIF: Evaluation of CSTB and DMBT1 expression in saliva of
+            gastric cancer patients and controls.
+REFERENCE   4  (residues 1 to 2403)
+  AUTHORS   Wang,L., Tuo,H., Song,Z., Li,W. and Peng,Y.
+  TITLE     Reg3A (regenerating family member 3 alpha) acts as a tumor
+            suppressor by targeting DMBT1 (deleted in malignant brain tumors 1)
+            in gastric cancer
+  JOURNAL   Bioengineered 12 (1), 7644-7655 (2021)
+   PUBMED   34605357
+  REMARK    GeneRIF: Reg3A (regenerating family member 3 alpha) acts as a tumor
+            suppressor by targeting DMBT1 (deleted in malignant brain tumors 1)
+            in gastric cancer.
+REFERENCE   5  (residues 1 to 2403)
+  AUTHORS   Hains,D.S., Polley,S., Liang,D., Saxena,V., Arregui,S., Ketz,J.,
+            Barr-Beare,E., Rawson,A., Spencer,J.D., Cohen,A., Hansen,P.L.,
+            Tuttolomondo,M., Casella,C., Ditzel,H.J., Cohen,D., Hollox,E.J. and
+            Schwaderer,A.L.
+  TITLE     Deleted in malignant brain tumor 1 genetic variation confers
+            urinary tract infection risk in children and mice
+  JOURNAL   Clin Transl Med 11 (7), e477 (2021)
+   PUBMED   34323417
+  REMARK    GeneRIF: Deleted in malignant brain tumor 1 genetic variation
+            confers urinary tract infection risk in children and mice.
+REFERENCE   6  (residues 1 to 2403)
+  AUTHORS   Tino,M.J. and Wright,J.R.
+  TITLE     Glycoprotein-340 binds surfactant protein-A (SP-A) and stimulates
+            alveolar macrophage migration in an SP-A-independent manner
+  JOURNAL   Am J Respir Cell Mol Biol 20 (4), 759-768 (1999)
+   PUBMED   10101009
+REFERENCE   7  (residues 1 to 2403)
+  AUTHORS   Mori,M., Shiraishi,T., Tanaka,S., Yamagata,M., Mafune,K.,
+            Tanaka,Y., Ueo,H., Barnard,G.F. and Sugimachi,K.
+  TITLE     Lack of DMBT1 expression in oesophageal, gastric and colon cancers
+  JOURNAL   Br J Cancer 79 (2), 211-213 (1999)
+   PUBMED   9888459
+REFERENCE   8  (residues 1 to 2403)
+  AUTHORS   Mollenhauer,J., Wiemann,S., Scheurlen,W., Korn,B., Hayashi,Y.,
+            Wilgenbus,K.K., von Deimling,A. and Poustka,A.
+  TITLE     DMBT1, a new member of the SRCR superfamily, on chromosome
+            10q25.3-26.1 is deleted in malignant brain tumours
+  JOURNAL   Nat Genet 17 (1), 32-39 (1997)
+   PUBMED   9288095
+REFERENCE   9  (residues 1 to 2403)
+  AUTHORS   Holmskov,U., Lawson,P., Teisner,B., Tornoe,I., Willis,A.C.,
+            Morgan,C., Koch,C. and Reid,K.B.
+  TITLE     Isolation and characterization of a new member of the scavenger
+            receptor superfamily, glycoprotein-340 (gp-340), as a lung
+            surfactant protein-D binding molecule
+  JOURNAL   J Biol Chem 272 (21), 13743-13749 (1997)
+   PUBMED   9153228
+REFERENCE   10 (residues 1 to 2403)
+  AUTHORS   Rasheed,B.K., McLendon,R.E., Friedman,H.S., Friedman,A.H.,
+            Fuchs,H.E., Bigner,D.D. and Bigner,S.H.
+  TITLE     Chromosome 10 deletion mapping in human gliomas: a common deletion
+            region in 10q25
+  JOURNAL   Oncogene 10 (11), 2243-2246 (1995)
+   PUBMED   7784070
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL603764.27.
+            
+            On Jun 2, 2007 this sequence version replaced NP_060049.1.
+            
+            Summary: Loss of sequences from human chromosome 10q has been
+            associated with the progression of human cancers. This gene was
+            originally isolated based on its deletion in a medulloblastoma cell
+            line. This gene is expressed with transcripts of 6.0, 7.5, and 8.0
+            kb in fetal lung and with one transcript of 8.0 kb in adult lung,
+            although the 7.5 kb transcript has not been characterized. The
+            encoded protein precursor is a glycoprotein containing multiple
+            scavenger receptor cysteine-rich (SRCR) domains separated by
+            SRCR-interspersed domains (SID). Transcript variant 2 (8.0 kb) has
+            been shown to bind surfactant protein D independently of
+            carbohydrate recognition. This indicates that DMBT1 may not be a
+            classical tumor suppressor gene, but rather play a role in the
+            interaction of tumor cells and the immune system. [provided by
+            RefSeq, Mar 2016].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AJ243224.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968832, SAMEA2142348
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..2403
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="10"
+                     /map="10q26.13"
+     Protein         1..2403
+                     /product="scavenger receptor cysteine-rich
+                     domain-containing protein DMBT1 isoform c precursor"
+                     /note="hensin; glycoprotein 340; salivary agglutinin;
+                     surfactant pulmonary-associated D-binding protein;
+                     vomeroglandin; salivary scavenger and agglutinin;
+                     scavenger receptor cysteine-rich domain-containing protein
+                     DMBT1"
+                     /calculated_mol_wt=257639
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2094
+     Region          102..202
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          234..334
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          335..356
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          363..463
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          484..584
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Site            556
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          592..692
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          723..823
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Site            727
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          826..845
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          852..952
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          983..1083
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1083..1104
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1112..1212
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1212..1233
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1241..1341
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1341..1362
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1370..1470
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1470..1491
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1499..1599
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1630..1730
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Site            1702
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16740002; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            1735
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            order(1764,1766,1768,1795,1800,1837,1861,1863,1865..1866)
+                     /site_type="other"
+                     /note="heterodimerization interface [polypeptide binding]"
+                     /db_xref="CDD:238001"
+     Region          1765..1864
+                     /region_name="CUB"
+                     /note="Domain first found in C1r, C1s, uEGF, and bone
+                     morphogenetic protein; smart00042"
+                     /db_xref="CDD:214483"
+     Site            1808
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            1822
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            1832
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1873..1976
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Site            1879
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16740002; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            1988
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          1998..2106
+                     /region_name="CUB"
+                     /note="CUB domain; extracellular domain; present in
+                     proteins mostly known to be involved in development; not
+                     found in prokaryotes, plants and yeast; cd00041"
+                     /db_xref="CDD:238001"
+     Site            order(2006,2008,2010,2037,2042,2077,2101,2103,2105..2106)
+                     /site_type="other"
+                     /note="heterodimerization interface [polypeptide binding]"
+                     /db_xref="CDD:238001"
+     Site            2110
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Region          2117..2369
+                     /region_name="ZP"
+                     /note="Zona pellucida (ZP) domain; smart00241"
+                     /db_xref="CDD:214579"
+     Site            2178
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:16740002; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            2223
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            2230
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     Site            2246
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q9UGM3.2)"
+     CDS             1..2403
+                     /gene="DMBT1"
+                     /gene_synonym="GP340; muclin; SAG; SALSA"
+                     /coded_by="NM_017579.3:18..7229"
+                     /note="isoform c precursor is encoded by transcript
+                     variant 3"
+                     /db_xref="CCDS:CCDS44492.1"
+                     /db_xref="GeneID:1755"
+                     /db_xref="HGNC:HGNC:2926"
+                     /db_xref="MIM:601969"
+ORIGIN      
+        1 mgistvilem cllwgqvlst ggwiprttdy aslipsevpl dptvaegspf psestlestv
+       61 aegspisles tlestvaegs lipsestles tvaegsdsgl alrlvngdgr cqgrveilyr
+      121 gswgtvcdds wdtndanvvc rqlgcgwams apgnawfgqg sgpialddvr csghesylws
+      181 cphngwlshn cghgedagvi csaaqpqstl rpeswpvris ppvptegses slalrlvngg
+      241 drcrgrvevl yrgswgtvcd dywdtndanv vcrqlgcgwa msapgnaqfg qgsgpivldd
+      301 vrcsghesyl wscphngwlt hncghsedag vicsapqsrp tpspdtwpts hastagpess
+      361 lalrlvnggd rcqgrvevly rgswgtvcdd swdtsdanvv crqlgcgwat sapgnarfgq
+      421 gsgpivlddv rcsgyesylw scphngwlsh ncqhsedagv icsdtlptit lpastvgses
+      481 slalrlvngg drcqgrvevl yrgswgtvcd dswdtndanv vcrqlgcgwa mlapgnarfg
+      541 qgsgpivldd vrcsgnesyl wscphngwls hncghsedag vicsgpessl alrlvnggdr
+      601 cqgrvevlyr gswgtvcdds wdtndanvvc rqlgcgwats apgnarfgqg sgpivlddvr
+      661 csghesylws cpnngwlshn cghhedagvi csaaqsrstp rpdtlstitl ppstvgsess
+      721 ltlrlvngsd rcqgrvevly rgswgtvcdd swdtndanvv crqlgcgwat sapgnarfgq
+      781 gsgpivlddv rcsghesylw scphngwlsh ncghhedagv icsvsqsrpt pspdtwptsh
+      841 astagpessl alrlvnggdr cqgrvevlyr gswgtvcdds wdtsdanvvc rqlgcgwats
+      901 apgnarfgqg sgpivlddvr csgyesylws cphngwlshn cqhsedagvi csaahswstp
+      961 spdtlptitl pastvgsess lalrlvnggd rcqgrvevly qgswgtvcdd swdtndanvv
+     1021 crqlgcgwam sapgnarfgq gsgpivlddv rcsghesylw scphngwlsh ncghsedagv
+     1081 icsasqsrpt pspdtwptsh astagsessl alrlvnggdr cqgrvevlyr gswgtvcddy
+     1141 wdtndanvvc rqlgcgwams apgnarfgqg sgpivlddvr csghesylws cphngwlshn
+     1201 cghhedagvi csasqsqptp spdtwptsha stagsessla lrlvnggdrc qgrvevlyrg
+     1261 swgtvcddyw dtndanvvcr qlgcgwatsa pgnarfgqgs gpivlddvrc sghesylwsc
+     1321 phngwlshnc ghhedagvic sasqsqptps pdtwptshas tagsesslal rlvnggdrcq
+     1381 grvevlyrgs wgtvcddywd tndanvvcrq lgcgwatsap gnarfgqgsg pivlddvrcs
+     1441 ghesylwscp hngwlshncg hhedagvics asqsqptpsp dtwptsrast agsestlalr
+     1501 lvnggdrcrg rvevlyqgsw gtvcddywdt ndanvvcrql gcgwamsapg naqfgqgsgp
+     1561 ivlddvrcsg hesylwscph ngwlshncgh hedagvicsa aqsqstprpd twlttnlpal
+     1621 tvgsesslal rlvnggdrcr grvevlyrgs wgtvcddswd tndanvvcrq lgcgwamsap
+     1681 gnarfgqgsg pivlddvrcs gnesylwscp hkgwlthncg hhedagvics atqinstttd
+     1741 wwhpttttta rpssncggfl fyasgtfssp sypayypnna kcvweievns gyrinlgfsn
+     1801 lkleahhncs fdyveifdgs lnsslllgki cndtrqifts synrmtihfr sdisfqntgf
+     1861 lawynsfpsd atlrlvnlns syglcagrve iyhggtwgtv cddswtiqea evvcrqlgcg
+     1921 ravsalgnay fgsgsgpitl ddvecsgtes tlwqcrnrgw fshncnhred agvicsgnhl
+     1981 stpapflnit rpntdyscgg flsqpsgdfs spfypgnypn nakcvwdiev qnnyrvtvif
+     2041 rdvqleggcn ydyievfdgp yrsspliarv cdgargsfts ssnfmsirfi sdhsitrrgf
+     2101 raeyysspsn dstnllclpn hmqasvsrsy lqslgfsasd lvistwngyy ecrpqitpnl
+     2161 viftipysgc gtfkqadndt idysnfltaa vsggiikrrt dlrihvscrm lqntwvdtmy
+     2221 iandtihvan ntiqveevqy gnfdvnisfy tsssflypvt srpyyvdlnq dlyvqaeilh
+     2281 sdavltlfvd tcvaspysnd ftsltydlir sgcvrddtyg pysspslria rfrfrafhfl
+     2341 nrfpsvylrc kmvvcraydp ssrcyrgcvl rskrdvgsyq ekvdvvlgpi qlqtpprree
+     2401 epr
+//
+

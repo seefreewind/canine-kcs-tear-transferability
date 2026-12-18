@@ -1,0 +1,25 @@
+{
+  "pmcid": "PMC8998953",
+  "doi": "10.3390/ijms23073714",
+  "assets": [],
+  "attempts": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8998953/supplementaryFiles",
+      "retrieved_utc": "2026-12-15T23:55:20.563308+00:00",
+      "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=25)",
+      "bytes": 0,
+      "body_path": "",
+      "sha256": ""
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC8998953",
+      "retrieved_utc": "2026-12-15T23:55:46.538504+00:00",
+      "status": 404,
+      "final_url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC8998953",
+      "content_type": "text/html; charset=ISO-8859-1",
+      "bytes": 1584,
+      "body_path": "data/processed/gate1_5/curation/cache/3e537744184a6ca20ce1.body",
+      "sha256": "ac932c956b53a4738428dcb99890a2d3868ec1cf0d8d4de66763a4ed28ba0a1b"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+LOCUS       NP_001073578             415 aa            linear   MAM 07-MAY-2026
+DEFINITION  alpha-1-antitrypsin precursor [Canis lupus familiaris].
+ACCESSION   NP_001073578 XP_005623256 XP_537543
+VERSION     NP_001073578.3
+DBSOURCE    REFSEQ: accession NM_001080109.3
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 415)
+  AUTHORS   Grutzner,N., Heilmann,R.M., Bridges,C.S., Suchodolski,J.S. and
+            Steiner,J.M.
+  TITLE     Serum concentrations of canine alpha(1)-proteinase inhibitor in
+            cobalamin-deficient Yorkshire Terrier dogs
+  JOURNAL   J Vet Diagn Invest 25 (3), 376-385 (2013)
+   PUBMED   23604260
+  REMARK    GeneRIF: In the current study, serum alpha1-PI concentrations are
+            significantly lower in cobalamin-deficient Yorkshire Terriers when
+            compared to normocobalaminemic Yorkshire Terriers.
+REFERENCE   2  (residues 1 to 415)
+  AUTHORS   Yamagishi,C., Momoi,Y., Kobayashi,T., Ide,K., Ohno,K., Tsujimoto,H.
+            and Iwasaki,T.
+  TITLE     A retrospective study and gene analysis of canine sterile
+            panniculitis
+  JOURNAL   J Vet Med Sci 69 (9), 915-924 (2007)
+   PUBMED   17917376
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            JAAHUQ010000088.1.
+            
+            On May 7, 2026 this sequence version replaced NP_001073578.2.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR10915302.1157383.1,
+                                           SRR10915301.1333270.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA4547744, SAMN11526745
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..415
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="8"
+                     /map="8"
+                     /breed="German Shepherd"
+     Protein         1..415
+                     /product="alpha-1-antitrypsin precursor"
+                     /note="serpin peptidase inhibitor, clade A (alpha-1
+                     antiproteinase, antitrypsin), member 1"
+                     /calculated_mol_wt=43809
+     sig_peptide     1..24
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2515
+     Region          47..414
+                     /region_name="serpinA1_A1AT"
+                     /note="serpin family A member 1, alpha-1-antitrypsin;
+                     cd02056"
+                     /db_xref="CDD:381012"
+     Site            order(48,52,56,59,65..67,69..76,120,124,211,228..231,
+                     233..234,237,241,250,261,264,267..278,281,284..285,288,
+                     293,305..310,312..313,359,368..370,383..398,400..412)
+                     /site_type="other"
+                     /note="trimer interface [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            order(245,301,374..382)
+                     /site_type="other"
+                     /note="trypsin binding site [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            365..390
+                     /site_type="other"
+                     /note="reactive center loop (RCL)"
+                     /db_xref="CDD:381012"
+     CDS             1..415
+                     /gene="SERPINA1"
+                     /coded_by="NM_001080109.3:48..1295"
+                     /db_xref="GeneID:480422"
+                     /db_xref="RGD:12311774"
+                     /db_xref="VGNC:VGNC:51681"
+ORIGIN      
+        1 mpssitwgll llaglcclvp rslaeglqgd avqetddpeh qpachkiapn ladfafslyr
+       61 qvaqesnttn iffspvsiat afamlslgtk gdthtqimqg lgfnlterae revhqgfhql
+      121 lsilnqpdnq lqlttgsglf indtikllnk fledvrnlyh seaftinfrh teeakkqinn
+      181 yvekgtqgki vdlvkdlded tvfalvnyif fkgkwekpfe vehtteedfh vdehttvkvp
+      241 mmsrlgmfdi qhcatlsswv llmeyvgnat affilpdegk mqhleskltk evlakflekr
+      301 yarsaslrlp klsisgtydl ksvlskmgit kvfsaeadls giteegplml skglhkavlt
+      361 idekgteaag atfleaipms mppsvdfnkp fliiivdrdt ksplfmgkvv nptqk
+//
+

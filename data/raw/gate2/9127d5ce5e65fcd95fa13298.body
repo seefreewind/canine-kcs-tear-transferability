@@ -1,0 +1,234 @@
+LOCUS       NP_001054                698 aa            linear   PRI 27-APR-2025
+DEFINITION  serotransferrin isoform 1 precursor [Homo sapiens].
+ACCESSION   NP_001054 NP_054830
+VERSION     NP_001054.2
+DBSOURCE    REFSEQ: accession NM_001063.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 698)
+  AUTHORS   Wang,M., Zhang,D., Jiang,L., Ye,M., Nie,J. and Yin,J.
+  TITLE     Association between serum transferrin saturation levels and heart
+            failure in adults aged >/=40 years: a cross-sectional study based
+            on NHANES (2017-2020.03)
+  JOURNAL   Front Endocrinol (Lausanne) 15, 1419064 (2024)
+   PUBMED   39280001
+  REMARK    GeneRIF: Association between serum transferrin saturation levels
+            and heart failure in adults aged >/=40 years: a cross-sectional
+            study based on NHANES (2017-2020.03).
+REFERENCE   2  (residues 1 to 698)
+  AUTHORS   Floegel,A., Intemann,T., Siani,A., Moreno,L.A., Molnar,D.,
+            Veidebaum,T., Hadjigeorgiou,C., De Henauw,S., Hunsberger,M.,
+            Eiben,G., Ahrens,W. and Wolters,M.
+  CONSRTM   IDEFICS/I.Family consortia
+  TITLE     Cohort-Based Reference Values for Serum Ferritin and Transferrin
+            and Longitudinal Determinants of Iron Status in European Children
+            Aged 3-15 Years
+  JOURNAL   J Nutr 154 (2), 658-669 (2024)
+   PUBMED   38048991
+  REMARK    GeneRIF: Cohort-Based Reference Values for Serum Ferritin and
+            Transferrin and Longitudinal Determinants of Iron Status in
+            European Children Aged 3-15 Years.
+REFERENCE   3  (residues 1 to 698)
+  AUTHORS   Tavakoli,F., Ghavimi,M.A., Fakhrzadeh,V., Abdolzadeh,D., Afshari,A.
+            and Eslami,H.
+  TITLE     Evaluation of salivary transferrin in patients with oral squamous
+            cell carcinoma
+  JOURNAL   Clin Exp Dent Res 10 (1), e809 (2024)
+   PUBMED   37964689
+  REMARK    GeneRIF: Evaluation of salivary transferrin in patients with oral
+            squamous cell carcinoma.
+REFERENCE   4  (residues 1 to 698)
+  AUTHORS   Barton,J.C., Barton,J.C. and Acton,R.T.
+  TITLE     Height of non-Hispanic white adults with homeostatic iron regulator
+            HFE genotypes p.C282Y/p.C282Y and wt/wt
+  JOURNAL   Mol Genet Genomic Med 12 (1), e2321 (2024)
+   PUBMED   37930135
+  REMARK    GeneRIF: Height of non-Hispanic white adults with homeostatic iron
+            regulator HFE genotypes p.C282Y/p.C282Y and wt/wt.
+REFERENCE   5  (residues 1 to 698)
+  AUTHORS   Skarzynska,E., Mularczyk,K., Issat,T., Jakimiuk,A. and
+            Lisowska-Myjak,B.
+  TITLE     Meconium Transferrin and Ferritin as Markers of Homeostasis in the
+            Developing Fetus
+  JOURNAL   Int J Mol Sci 24 (21), 15937 (2023)
+   PUBMED   37958917
+  REMARK    GeneRIF: Meconium Transferrin and Ferritin as Markers of
+            Homeostasis in the Developing Fetus.
+REFERENCE   6  (residues 1 to 698)
+  AUTHORS   Dawson,S.J. and White,L.A.
+  TITLE     Treatment of Haemophilus aphrophilus endocarditis with
+            ciprofloxacin
+  JOURNAL   J Infect 24 (3), 317-320 (1992)
+   PUBMED   1602151
+REFERENCE   7  (residues 1 to 698)
+  AUTHORS   Hershberger,C.L., Larson,J.L., Arnold,B., Rosteck,P.R. Jr.,
+            Williams,P., DeHoff,B., Dunn,P., O'Neal,K.L., Riemen,M.W.,
+            Tice,P.A. et al.
+  TITLE     A cloned gene for human transferrin
+  JOURNAL   Ann N Y Acad Sci 646, 140-154 (1991)
+   PUBMED   1809186
+  REMARK    Review article
+REFERENCE   8  (residues 1 to 698)
+  AUTHORS   Woodworth,R.C., Mason,A.B., Funk,W.D. and MacGillivray,R.T.
+  TITLE     Expression and initial characterization of five site-directed
+            mutants of the N-terminal half-molecule of human transferrin
+  JOURNAL   Biochemistry 30 (45), 10824-10829 (1991)
+   PUBMED   1932003
+REFERENCE   9  (residues 1 to 698)
+  AUTHORS   Guillou,F., Zakin,M.M., Part,D., Boissier,F. and Schaeffer,E.
+  TITLE     Sertoli cell-specific expression of the human transferrin gene.
+            Comparison with the liver-specific expression
+  JOURNAL   J Biol Chem 266 (15), 9876-9884 (1991)
+   PUBMED   1851757
+REFERENCE   10 (residues 1 to 698)
+  AUTHORS   Dautry-Varsat,A.
+  TITLE     Receptor-mediated endocytosis: the intracellular journey of
+            transferrin and its receptor
+  JOURNAL   Biochimie 68 (3), 375-381 (1986)
+   PUBMED   2874839
+  REMARK    Review article
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC083905.20 and AC080128.21.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            On Nov 23, 2018 this sequence version replaced NP_001054.1.
+            
+            Summary: This gene encodes a glycoprotein with an approximate
+            molecular weight of 76.5 kDa. It is thought to have been created as
+            a result of an ancient gene duplication event that led to
+            generation of homologous C and N-terminal domains each of which
+            binds one ion of ferric iron. The function of this protein is to
+            transport iron from the intestine, reticuloendothelial system, and
+            liver parenchymal cells to all proliferating cells in the body.
+            This protein may also have a physiologic role as
+            granulocyte/pollen-binding protein (GPBP) involved in the removal
+            of certain organic matter and allergens from serum. [provided by
+            RefSeq, Sep 2009].
+            
+            Transcript Variant: This variant (1) encodes the longest isoform
+            (1).
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR1803611.111522.1,
+                                           SRR1660809.219437.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1968540
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000402696.9/ ENSP00000385834.3
+            RefSeq Select criteria :: based on conservation, expression,
+                                      longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..698
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="3"
+                     /map="3q22.1"
+     Protein         1..698
+                     /product="serotransferrin isoform 1 precursor"
+                     /note="serotransferrin; siderophilin; beta-1 metal-binding
+                     globulin; epididymis secretory sperm binding protein Li
+                     71p"
+                     /calculated_mol_wt=75196
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=1886
+     mat_peptide     20..698
+                     /product="serotransferrin isoform 1"
+                     /calculated_mol_wt=75196
+     Region          24..346
+                     /region_name="PBP2_transferrin_N"
+                     /note="The N-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13618"
+                     /db_xref="CDD:270336"
+     Site            42
+                     /site_type="methylation"
+                     /note="Dimethylated arginine.
+                     /evidence=ECO:0000250|UniProtKB:P12346; propagated from
+                     UniProtKB/Swiss-Prot (P02787.5)"
+     Site            51
+                     /site_type="glycosylation"
+                     /note="O-linked (GalNAc...) serine. /id=CAR_000073;
+                     propagated from UniProtKB/Swiss-Prot (P02787.5)"
+     Site            order(82,114,139,143..146,207,268)
+                     /site_type="active"
+                     /db_xref="CDD:270336"
+     Region          358..682
+                     /region_name="PBP2_transferrin_C"
+                     /note="The C-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13617"
+                     /db_xref="CDD:270335"
+     Site            389
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P02787.5)"
+     Site            order(411,445,471,475..478,536,604)
+                     /site_type="active"
+                     /db_xref="CDD:270335"
+     Site            432
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:15084671, ECO:0000269|PubMed:15536627,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:19159218,
+                     ECO:0000269|PubMed:19838169, ECO:0000269|PubMed:22327295,
+                     ECO:0000269|PubMed:31636418, ECO:0007744|PDB:6SOY,
+                     ECO:0007744|PDB:6SOZ. /id=CAR_000074; propagated from
+                     UniProtKB/Swiss-Prot (P02787.5)"
+     Site            491
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine, atypical, partial.
+                     /evidence=ECO:0000269|PubMed:15536627; propagated from
+                     UniProtKB/Swiss-Prot (P02787.5)"
+     Site            630
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:15084671, ECO:0000269|PubMed:15536627,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:16740002,
+                     ECO:0000269|PubMed:19139490, ECO:0000269|PubMed:19159218,
+                     ECO:0000269|PubMed:19838169, ECO:0000269|PubMed:22327295.
+                     /id=CAR_000075; propagated from UniProtKB/Swiss-Prot
+                     (P02787.5)"
+     Site            685
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by FAM20C.
+                     /evidence=ECO:0000269|PubMed:26091039; propagated from
+                     UniProtKB/Swiss-Prot (P02787.5)"
+     CDS             1..698
+                     /gene="TF"
+                     /gene_synonym="HEL-S-71p; PRO1557; PRO2086; TFQTL1"
+                     /coded_by="NM_001063.4:49..2145"
+                     /note="isoform 1 precursor is encoded by transcript
+                     variant 1"
+                     /db_xref="CCDS:CCDS3080.1"
+                     /db_xref="GeneID:7018"
+                     /db_xref="HGNC:HGNC:11740"
+                     /db_xref="MIM:190000"
+ORIGIN      
+        1 mrlavgallv cavlglclav pdktvrwcav seheatkcqs frdhmksvip sdgpsvacvk
+       61 kasyldcira iaaneadavt ldaglvyday lapnnlkpvv aefygskedp qtfyyavavv
+      121 kkdsgfqmnq lrgkkschtg lgrsagwnip igllycdlpe prkplekava nffsgscapc
+      181 adgtdfpqlc qlcpgcgcst lnqyfgysga fkclkdgagd vafvkhstif enlankadrd
+      241 qyellcldnt rkpvdeykdc hlaqvpshtv varsmggked liwellnqaq ehfgkdkske
+      301 fqlfssphgk dllfkdsahg flkvpprmda kmylgyeyvt airnlregtc peaptdeckp
+      361 vkwcalshhe rlkcdewsvn svgkiecvsa ettedciaki mngeadamsl dggfvyiagk
+      421 cglvpvlaen ynksdncedt peagyfaiav vkksasdltw dnlkgkksch tavgrtagwn
+      481 ipmgllynki nhcrfdeffs egcapgskkd sslcklcmgs glnlcepnnk egyygytgaf
+      541 rclvekgdva fvkhqtvpqn tggknpdpwa knlnekdyel lcldgtrkpv eeyanchlar
+      601 apnhavvtrk dkeacvhkil rqqqhlfgsn vtdcsgnfcl frsetkdllf rddtvclakl
+      661 hdrntyekyl geeyvkavgn lrkcstssll eactfrrp
+//
+

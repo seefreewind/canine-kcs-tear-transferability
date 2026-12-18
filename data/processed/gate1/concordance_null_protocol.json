@@ -1,0 +1,18 @@
+{
+  "B": 10000,
+  "FDR": "One BH family across all finite p_ columns in both statistical tables, including exploratory/negative-control/statistic/background tests.",
+  "backgrounds": {
+    "U_L1_baseline": "Strict eligible canine L1 baseline detection gene keys",
+    "U_union": "Union of all strict eligible gene keys across evidence including baseline",
+    "identity_audit_clean_sensitivity": "Additional provider-specified backgrounds exclude genes without non-suspect identity support; all planned tests included in the same BH family"
+  },
+  "direction_consensus": "Within a canine contrast, any UP and DOWN across parent studies gives CONFLICT and is excluded from signed tests; no vote or effect reconstruction. Human evidence follows same any-conflict rule.",
+  "estimand": "Primary all_scopes non-conflict human UP/DOWN consensus; bidirectional_only sensitivity; SINGLE_STUDY_ONLY retained labeled in human_subtype_consensus; core flag does not filter all sparse comparisons.",
+  "gene_unit": "Unique verified human gene symbol ortholog_key; stable GeneID/Ensembl IDs remain provenance; official one-to-many mappings remain separate human gene keys and can induce dependent gene outcomes; no claim of independent biological replicates. Binomial p0=.5 is a reference model; label permutation conditions on observed sign margins.",
+  "limitations": "Selected/targeted protein lists are not complete assay backgrounds; U backgrounds are sensitivity inventories, not whole tear proteomes. Overlap is association, not causality, mechanism, drug efficacy or validated translation.",
+  "null": "Dog gene-label resampling without replacement; retain filtered dog set size and UP/DOWN counts; human sets fixed; null shared across A/B/C and paired delta.",
+  "null_zero_overlap": "Observed zero overlap: sign concordance and sign-test p/FDR NA; overlap count remains testable with empirical and hypergeometric upper-tail p=1. Null zero-overlap sign rate NA; conditional valid-replicate denominator recorded. Overlap null retains zero. Paired overlap-count difference is testable even if observed A and B overlaps are both zero; this is a count delta, never an undefined overlap ratio. Paired sign-rate null requires both target overlaps >0.",
+  "power": "Exact n and minimum attainable two-sided binomial p=2^(1-n). Max power upper bound 0 if no outcome can reject at alpha.05;1 otherwise. Design power assumes independent Bernoulli concordance p=.8, never posthoc observed power.",
+  "seed": 20261216,
+  "tails": "Empirical tests one-sided enrichment/concordance/A>B; hypergeometric upper tail; binomial exact two-sided p0=.5. All tails fixed before observed outcomes."
+}

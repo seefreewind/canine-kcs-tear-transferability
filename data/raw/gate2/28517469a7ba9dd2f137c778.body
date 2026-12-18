@@ -1,0 +1,187 @@
+LOCUS       NP_067048                248 aa            linear   PRI 28-APR-2025
+DEFINITION  opiorphin prepropeptide isoform 1 precursor [Homo sapiens].
+ACCESSION   NP_067048
+VERSION     NP_067048.4
+DBSOURCE    REFSEQ: accession NM_021225.5
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 248)
+  AUTHORS   Gavcar,E.G., Kabukcu Basay,B., Avci,E. and Basay,O.
+  TITLE     Relationship between saliva opiorphin levels, pain threshold, and
+            cutting number in adolescents with non suicidal self injury
+  JOURNAL   J Psychiatr Res 151, 611-618 (2022)
+   PUBMED   35636040
+  REMARK    GeneRIF: Relationship between saliva opiorphin levels, pain
+            threshold, and cutting number in adolescents with non suicidal self
+            injury.
+REFERENCE   2  (residues 1 to 248)
+  AUTHORS   Mukherjee,A., Park,A., Wang,L. and Davies,K.P.
+  TITLE     Role of opiorphin genes in prostate cancer growth and progression
+  JOURNAL   Future Oncol 17 (17), 2209-2223 (2021)
+   PUBMED   33593085
+  REMARK    GeneRIF: Role of opiorphin genes in prostate cancer growth and
+            progression.
+REFERENCE   3  (residues 1 to 248)
+  AUTHORS   Bosler,J.S., Davies,K.P. and Neal-Perry,G.S.
+  TITLE     Peptides in seminal fluid and their role in infertility: a
+            potential role for opiorphin inhibition of neutral endopeptidase
+            activity as a clinically relevant modulator of sperm motility: a
+            review
+  JOURNAL   Reprod Sci 21 (11), 1334-1340 (2014)
+   PUBMED   24855109
+  REMARK    Review article
+REFERENCE   4  (residues 1 to 248)
+  AUTHORS   Benyhe,Z., Toth,G., Wollemann,M., Borsodi,A., Helyes,Z., Rougeot,C.
+            and Benyhe,S.
+  TITLE     Effects of synthetic analogues of human opiorphin on rat brain
+            opioid receptors
+  JOURNAL   J Physiol Pharmacol 65 (4), 525-530 (2014)
+   PUBMED   25179084
+REFERENCE   5  (residues 1 to 248)
+  AUTHORS   Pinto,M., Rougeot,C., Gracia,L., Rosa,M., Garcia,A., Arsequell,G.,
+            Valencia,G. and Centeno,N.B.
+  TITLE     Proposed Bioactive Conformations of Opiorphin, an Endogenous Dual
+            APN/NEP Inhibitor
+  JOURNAL   ACS Med Chem Lett 3 (1), 20-24 (2011)
+   PUBMED   24900367
+REFERENCE   6  (residues 1 to 248)
+  AUTHORS   Thanawala,V., Kadam,V.J. and Ghosh,R.
+  TITLE     Enkephalinase inhibitors: potential agents for the management of
+            pain
+  JOURNAL   Curr Drug Targets 9 (10), 887-894 (2008)
+   PUBMED   18855623
+  REMARK    Review article
+REFERENCE   7  (residues 1 to 248)
+  AUTHORS   Tong,Y., Tar,M., Melman,A. and Davies,K.
+  TITLE     The opiorphin gene (ProL1) and its homologues function in erectile
+            physiology
+  JOURNAL   BJU Int 102 (6), 736-740 (2008)
+   PUBMED   18410445
+  REMARK    GeneRIF: All members of the human opiorphin family of genes can
+            potentially modulate erectile physiology. Both hSMR3 and ProL1 are
+            down-regulated in the corpora of men with ED, and therefore both
+            genes can potentially act as markers of ED.
+REFERENCE   8  (residues 1 to 248)
+  AUTHORS   Wisner,A., Dufour,E., Messaoudi,M., Nejdi,A., Marcel,A.,
+            Ungeheuer,M.N. and Rougeot,C.
+  TITLE     Human Opiorphin, a natural antinociceptive modulator of
+            opioid-dependent pathways
+  JOURNAL   Proc Natl Acad Sci U S A 103 (47), 17979-17984 (2006)
+   PUBMED   17101991
+  REMARK    GeneRIF: Results report the discovery of opiorphin, a previously
+            uncharacterized physiological inhibitor of enkephalin-inactivating
+            zinc ectopeptidases in humans.
+REFERENCE   9  (residues 1 to 248)
+  AUTHORS   Ozyildirim,A.M., Wistow,G.J., Gao,J., Wang,J., Dickinson,D.P.,
+            Frierson,H.F. Jr. and Laurie,G.W.
+  TITLE     The lacrimal gland transcriptome is an unusually rich source of
+            rare and poorly characterized gene transcripts
+  JOURNAL   Invest Ophthalmol Vis Sci 46 (5), 1572-1580 (2005)
+   PUBMED   15851553
+REFERENCE   10 (residues 1 to 248)
+  AUTHORS   Dickinson,D.P. and Thiesse,M.
+  TITLE     cDNA cloning of an abundant human lacrimal gland mRNA encoding a
+            novel tear protein
+  JOURNAL   Curr Eye Res 15 (4), 377-386 (1996)
+   PUBMED   8670737
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BC092438.1 and CK430664.1.
+            
+            On Oct 27, 2006 this sequence version replaced NP_067048.3.
+            
+            Summary: This gene encodes a member of the proline-rich protein
+            family. The encoded protein has multiple proposed functions,
+            including roles in pain suppression, penile erection, and
+            protection of the eye surface. The QRFSR pentapeptide, known as
+            opiorphin, is derived from the N-terminal of this protein.
+            Opiorphin inhibits the enkephalin-inactivating peptidases
+            neprilysin and aminopeptidase N, and this activity is thought to
+            reduce sensitivity to painful stimuli by effecting
+            enkephalin-related activation of opioid-dependent pathways.
+            Opiorphin may also act as an anti-depressant. Alternative splicing
+            results in multiple transcript variants. [provided by RefSeq, Nov
+            2014].
+            
+            Transcript Variant: This variant (1) encodes the longer isoform
+            (1).
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC092438.1, S83198.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968832, SAMEA2150585
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000399575.7/ ENSP00000382485.2
+            RefSeq Select criteria :: based on expression, longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..248
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="4"
+                     /map="4q13.3"
+     Protein         1..248
+                     /product="opiorphin prepropeptide isoform 1 precursor"
+                     /note="proline-rich 1; basic proline-rich protein;
+                     proline-rich protein 1; basic proline-rich lacrimal
+                     protein; proline rich, lacrimal 1"
+                     /calculated_mol_wt=24916
+     sig_peptide     1..21
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2319
+     Region          3..96
+                     /region_name="PROL5-SMR"
+                     /note="Proline-rich submaxillary gland androgen-regulated
+                     family; pfam15621"
+                     /db_xref="CDD:434817"
+     mat_peptide     22..248
+                     /product="Opiorphin prepropeptide. /id=PRO_0000022111"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q99935.2)"
+                     /calculated_mol_wt=24916
+     mat_peptide     22..26
+                     /product="Opiorphin. /id=PRO_0000271169"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q99935.2)"
+                     /calculated_mol_wt=693
+     Site            22
+                     /site_type="pyrrolidone-carboxylic-acid"
+                     /note="Pyrrolidone carboxylic acid.
+                     /evidence=ECO:0000269|PubMed:17101991,
+                     ECO:0000269|PubMed:25946035; propagated from
+                     UniProtKB/Swiss-Prot (Q99935.2)"
+     Region          150..198
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q99935.2)"
+     Site            218
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (Q99935.2)"
+     CDS             1..248
+                     /gene="OPRPN"
+                     /gene_synonym="BPLP; opiorphin; PRL1; PROL1"
+                     /coded_by="NM_021225.5:117..863"
+                     /note="isoform 1 precursor is encoded by transcript
+                     variant 1"
+                     /db_xref="CCDS:CCDS43235.1"
+                     /db_xref="GeneID:58503"
+                     /db_xref="HGNC:HGNC:17279"
+                     /db_xref="MIM:608936"
+ORIGIN      
+        1 mkltfflgll aliscftpse sqrfsrrpyl pgqlpppply rprwvppspp ppydsrlnsp
+       61 lslpfvpgrv ppssfsrfsq avilsqlfpl esirqprlfp gypnlhfplr pyyvgpiril
+      121 kppfppipff laiylpisnp epqinittad ttittnpptt atattststk ptmtissstv
+      181 pisstpepat sisaatpaas tenttqilan rphtvllnat vqvttsnqti lsspafksfw
+      241 qklfaifg
+//
+

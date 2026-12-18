@@ -1,0 +1,90 @@
+LOCUS       NP_001003295             206 aa            linear   MAM 06-NOV-2026
+DEFINITION  heat shock protein beta-1 [Canis lupus familiaris].
+ACCESSION   NP_001003295
+VERSION     NP_001003295.2
+DBSOURCE    REFSEQ: accession NM_001003295.2
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 206)
+  AUTHORS   Lin,A.C., Liao,C.W., Lin,S.W., Huang,C.Y., Liou,C.J. and Lai,Y.S.
+  TITLE     Canine heat shock protein 27 promotes proliferation, migration, and
+            doxorubicin resistance in the canine cell line DTK-F
+  JOURNAL   Vet J 205 (2), 254-262 (2015)
+   PUBMED   25882637
+  REMARK    GeneRIF: These data provide evidence that canine HSP27
+            overexpression can promote anchorage-independent growth, migration,
+            and increased doxorubicin resistance in canine mammary tumor cells.
+REFERENCE   2  (residues 1 to 206)
+  AUTHORS   Monari,M., Foschi,J., Forteguerri,E.B., Valgimigli,S., Zanatta,M.,
+            Capitani,O. and Serrazanetti,G.P.
+  TITLE     Evaluation of HSP70, 27 and TNF-alpha expression [corrected] in
+            different canine cutaneous and gland diseases
+  JOURNAL   Vet Res Commun 33 Suppl 1, 109-111 (2009)
+   PUBMED   19578946
+  REMARK    GeneRIF: The usefulness of HSP27, HSP70, and TNF-alpha as
+            biological markers for canine skin diseases was studied.
+            Erratum:[Vet Res Commun. 2009 Dec;33(8):1045]
+REFERENCE   3  (residues 1 to 206)
+  AUTHORS   Larsen,J.K., Gerthoffer,W.T., Hickey,E. and Weber,L.A.
+  TITLE     Cloning and sequencing of a cDNA encoding the canine HSP27 protein
+  JOURNAL   Gene 161 (2), 305-306 (1995)
+   PUBMED   7665102
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            JAAUVH010000065.1.
+            
+            On Sep 2, 2015 this sequence version replaced NP_001003295.1.
+            
+            Sequence Note: The RefSeq transcript and protein were derived from
+            genomic sequence to make the sequence consistent with the reference
+            genome assembly. The genomic coordinates used for the transcript
+            record were based on alignments.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: CX003399.1, CX003398.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA4547738, SAMEA4547739
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..206
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="6"
+                     /map="6"
+                     /breed="Labrador retriever"
+     Protein         1..206
+                     /product="heat shock protein beta-1"
+                     /note="heat shock protein 27 kDa beta-1; canine mammary
+                     tumor"
+                     /calculated_mol_wt=22634
+     Region          85..170
+                     /region_name="ACD_HspB1_like"
+                     /note="Alpha crystallin domain (ACD) found in mammalian
+                     small (s)heat shock protein (Hsp)-27 (also denoted HspB1
+                     in human) and similar proteins. sHsps are molecular
+                     chaperones that suppress protein aggregation and protect
+                     against cell stress, and are generally...; cd06475"
+                     /db_xref="CDD:107230"
+     Site            order(85..89,99,101,103..104,141,162..163)
+                     /site_type="other"
+                     /note="putative dimer interface [polypeptide binding]"
+                     /db_xref="CDD:107230"
+     CDS             1..206
+                     /gene="HSPB1"
+                     /gene_synonym="HSP27"
+                     /coded_by="NM_001003295.2:108..728"
+                     /db_xref="GeneID:403979"
+                     /db_xref="RGD:12122933"
+                     /db_xref="VGNC:VGNC:53534"
+ORIGIN      
+        1 mterrvpfsl lrspswdpfr dwypahsrlf dqafglprlp eewaqwfghs gwpgyvrpip
+       61 pavegpaaaa apaysralsr qlssgvseir qtadrwrvsl dvnhfapeel tvktkdgvve
+      121 itgkheerqd ehgyisrcft rkytlppgvd ptlvssslsp egtltveapm pkpatqsaei
+      181 tipvtfeara qiggpeagks eqsgak
+//
+

@@ -1,0 +1,65 @@
+LOCUS       XP_054219489             290 aa            linear   PRI 10-NOV-2026
+DEFINITION  protein SET isoform X1 [Homo sapiens].
+ACCESSION   XP_054219489
+VERSION     XP_054219489.1
+DBLINK      BioProject: PRJNA807723
+DBSOURCE    REFSEQ: accession XM_054363514.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_060933) annotated using gene prediction method: Gnomon,
+            supported by mRNA and EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_009914755.1-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..290
+                     /organism="Homo sapiens"
+                     /isolate="CHM13"
+                     /db_xref="taxon:9606"
+                     /chromosome="9"
+                     /sex="female"
+                     /cell_line="CHM13htert"
+                     /tissue_type="hydatidiform mole"
+                     /note="haploid cell line"
+     Protein         1..290
+                     /product="protein SET isoform X1"
+                     /calculated_mol_wt=33358
+     Region          45..234
+                     /region_name="NAP"
+                     /note="Nucleosome assembly protein (NAP); pfam00956"
+                     /db_xref="CDD:460010"
+     CDS             1..290
+                     /gene="SET"
+                     /gene_synonym="2PP2A; I2PP2A; IGAAD; IPP2A2; MRD58;
+                     PHAPII; TAF-I; TAF-IBETA"
+                     /coded_by="XM_054363514.1:197..1069"
+                     /db_xref="GeneID:6418"
+                     /db_xref="HGNC:HGNC:10760"
+                     /db_xref="MIM:600960"
+ORIGIN      
+        1 mapkrqsplp pqkkkprppp algpeetsas aglpkkgeke qqeaiehide vqneidrlne
+       61 qaseeilkve qkynklrqpf fqkrseliak ipnfwvttfv nhpqvsallg eedeealhyl
+      121 trvevtefed iksgyridfy fdenpyfenk vlskefhlne sgdpsskste ikwksgkdlt
+      181 krssqtqnka srkrqheepe sfftwftdhs dagadelgev ikddiwpnpl qyylvpdmdd
+      241 eegegeeddd ddeeeegled ideegdedeg eededddege egeedegedd
+//
+

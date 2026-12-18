@@ -1,0 +1,236 @@
+{
+  "records": {
+    "display": "2,342",
+    "source": "data/processed/prisma_audit_ledger.csv",
+    "selector": "row_count",
+    "source_sha256": "1f751ce8e56e929a1b63c33e33c7d181913fb31ec85181e5276cef16f745d69c"
+  },
+  "ready": {
+    "display": "17",
+    "source": "data/processed/cohort_registry.tsv",
+    "selector": "INCLUDE_READY row count",
+    "source_sha256": "fd6dcee11d9098e08bd6ea222aff6c9bfd41f254f19f5eb85d1cd3bebca3e488"
+  },
+  "cores_primary": {
+    "display": "22/18/25/78",
+    "source": "data/processed/gate2/clinical_translation_summary.json",
+    "selector": "core_changes.A/B/C/ALL.primary_core_count",
+    "source_sha256": "3f5c1b742974fd425d3c5ada2e833ceefe87757ba0822ccdcca8ebc7e6820299"
+  },
+  "cores_sensitivity": {
+    "display": "0/4/25/34",
+    "source": "data/processed/gate2/clinical_translation_summary.json",
+    "selector": "core_changes.A/B/C/ALL.no_iovs_core_count",
+    "source_sha256": "3f5c1b742974fd425d3c5ada2e833ceefe87757ba0822ccdcca8ebc7e6820299"
+  },
+  "targets": {
+    "display": "41",
+    "source": "data/processed/gate2/clinical_translation_summary.json",
+    "selector": "track_counts.Primary.targets",
+    "source_sha256": "3f5c1b742974fd425d3c5ada2e833ceefe87757ba0822ccdcca8ebc7e6820299"
+  },
+  "catcounts": {
+    "display": "0/7/30/2/2",
+    "source": "data/processed/gate2/clinical_translation_summary.json",
+    "selector": "track_counts.Primary.categories.CAT1..5",
+    "source_sha256": "3f5c1b742974fd425d3c5ada2e833ceefe87757ba0822ccdcca8ebc7e6820299"
+  },
+  "flux": {
+    "display": "0.6295",
+    "source": "data/processed/gate1/flux_and_leakage_decoupling.json",
+    "selector": "total_protein_proxy.product_of_mean_ratios",
+    "source_sha256": "84b8d744469cf12966ecd9605da049880960e51466796cea5906b825ae84a6a2"
+  },
+  "paper_flux": {
+    "display": "0.64",
+    "source": "data/processed/gate1/flux_and_leakage_decoupling.json",
+    "selector": "total_protein_proxy.paper_descriptive_ratio",
+    "source_sha256": "84b8d744469cf12966ecd9605da049880960e51466796cea5906b825ae84a6a2"
+  },
+  "threshold": {
+    "display": "1.5886",
+    "source": "data/processed/gate1/flux_and_leakage_decoupling.json",
+    "selector": "conditional_fraction_thresholds.STT_times_concentration_scale_recalculated",
+    "source_sha256": "84b8d744469cf12966ecd9605da049880960e51466796cea5906b825ae84a6a2"
+  },
+  "paper_threshold": {
+    "display": "1.5625",
+    "source": "data/processed/gate1/flux_and_leakage_decoupling.json",
+    "selector": "conditional_fraction_thresholds.STT_times_concentration_scale_paper_0_64",
+    "source_sha256": "84b8d744469cf12966ecd9605da049880960e51466796cea5906b825ae84a6a2"
+  },
+  "overlap_n": {
+    "display": "6",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "bidirectional/all_reported_directional/U_union/A/overlap_n",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "universe": {
+    "display": "3040",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "bidirectional/all_reported_directional/U_union/A/universe_gene_count",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "B": {
+    "display": "10000",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "bidirectional/all_reported_directional/U_union/A/permutation_B",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "seed": {
+    "display": "20261216",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "bidirectional/all_reported_directional/U_union/A/seed",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "overlap_q": {
+    "display": "0.0064",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "bidirectional/all_reported_directional/U_union/A/fdr_overlap_empirical",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "baseline": {
+    "display": "131",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "U_L1_baseline/universe_gene_count",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "sign_q": {
+    "display": "0.846",
+    "source": "data/processed/gate1_5/concordance_permutation_tests.tsv",
+    "selector": "minimum bidirectional all_reported_directional canineKCS sign q",
+    "source_sha256": "6efb3def874fe0175b4e7e736cbf16f613c7587fd8a479418886b578be2397a8"
+  },
+  "gaprange": {
+    "display": "95.5–100%",
+    "source": "data/processed/gate1_5/core_canine_gap_summary.tsv",
+    "selector": "nonempty primary bidirectional core sets empirical-gap/core range",
+    "source_sha256": "4daa989d53dc170ff84b25b8fb9a6206ced837e76c1196ea0f7663467cf2a67c"
+  },
+  "lcn_mature": {
+    "display": "56.33",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "LCN1/primary/mature_chain_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "lcn_surface": {
+    "display": "57.45",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "LCN1/primary/surface_region_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "lcn_delta": {
+    "display": "1.12",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "LCN1/primary/surface_vs_global_delta",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "alb_mature": {
+    "display": "79.70",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "ALB/primary/mature_chain_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "alb_mature_rounded": {
+    "display": "79.7",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "ALB/primary/mature_chain_identity_pct rounded to one decimal",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "alb_surface": {
+    "display": "72.67",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "ALB/primary/surface_region_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "alb_surface_rounded": {
+    "display": "72.7",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "ALB/primary/surface_region_identity_pct rounded to one decimal",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "alb_delta": {
+    "display": "-7.03",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "ALB/primary/surface_vs_global_delta",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mmp_mature": {
+    "display": "80.38",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "MMP9/primary/mature_chain_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mmp_mature_rounded": {
+    "display": "80.4",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "MMP9/primary/mature_chain_identity_pct rounded to one decimal",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mmp_surface": {
+    "display": "74.43",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "MMP9/primary/surface_region_identity_pct",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mmp_surface_rounded": {
+    "display": "74.4",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "MMP9/primary/surface_region_identity_pct rounded to one decimal",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mmp_delta": {
+    "display": "-5.95",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "MMP9/primary/surface_vs_global_delta",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "comp_primary_A_Plasma": {
+    "display": "0.0118",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "primary_bidirectional_only/A/Plasma/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "comp_primary_A_Lacrimal": {
+    "display": "0.0019",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "primary_bidirectional_only/A/Lacrimal/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "comp_primary_B_Lacrimal": {
+    "display": "0.0049",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "primary_bidirectional_only/B/Lacrimal/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "comp_sensitivity_A_Plasma": {
+    "display": "0.1491",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "exclude_source_count_discrepancy_bidirectional_only/A/Plasma/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "comp_sensitivity_A_Lacrimal": {
+    "display": "0.1310",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "exclude_source_count_discrepancy_bidirectional_only/A/Lacrimal/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "comp_sensitivity_B_Lacrimal": {
+    "display": "0.1310",
+    "source": "data/processed/gate1_5/flux_and_leakage_decoupling.json",
+    "selector": "exclude_source_count_discrepancy_bidirectional_only/B/Lacrimal/reported_significant_UP_vs_DOWN/q_value",
+    "source_sha256": "acbbc0000ec8462cde42ed96b01c8d9b19d4391c4213cbce7d27727c2e24307e"
+  },
+  "formal_pairs": {
+    "display": "39",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "primary formal pairs",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  },
+  "mature_missing": {
+    "display": "30",
+    "source": "data/processed/gate2/sequence_epitope_conservation_summary.tsv",
+    "selector": "primary formal pairs without exact mature boundary",
+    "source_sha256": "d79453fce306bc9cf3227382ac2eed0e36178fc219bd5faaf36b689ae2046e0b"
+  }
+}

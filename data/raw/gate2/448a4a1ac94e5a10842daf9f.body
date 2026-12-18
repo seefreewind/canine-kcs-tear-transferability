@@ -1,0 +1,171 @@
+LOCUS       NP_001308051             697 aa            linear   PRI 30-APR-2025
+DEFINITION  lactotransferrin isoform 4 [Homo sapiens].
+ACCESSION   NP_001308051
+VERSION     NP_001308051.1
+DBSOURCE    REFSEQ: accession NM_001321122.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 697)
+  AUTHORS   Wang,J., Xiu,M., Wang,J., Gao,Y. and Li,Y.
+  TITLE     METTL16-SENP3-LTF axis confers ferroptosis resistance and
+            facilitates tumorigenesis in hepatocellular carcinoma
+  JOURNAL   J Hematol Oncol 17 (1), 78 (2024)
+   PUBMED   39218945
+  REMARK    GeneRIF: METTL16-SENP3-LTF axis confers ferroptosis resistance and
+            facilitates tumorigenesis in hepatocellular carcinoma.
+REFERENCE   2  (residues 1 to 697)
+  AUTHORS   Li,Y., Pan,J., Li,H., Liu,Q., Ma,F., Xiao,L. and Zeng,X.
+  TITLE     Association between LTF/MMP20/CA6/TAS1R2 polymorphisms and
+            susceptibility to dental caries
+  JOURNAL   Clin Oral Investig 28 (9), 508 (2024)
+   PUBMED   39212776
+  REMARK    GeneRIF: Association between LTF/MMP20/CA6/TAS1R2 polymorphisms and
+            susceptibility to dental caries.
+REFERENCE   3  (residues 1 to 697)
+  AUTHORS   Jenssen,H. and Hancock,R.E.
+  TITLE     Antimicrobial properties of lactoferrin
+  JOURNAL   Biochimie 91 (1), 19-29 (2009)
+   PUBMED   18573312
+  REMARK    GeneRIF: Lactoferrin is an iron binding protein that also has
+            antimicrobial, antiviral, antifungal and antiparasitic activity.
+            Review article
+REFERENCE   4  (residues 1 to 697)
+  AUTHORS   Liu,D., Wang,X., Zhang,Z. and Teng,C.T.
+  TITLE     An intronic alternative promoter of the human lactoferrin gene is
+            activated by Ets
+  JOURNAL   Biochem Biophys Res Commun 301 (2), 472-479 (2003)
+   PUBMED   12565886
+  REMARK    GeneRIF: Results identify the transcription start sites of the
+            Delta lactoferrin (delta LF) in mammary gland and bone marrow and
+            demonstrated that delta LF is the product of an alternative
+            promoter present in the first intron of the lactoferrin gene.
+REFERENCE   5  (residues 1 to 697)
+  AUTHORS   Viejo-Diaz,M., Andres,M.T., Perez-Gil,J., Sanchez,M. and
+            Fierro,J.F.
+  TITLE     Potassium efflux induced by a new lactoferrin-derived peptide
+            mimicking the effect of native human lactoferrin on the bacterial
+            cytoplasmic membrane
+  JOURNAL   Biochemistry (Mosc) 68 (2), 217-227 (2003)
+   PUBMED   12693969
+REFERENCE   6  (residues 1 to 697)
+  AUTHORS   Siebert,P.D. and Huang,B.C.
+  TITLE     Identification of an alternative form of human lactoferrin mRNA
+            that is expressed differentially in normal tissues and
+            tumor-derived cell lines
+  JOURNAL   Proc Natl Acad Sci U S A 94 (6), 2198-2203 (1997)
+   PUBMED   9122171
+REFERENCE   7  (residues 1 to 697)
+  AUTHORS   Legrand,D., Mazurier,J., Elass,A., Rochard,E., Vergoten,G.,
+            Maes,P., Montreuil,J. and Spik,G.
+  TITLE     Molecular interactions between human lactotransferrin and the
+            phytohemagglutinin-activated human lymphocyte lactotransferrin
+            receptor lie in two loop-containing regions of the N-terminal
+            domain I of human lactotransferrin
+  JOURNAL   Biochemistry 31 (38), 9243-9251 (1992)
+   PUBMED   1327110
+REFERENCE   8  (residues 1 to 697)
+  AUTHORS   Rey,M.W., Woloshuk,S.L., deBoer,H.A. and Pieper,F.R.
+  TITLE     Complete nucleotide sequence of human mammary gland lactoferrin
+  JOURNAL   Nucleic Acids Res 18 (17), 5288 (1990)
+   PUBMED   2402455
+REFERENCE   9  (residues 1 to 697)
+  AUTHORS   Powell,M.J. and Ogden,J.E.
+  TITLE     Nucleotide sequence of human lactoferrin cDNA
+  JOURNAL   Nucleic Acids Res 18 (13), 4013 (1990)
+   PUBMED   2374734
+REFERENCE   10 (residues 1 to 697)
+  AUTHORS   Rado,T.A., Wei,X.P. and Benz,E.J. Jr.
+  TITLE     Isolation of lactoferrin cDNA from a human myeloid library and
+            expression of mRNA during normal and leukemic myelopoiesis
+  JOURNAL   Blood 70 (4), 989-993 (1987)
+   PUBMED   3477300
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC098613.2, AK093852.1,
+            X52941.1 and EU794669.1.
+            
+            Summary: This gene is a member of the transferrin family of genes
+            and its protein product is found in the secondary granules of
+            neutrophils. The protein is a major iron-binding protein in milk
+            and body secretions with an antimicrobial activity, making it an
+            important component of the non-specific immune system. The protein
+            demonstrates a broad spectrum of properties, including regulation
+            of iron homeostasis, host defense against a broad range of
+            microbial infections, anti-inflammatory activity, regulation of
+            cellular growth and differentiation and protection against cancer
+            development and metastasis. Antimicrobial, antiviral, antifungal
+            and antiparasitic activity has been found for this protein and its
+            peptides. Activity against both DNA and RNA viruses has been found,
+            including activity against SARS-CoV-2, and HIV. [provided by
+            RefSeq, Jul 2021].
+            
+            Transcript Variant: This variant (4) differs in the 5' exon
+            structure and initiates translation at an alternate start codon
+            compared to variant 1. The encoded isoform (4) has a distinct,
+            shorter N-terminus compared to isoform 1.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AK093852.1 [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            coronavirus related                :: involved in immune response
+                                                  or antiviral activity
+            Protein has antimicrobial activity :: PMID: 18573312
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..697
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="3"
+                     /map="3p21.31"
+     Protein         1..697
+                     /product="lactotransferrin isoform 4"
+                     /note="talalactoferrin; neutrophil lactoferrin;
+                     growth-inhibiting protein 12; epididymis luminal protein
+                     110; kaliocin-1; lactoferroxin; lactoferricin"
+                     /calculated_mol_wt=76623
+     Region          12..339
+                     /region_name="Transferrin"
+                     /note="pfam00405"
+                     /db_xref="CDD:395328"
+     Region          348..681
+                     /region_name="PBP2_transferrin_C"
+                     /note="The C-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13617"
+                     /db_xref="CDD:270335"
+     Site            order(401,441,467,471..474,534,603)
+                     /site_type="active"
+                     /db_xref="CDD:270335"
+     CDS             1..697
+                     /gene="LTF"
+                     /gene_synonym="GIG12; HEL110; HLF2; LF"
+                     /coded_by="NM_001321122.2:569..2662"
+                     /note="isoform 4 is encoded by transcript variant 4"
+                     /db_xref="GeneID:4057"
+                     /db_xref="HGNC:HGNC:6720"
+                     /db_xref="MIM:150210"
+ORIGIN      
+        1 mglclagrrr svqwcavsqp eatkcfqwqr nmrkvrgppv scikrdspiq ciqaiaenra
+       61 davtldggfi yeaglapykl rpvaaevygt erqprthyya vavvkkggsf qlnelqglks
+      121 chtglrrtag wnvpigtlrp flnwtgppep ieaavarffs ascvpgadkg qfpnlcrlca
+      181 gtgenkcafs sqepyfsysg afkclrdgag dvafirestv fedlsdeaer deyellcpdn
+      241 trkpvdkfkd chlarvpsha vvarsvngke daiwnllrqa qekfgkdksp kfqlfgspsg
+      301 qkdllfkdsa igfsrvppri dsglylgsgy ftaiqnlrks eeevaarrar vvwcavgeqe
+      361 lrkcnqwsgl segsvtcssa sttedcialv lkgeadamsl dggyvytagk cglvpvlaen
+      421 yksqqssdpd pncvdrpveg ylavavvrrs dtsltwnsvk gkkschtavd rtagwnipmg
+      481 llfnqtgsck fdeyfsqsca pgsdprsnlc alcigdeqge nkcvpnsner yygytgafrc
+      541 laenagdvaf vkdvtvlqnt dgnnneawak dlkladfall cldgkrkpvt earschlama
+      601 pnhavvsrmd kverlkqvll hqqakfgrng sdcpdkfclf qsetknllfn dnteclarlh
+      661 gkttyekylg pqyvagitnl kkcstsplle aceflrk
+//
+

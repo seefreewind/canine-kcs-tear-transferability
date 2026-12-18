@@ -1,0 +1,74 @@
+{
+  "table1_cohort_ids_in_display_order": [
+    "Ritchoo2022_baseline",
+    "Winiarczyk2015_baseline",
+    "Winiarczyk2025_sex_baseline",
+    "Sussadee2021_CsA",
+    "Sussadee2021_KCS",
+    "Winiarczyk2020_diabetes",
+    "Yogo2026_KCS_direction",
+    "Das2021_pSS_tear_author_subset",
+    "Perumal2016_DRYaq",
+    "Perumal2016_DRYaq_LFQ_discovery",
+    "IOVS2026_ADDE",
+    "Soria2017_DE",
+    "pSS2017_tears",
+    "pSS2019_tears_selected",
+    "MGD2023_LFQ",
+    "Perumal2016_DRYlip",
+    "Perumal2016_DRYlip_LFQ_discovery",
+    "JCM2025_DRYlip_T1",
+    "IOVS2026_EDE",
+    "Soria2017_MGD",
+    "GVHD2020_TableS3",
+    "Jung2017_TF_MRM",
+    "Perumal2016_DRYaqlip",
+    "Perumal2016_DRYaqlip_LFQ_discovery",
+    "JCM2025_DRYaqlip_T1",
+    "JCM2025_DRY_T1",
+    "Zou2020_adult_diabeticDED",
+    "Zou2020_child_diabeticDED"
+  ],
+  "source_files": [
+    {
+      "path": "data/processed/gate2/translational_triage_master.tsv",
+      "sha256": "e1160dde8c485a53635bb816ed782dfcd3e50059fcc194db6e9ff04a0908bc60"
+    },
+    {
+      "path": "data/processed/gate2/veterinary_clinical_assay_guide.tsv",
+      "sha256": "f907b5b4047e7ec3bfe38f5175aa6c442ebe013b289a95ca64b094cc2999d25b"
+    },
+    {
+      "path": "data/processed/cohort_registry.tsv",
+      "sha256": "fd6dcee11d9098e08bd6ea222aff6c9bfd41f254f19f5eb85d1cd3bebca3e488"
+    },
+    {
+      "path": "data/processed/gate1_5/new_cohort_registry.tsv",
+      "sha256": "75fd2372640219638652205ea053b8fcb94df2d348884e9ce63319022e9fb677"
+    },
+    {
+      "path": "data/processed/gate1/study_design_audit.tsv",
+      "sha256": "c64985b4dfee484cb4c84c1fab17064322010dc71e40764ac4d0e8891e24d141"
+    },
+    {
+      "path": "data/processed/gate1_5/legacy_evidence_scope_audit.tsv",
+      "sha256": "60885ca058bd01eac74c3bd5434f2d7eeddae26bb358819f0e0521255c37af77"
+    }
+  ],
+  "table_titles": {
+    "Table1_Included_Cohorts": "Table 1. Included canine and human tear-proteomics cohorts, reporting scopes, and key methodological constraints.",
+    "Table2_Priority_Target_Triage": "Table 2. Priority target triage across canine KCS reports, dual-track human dry-eye subtypes, and human–dog sequence conservation.",
+    "Table3_Veterinary_Assay_Guidance": "Table 3. Preclinical assay-qualification and verification roadmap stratified by triage category and risk level."
+  },
+  "table_notes": {
+    "Table1_Included_Cohorts": "Note: Cohort contrasts are not independent study or participant totals. Shared controls, overlapping subgroups, repeated visits and technical replicates remain linked to their parent study. Zero cases denotes a healthy baseline catalog. Qualitative and omnibus directions are not upgraded to pairwise significance; unreported proteins are not unchanged. Full source audit notes are retained in Supplementary S1.",
+    "Table2_Priority_Target_Triage": "Note: Representative 25 priority targets from the 41-target audit panel (all 41 targets are detailed in Figure 5 and Supplementary S5). Triage category and context-policy risk assignments were identical under primary bidirectional and No-IOVS sensitivity tracks. A = ADDE/SS-DED; B = EDE/MGD; C = Mixed/GVHD-DED; ↑ = UP; ↓ = DOWN; Mix = discordant; NS = quantified non-significant; NR = not reported. Identity metrics use unmodified signal-peptide-removed sequences; NA denotes unavailable mature-chain evaluation. Sequence and context-policy risk are distinct; NA is not High. These screening proxies do not establish commercial antibody cross-reactivity.",
+    "Table3_Veterinary_Assay_Guidance": "Note: Operational preclinical triage only; does not establish clinical validity or commercial antibody cross-reactivity. NA denotes unassessed mature-chain sequence risk rather than HIGH risk. *Target counts were identical under primary bidirectional and No-IOVS sensitivity. CAT4/5 context-policy High does not convert unavailable sequence evidence into High sequence risk."
+  },
+  "table_rows": {
+    "Table1_Included_Cohorts": 28,
+    "Table2_Priority_Target_Triage": 25,
+    "Table3_Veterinary_Assay_Guidance": 8
+  },
+  "notes": "Presentation vocabulary and ordering only; full audit logs remain in unchanged Supplementary S1. Dual-track collapse requires equality assertions."
+}

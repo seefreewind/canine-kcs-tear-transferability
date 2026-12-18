@@ -1,0 +1,80 @@
+LOCUS       XP_038413076             341 aa            linear   MAM 06-JAN-2021
+DEFINITION  heterogeneous nuclear ribonucleoproteins A2/B1 isoform X2 [Canis
+            lupus familiaris].
+ACCESSION   XP_038413076
+VERSION     XP_038413076.1
+DBLINK      BioProject: PRJNA643630
+DBSOURCE    REFSEQ: accession XM_038557148.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049235.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..341
+                     /organism="Canis lupus familiaris"
+                     /isolate="Mischka"
+                     /db_xref="taxon:9615"
+                     /chromosome="14"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="German Shepherd"
+     Protein         1..341
+                     /product="heterogeneous nuclear ribonucleoproteins A2/B1
+                     isoform X2"
+                     /calculated_mol_wt=35875
+     Region          7..87
+                     /region_name="RRM1_hnRNPA2B1"
+                     /note="RNA recognition motif 1 (RRM1) found in
+                     heterogeneous nuclear ribonucleoprotein A2/B1 (hnRNP
+                     A2/B1) and similar proteins; cd12762"
+                     /db_xref="CDD:410155"
+     Site            order(10,12,14..15,37,39,41,50..52,54,77,80,82..87)
+                     /site_type="other"
+                     /note="putative DNA binding site [nucleotide binding]"
+                     /db_xref="CDD:410155"
+     Region          100..179
+                     /region_name="RRM2_hnRNPA2B1"
+                     /note="RNA recognition motif 2 (RRM2) found in
+                     heterogeneous nuclear ribonucleoprotein A2/B1 (hnRNP
+                     A2/B1) and similar proteins; cd12581"
+                     /db_xref="CDD:409995"
+     Region          290..314
+                     /region_name="HnRNPA1"
+                     /note="Nuclear factor hnRNPA1; pfam11627"
+                     /db_xref="CDD:463312"
+     CDS             1..341
+                     /gene="HNRNPA2B1"
+                     /coded_by="XM_038557148.1:234..1259"
+                     /db_xref="GeneID:475260"
+                     /db_xref="VGNC:VGNC:41727"
+ORIGIN      
+        1 merekeqfrk lfigglsfet teeslrnyye qwgkltdcvv mrdpaskrsr gfgfvtfssm
+       61 aevdaamaar phsidgrvve pkravarees gkpgahvtvk klfvggiked teehhlrdyf
+      121 eeygkidtie iitdrqsgkk rgfgfvtfdd hdpvdkivlq kyhtinghna evrkalsrqe
+      181 mqevqssrsg rggnfgfgds rggggnfgpg pgsnfrggsd gygsgrgfgd gyngygggpg
+      241 ggnfggspgy gggrggyggg gpgygnqggg ygggydnygg gnygsgnynd fgnynqqpsn
+      301 ygpmksgnfg gsrnmggpyg ggnygpggsg gsggyggrsr y
+//
+

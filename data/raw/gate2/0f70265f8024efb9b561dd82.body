@@ -1,0 +1,263 @@
+LOCUS       NP_000415                590 aa            linear   PRI 09-SEP-2026
+DEFINITION  keratin, type II cytoskeletal 5 [Homo sapiens].
+ACCESSION   NP_000415
+VERSION     NP_000415.2
+DBSOURCE    REFSEQ: accession NM_000424.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 590)
+  AUTHORS   Hewitt,R.J., Puttur,F., Gaboriau,D.C.A., Fercoq,F., Fresquet,M.,
+            Traves,W.J., Yates,L.L., Walker,S.A., Molyneaux,P.L., Kemp,S.V.,
+            Nicholson,A.G., Rice,A., Roberts,E., Lennon,R., Carlin,L.M.,
+            Byrne,A.J., Maher,T.M. and Lloyd,C.M.
+  TITLE     Lung extracellular matrix modulates KRT5+ basal cell activity in
+            pulmonary fibrosis
+  JOURNAL   Nat Commun 14 (1), 6039 (2023)
+   PUBMED   37758700
+  REMARK    GeneRIF: Lung extracellular matrix modulates KRT5[+] basal cell
+            activity in pulmonary fibrosis.
+REFERENCE   2  (residues 1 to 590)
+  AUTHORS   Sun,L., Wang,D., Chen,Z. and Zhu,X.
+  TITLE     TRIM29 knockdown prevented the colon cancer progression through
+            decreasing the ubiquitination levels of KRT5
+  JOURNAL   Open Life Sci 18 (1), 20220711 (2023)
+   PUBMED   37671092
+REFERENCE   3  (residues 1 to 590)
+  AUTHORS   Thomsen,C., Blok-Husum,L., Georgsen,J.B., Steiniche,T. and
+            Vyberg,M.
+  TITLE     Keratin 5 in Lung Cancer Specimens: Comparison of Four Antibody
+            Clones and KRT5 mRNA-ISH
+  JOURNAL   Appl Immunohistochem Mol Morphol 31 (6), 347-353 (2023)
+   PUBMED   37212698
+  REMARK    GeneRIF: Keratin 5 in Lung Cancer Specimens: Comparison of Four
+            Antibody Clones and KRT5 mRNA-ISH.
+REFERENCE   4  (residues 1 to 590)
+  AUTHORS   Jia,W., Zhang,Y., Wang,X., Luo,L., Sun,H., Jiang,Y., Wang,J.,
+            Mao,Q., Guo,Y., Kong,L., Mo,R. and Li,C.
+  TITLE     KRT5 mutation regulate melanin metabolism through notch signalling
+            pathway between keratinocytes and melanocytes
+  JOURNAL   Exp Dermatol 32 (6), 752-765 (2023)
+   PUBMED   36809573
+  REMARK    GeneRIF: KRT5 mutation regulate melanin metabolism through notch
+            signalling pathway between keratinocytes and melanocytes.
+REFERENCE   5  (residues 1 to 590)
+  AUTHORS   Terada,K., Yoshizawa,A., Sumiyoshi,S., Rokutan-Kurata,M.,
+            Nakajima,N., Hamaji,M., Sonobe,M., Menju,T., Date,H. and Haga,H.
+  TITLE     Clinicopathological features of cytokeratin 5-positive pulmonary
+            adenocarcinoma
+  JOURNAL   Histopathology 82 (3), 439-453 (2023)
+   PUBMED   36239561
+  REMARK    GeneRIF: Clinicopathological features of cytokeratin 5-positive
+            pulmonary adenocarcinoma.
+REFERENCE   6  (residues 1 to 590)
+  AUTHORS   So,J.Y. and Teng,J.
+  TITLE     Epidermolysis Bullosa Simplex
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301543
+REFERENCE   7  (residues 1 to 590)
+  AUTHORS   Ohtsuki,M., Tomic-Canic,M., Freedberg,I.M. and Blumenberg,M.
+  TITLE     Regulation of epidermal keratin expression by retinoic acid and
+            thyroid hormone
+  JOURNAL   J Dermatol 19 (11), 774-780 (1992)
+   PUBMED   1284070
+REFERENCE   8  (residues 1 to 590)
+  AUTHORS   Tavakkol,A., Griffiths,C.E., Keane,K.M., Palmer,R.D. and
+            Voorhees,J.J.
+  TITLE     Cellular localization of mRNA for cellular retinoic acid-binding
+            protein II and nuclear retinoic acid receptor-gamma 1 in retinoic
+            acid-treated human skin
+  JOURNAL   J Invest Dermatol 99 (2), 146-150 (1992)
+   PUBMED   1378478
+REFERENCE   9  (residues 1 to 590)
+  AUTHORS   Lane,E.B., Rugg,E.L., Navsaria,H., Leigh,I.M., Heagerty,A.H.,
+            Ishida-Yamamoto,A. and Eady,R.A.
+  TITLE     A mutation in the conserved helix termination peptide of keratin 5
+            in hereditary skin blistering
+  JOURNAL   Nature 356 (6366), 244-246 (1992)
+   PUBMED   1372711
+REFERENCE   10 (residues 1 to 590)
+  AUTHORS   Coulombe,P.A. and Fuchs,E.
+  TITLE     Elucidating the early stages of keratin filament assembly
+  JOURNAL   J Cell Biol 111 (1), 153-169 (1990)
+   PUBMED   1694855
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff in
+            collaboration with Michael Rogers. The reference sequence was
+            derived from M21389.1 and BC071906.1.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            On Dec 14, 2006 this sequence version replaced NP_000415.1.
+            
+            Summary: The protein encoded by this gene is a member of the
+            keratin gene family. The type II cytokeratins consist of basic or
+            neutral proteins which are arranged in pairs of heterotypic keratin
+            chains coexpressed during differentiation of simple and stratified
+            epithelial tissues. This type II cytokeratin is specifically
+            expressed in the basal layer of the epidermis with family member
+            KRT14. Mutations in these genes have been associated with a complex
+            of diseases termed epidermolysis bullosa simplex. The type II
+            cytokeratins are clustered in a region of chromosome 12q12-q13.
+            [provided by RefSeq, Jul 2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC024292.1, M21389.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2145893, SAMEA2147596
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000252242.9/ ENSP00000252242.4
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..590
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="12"
+                     /map="12q13.13"
+     Protein         1..590
+                     /product="keratin, type II cytoskeletal 5"
+                     /note="keratin 5 (epidermolysis bullosa simplex,
+                     Dowling-Meara/Kobner/Weber-Cockayne types); keratin 5,
+                     type II; epidermolysis bullosa simplex 2
+                     Dowling-Meara/Kobner/Weber-Cockayne types; 58 kda
+                     cytokeratin; CK-5; cytokeratin-5; type-II keratin Kb5"
+                     /calculated_mol_wt=62247
+     Region          1..167
+                     /region_name="Head"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          1..20
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Site            5
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            8
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Region          16..164
+                     /region_name="Keratin_2_head"
+                     /note="Keratin type II head; pfam16208"
+                     /db_xref="CDD:465068"
+     Site            16
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            21
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            24
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by CDK1.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            26
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            36
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            50
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            64
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            71
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            75
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            82
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:Q6P6Q2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Site            151
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by CDK1.
+                     /evidence=ECO:0000250|UniProtKB:Q922U2; propagated from
+                     UniProtKB/Swiss-Prot (P13647.3)"
+     Region          167..480
+                     /region_name="Filament"
+                     /note="Intermediate filament protein; pfam00038"
+                     /db_xref="CDD:459643"
+     Region          168..203
+                     /region_name="Coil 1A"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          204..222
+                     /region_name="Linker 1"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          223..315
+                     /region_name="Coil 1B"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          316..338
+                     /region_name="Linker 12"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          339..477
+                     /region_name="Coil 2"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Site            419
+                     /site_type="other"
+                     /note="Stutter; propagated from UniProtKB/Swiss-Prot
+                     (P13647.3)"
+     Region          478..590
+                     /region_name="Tail"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     Region          566..590
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13647.3)"
+     CDS             1..590
+                     /gene="KRT5"
+                     /gene_synonym="CK5; DDD; DDD1; EBS1; EBS2; EBS2A; EBS2B;
+                     EBS2C; EBS2D; EBS2E; EBS2F; K5; KRT5A"
+                     /coded_by="NM_000424.4:99..1871"
+                     /db_xref="CCDS:CCDS8830.1"
+                     /db_xref="GeneID:3852"
+                     /db_xref="HGNC:HGNC:6442"
+                     /db_xref="MIM:148040"
+ORIGIN      
+        1 msrqssvsfr sggsrsfsta saitpsvsrt sftsvsrsgg gggggfgrvs lagacgvggy
+       61 gsrslynlgg skrisistsg gsfrnrfgag agggygfggg agsgfgfggg agggfglggg
+      121 agfgggfggp gfpvcppggi qevtvnqsll tplnlqidps iqrvrteere qiktlnnkfa
+      181 sfidkvrfle qqnkvldtkw tllqeqgtkt vrqnleplfe qyinnlrrql dsivgergrl
+      241 dselrnmqdl vedfknkyed einkrttaen efvmlkkdvd aaymnkvele akvdalmdei
+      301 nfmkmffdae lsqmqthvsd tsvvlsmdnn rnldldsiia evkaqyeeia nrsrteaesw
+      361 yqtkyeelqq tagrhgddlr ntkheisemn rmiqrlraei dnvkkqcanl qnaiadaeqr
+      421 gelalkdarn klaeleealq kakqdmarll reyqelmntk laldveiaty rkllegeecr
+      481 lsgegvgpvn isvvtssvss gygsgsgygg glggglgggl ggglaggssg syyssssggv
+      541 glggglsvgg sgfsassgrg lgvgfgsggg ssssvkfvst tsssrksfks
+//
+

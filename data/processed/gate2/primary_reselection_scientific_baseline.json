@@ -1,0 +1,4299 @@
+{
+  "input_sha256": "2e4d613478e8abc793dd8c40d9747f5ddc2dc1dc7e6bb5f385259a6736b9650b",
+  "excluded_primary_metadata": [
+    "alternative_count",
+    "analysis_sequence_role",
+    "is_primary_for_analysis",
+    "primary_selected_accession",
+    "primary_selection_rule"
+  ],
+  "rows": [
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "left",
+        "P02768",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "86c87cd4620378e061acce63c56995438724b2e162ba4347683e7a348abf2c87",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "left",
+        "NP_000468.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "77c738c5a1050d26079ce207520dc3aa1d4d2fa8ad2e3db3e998648af9db06b3",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "left",
+        "P02768-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "24d5c19f6de38dfac14cf4ed408b48d092b5a06c8b77492b2c2c37af23b5d704",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "left",
+        "P02768-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "a5da42723818304b5a4379720201a0700f4c9d4a553152754f02f751aabf5424",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "left",
+        "P02768-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "ff367d0b6939485dffc6eeff4552fa69555bd0035b5c565161007c674482f4b8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "right",
+        "P49822",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "bbcbb42e538236c46f8e5d4e0a171d73466ef4d65dbaeff96a9d4009b705c006",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "right",
+        "A0A8I3MY68",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b430b8f5582bad7d878f29c1f4a342f0437bd10ef4f904dbcbe668581a94a06c",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "right",
+        "A0A8I3MY51",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "db53c1ee4afd51ef39609bf07dc2d9c85e83b3c6b1efd11ed0fb1c1f6445305a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ALB__GENE_ENSCAFG00845005754",
+        "right",
+        "A0A8I3MZG8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "df180d473fd43f852175bd43e5e14e0e3927df9e3f8714a99b9659346303a722",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ANXA1__GENE_ENSCAFG00845000040",
+        "left",
+        "P04083",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "89e0699aa6d05d1b431bf5ab623d47ccf8369b12ac72db79e1841830d218ae8b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ANXA1__GENE_ENSCAFG00845000040",
+        "left",
+        "NP_000691.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "03c1fc18261e7c946dbfa2e9067a3efbe7008e1e3be4edca321e9b5848ad17cb",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ANXA1__GENE_ENSCAFG00845000040",
+        "left",
+        "XP_054218829.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "06932f84a9cdc9e5cda9c07d3f35442f791f7d26ef6268491ccfbed3d0290137",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ANXA1__GENE_ENSCAFG00845000040",
+        "right",
+        "A0A8I3M9P4",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "89e83d233e41bc7ab1fb75aa9ee17b64cdf66bdd0110006193d5343263134c35",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ANXA1__GENE_ENSCAFG00845000040",
+        "right",
+        "NP_001273899.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1d6b1ff96921fad238a49a6c25c967e271e7b7ce65beac319892682c5cf8b950",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "left",
+        "P27695",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "e994bd019cfbad54facad167fc4cc1da0fff7433ed96472ab9074205dca06c59",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "left",
+        "NP_001231178.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "88f30b394d5166b8fb300d1d2bcee761229ce0a7ae5e02a84ffd8a949a2c6227",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "left",
+        "NP_001632.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9ca3a2d23a9971838d311cd95e2154f0b4dcf0218647199d15ecaac8348581c3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "left",
+        "NP_542379.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a23bdcb317327fcb5765afb73e079669b6557dd76b1631e6577f3b1e7ff519cf",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "left",
+        "NP_542380.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7cffef11742329b62a904389d0e9cbd92c898a3809b566ba90e85dbc417c8a54",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "APEX1__GENE_ENSCAFG00845022861",
+        "right",
+        "A0A8I3PLA3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "8b07c9209eaafa2548a57e398171ac160fa23bce12152e337106cedfe7eed465",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "C3__GENE_ENSCAFG00845010104",
+        "left",
+        "P01024",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b4d06a32312845145b01f28aed0b55ef16990e0f791d6cd51a7e797061171673",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "C3__GENE_ENSCAFG00845010104",
+        "left",
+        "NP_000055.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d19f233f7bba469507d8fba815d20b7d3ef8fd678249349225b35930d09eaf8e",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "C3__GENE_ENSCAFG00845010104",
+        "right",
+        "A0A8I3NQA0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "38eb2cc4b85174bc1249b5a7c456b76fe36961f0626be069e9a3accc52361530",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "C3__GENE_ENSCAFG00845010104",
+        "right",
+        "A0A8I3NGP3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7565484601ddb32b9307c39e75c27e3470976f3ed2d5f03bf317248dc5bc4d56",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "left",
+        "P08603",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "411a3320d24f4e6ba5e1145831a21e4a1283e4b2f6e34ac8a61578702e9b2692",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "left",
+        "NP_000177.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "532a04bcc2bf39c53b7c96930c9d41ff37589cc8eacdf0f06968968b2137e61b",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "left",
+        "P08603-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "13fdf5e88c5c8a21f22480ac3105b35cda9c67ff6e4e919f57d55d7431de9c64",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "left",
+        "P08603-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "efa4889639d1e7c562a9f9c4688b626976a0b9e607e60474f6b7b3fef304986c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "right",
+        "A0A8I3Q044",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "68c33e37e967d7245765620787449457fb96b437baf1b71f0d71931c31c67ffd",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "CFH__GENE_ENSCAFG00000010290",
+        "right",
+        "XP_038304295.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "dff8dca0b04aa76bffdc4633f27ae4fdc33093040c4ab8619ce4e159be5cd366",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "118078425afcbbecde1a35422639c198a0351a5bfd750a3a810503d0815818d9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_001128512.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "514c8acddcd587c30b94e4d10a0a7af9df5fa99eac7d40fd2d4d4a5ffd14eee7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_001128513.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "428fdcc62f2c7e50238da145844629a8ae7e516c447f42d8845d2cc45a86463d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_001177765.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "95634524dc773b52d48e3262ab268c16129247294a2fff40eacf7db75d815585",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_001177766.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2ba7da062f3d3d7027389bb5aef196263ba4f72196491a951b503e9905854de3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_004073.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "12f23493009ec5565b844c3406444d89ca6ed453f3f8c350cc9437336a01eb18",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "NP_075408.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5ec7c2375cbd6af28240a593e1afbfbaa4502bd5bbb10f7ed1de273b6d87146a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "de6e9047afd20b0f3738f6be7ad0744c19ac24a8041d25ecd7d5fa61db296591",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "b8ea18838924b25f78a9aa3d5ba2bad2a97cb0870e4de9a9011e09912a77d94a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "d130ef0e0e6ec5225527dc4c7f1a9b468720fde71b31369d7c4a868b5d84abdb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "8964b34c8c1a95ee6190a56b1b040fa69bc01cfd44685360bbd76a883509c7e6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-5",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "7ac8cadcc1286f338423fe441591bc6dbb18d3c563c028d3a912acf46ade95da",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "left",
+        "Q14203-6",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "66f5b3604ef9026f7344a7aeff3146f19937bdcf7a0982daa066b3e8f549995a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3S1I6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "2a6e51d5fa68e5456f1773779da443e3c2d31491514406afa055c2f5c959c6e6",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038417627.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1440032d793c495324779b25798cdf01d88f938141b081b22ef69b9a1785dd78",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038547598.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2b66d72623ba97bf8ae00d0a1cafeef09ff83bee5b1b81fccb3b828503dd4cc0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_866352.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "51762cb0b50d8ee1731da8d94b93509773a8997f7f902c5f42408d302d45049e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3P8L8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6efa846f9b67d4cb9f8cccc0fa66eb6540cd8948c508b6829e2e43d769e49558",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_005630594.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1e55179fd968da5810c34809a2e4efafb9c6e7fb41e0ab50c539dd74930df831",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038417629.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "f0daed69629fc45a6f7b5d3fef7c812148bf3bfc8cbd66badc659c75638dc906",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038547601.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "11afcca3c5ce669525da391733f3637ab6d8be42e0a1064ad826e005731c4c93",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3P8F2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "e2aa11ac8c9cbfdbcfb3638106d67b3592adffe814789cd7101ea9640ad72240",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3PDN0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0400c5515e251bee7299d29bf5153babece209785cc3ce4bb1aad4e866206245",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3P3A5",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "473496068c5161d3002a483394985df3e0e1cc4d8cad7761b783527eef536fe5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3P071",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7dbb3715460cfacb48ace3510a60ce2a44356bb465812bbfbfc4656a83af8d60",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038417636.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a088a5ec48cd9007fe5382cfc94188f017a9d4790371341cb3af129d1b694e7e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_038547608.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "53886069d81f337f606921ff4d09d658f67e1faf37432a7e5e2c37682a31b85f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "XP_866193.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5303ff3916dca513f86aa5684cfae4d2074e722c3a3347aabc32f6a41acc30d5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3P5K9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "015457ded8d22c04676c0ed425ab5f3900e719cb456244c7238b3ba7182777a6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DCTN1__GENE_ENSCAFG00845019956",
+        "right",
+        "A0A8I3S4B8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "bce52d82e4791ae9acef040cf14b8790d3b12892eff034f8b69fd88a09815add",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "da9b9cb32276a7ac3bbc7c18cf77aba46531dc7712a5b8b63957814b8414aab6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "NP_001307573.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ef0e6a02ffb44d2f87a7200456d3be1b580e31e02db4509a7e5d989db2a36b93",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "NP_001364459.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "109f6cd78dedfbf9c1df87e9e2467c69d7ec17875bde0059b82d340dfd16ff04",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "NP_004397.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "560133c5d7ec1d2bf5a2e501eea995c94a41f667d6f7a33257def71d7cca7280",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "NP_015568.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e4190c609f71c18141721e6c3051c153f9dfc384fdee5569085c6b25eaafe548",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "NP_060049.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "622e200358f00b00464acf5b146157d3bc570d05bdce2fe90e7f720f80ba9e7e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "3daebf8bb2a6c147483e4b564aad47fb5ab9fcd6a7b38bb8037744244136f7b3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "879b38cd5490e18b3d6e9abaaa29a7d35a7c29df578a58e5513bf7edfe730f78",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "3f29f133b50a8051bf732c487240e1cb2265f95e3732995eaa53bf30b19edfc1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "512625a9dd7632263ed608856b1fac87f870d77476efd7f426b121a4b20d45a8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-6",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "705f1c1fa19d62994ed702d2c5c02763bd5c1ff5ab9207e590d2b19c2079f2d3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-7",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "095f2ca2159b72b63ccf83a9bbad37cece3bd86de73167b286cd2484ae9fc7a5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-8",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "55b2ac5513391039ec565820323b0debcc57ba91e36a9157c55bf89b53ed4e6c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-5",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "0b346170b71c03b7fbb09d14761271b1c6e43ec0efb15be1535885b348a68e08",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "left",
+        "Q9UGM3-9",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "94f89a4524d405a7161afda45f43fe51b0b77d9125db963cfa018e57ac1e28b8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PBL6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "77336c467498bc22325eb8497fbe525a579baa4dc16940770b799276057871c3",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PSA6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "d62618a3f8898e40240af64e43683bb0ea2721643cbcfb4f9020074413d7eb89",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PGK2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "068849c8e17b4c48d61efad53e547594dba9d1ddf2ffb77b34ca522f07e24713",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3S5Z2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ea8c41fe9949ce6a90512e4d38a7f76dbd97a1eac7e4d7a5199e38226fcfd47e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PHN2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "5742c37871050d11bac70e12380439a3ff06351a4e50494f72bd22c28261fe05",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PUY8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "bf4cd6bd3882c8f5b1c5907f4a02c7e53126cf4f3e81ecdcea03148ef3a93613",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845022418",
+        "right",
+        "A0A8I3PBW3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "f5f1ac010bd472501ef843c1715d7dc3587af33e78d0b81e2826ec388dd4e3ea",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "350feb3e689b6a97faf241a9ba7586a40a62e4ded6504a596746c37d726f05d3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "NP_001307573.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e6a2e99471f7e76d6d57d84b03bd1aa60e4d9897f6425d94274941538324e85c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "NP_001364459.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "90f20ff6210c1868e658e088482c0422937910d87b96761139f6912767de24f6",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "NP_004397.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e0bdd1a7e5993316718a3c197d7aeffad31cbe8e4671f7dbd02214b4abeee598",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "NP_015568.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b13433f94db2038deb6716921ba38668f99f3b452850695689d03cfa309ddf5d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "NP_060049.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "797ffd969f29d75576624ea8ea96d4736ba427050a56b001f0adb2d31e89bb49",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "38ecd47cac6ad211dd8c7ce4835f66a84d21086b8824830d4acd5bbfb40f1f10",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "c794623b2033bff7a08d6693bc1f4f9aeca6d7ee48320cfa568bbaedf8ed1160",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "e48b52ed5c0d3dbd3430abfee8bc48ff40c0533a0a413c6a6c7a6c71ac12701a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "a49f36944cded8be00209a4f96a9327b798d4c25069329bd95a25c756cf3adf7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-6",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "4ffaf1c9b18b0bff8c64f68a595413f3647d3fbb7dfbf43f475151b25835c33f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-7",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "50b682950474667aff9a3314ca9894cc62b15734f84fb9e3377efe513f2fad30",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-8",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "4b5705147ddabaedd4f393e2b2c42d0778db08f6406e4664303b2104f9fa8c49",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-5",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "a451aadc418f73300047e047cd54356ac99cca95e24e3868941f15b57747b40a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "left",
+        "Q9UGM3-9",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "459d83f666d3bcd043c110139958b825354f123fa1327106f760d2be01801390",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "DMBT1__GENE_ENSCAFG00845023612",
+        "right",
+        "A0A8I3PJM9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "94a26920df96fd350d8751920c3f96175cce310c010fdd4d17f79ad1ba875b85",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "Q9HC38",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "116a2e469f6ef4d7195ae5869a03bcd11974473aec2079807e778242b1013118",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "NP_001353176.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9b07e2b04af2cdda820a4180774c2e5384fd04633e85697cbcbe5fa866586a6e",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "NP_057164.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ea807b9c855a7cedd2b3712d8287748a419299e87d2f62b5d0b0c823f436bcbe",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "Q9HC38-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "823fff6f5b88694dde55733939fc5170a27820bec2e2a0b2189bc9574d7060fb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "Q9HC38-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "8cd018f496fb9107ae960779232c53fe43d7fa3a6d4c06f7acb54ed4acc9f73d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "left",
+        "Q9HC38-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "6065b6a14596373df28a2a082b13ed72b2cb4430d81efeb706f83cabdacce982",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "A0A8I3NSX2",
+        "GENE_LINKED_UNIPROT_MODEL"
+      ],
+      "scientific_sha256": "b6b4942898af703dbf71a3ddce26fa348d6e276911041acb152cc5302078ca91",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038468273.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "0b5105424cfce5ba0ebef37fcca5d19dd6b3ec0c24c62e364414148375552f6f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038342506.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "cc1e99f4109f1551dff9eafeda0379b8388630b43525750b6b2bd7fc563d665f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038342507.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "b532d53e7acd08e34937065192ff3e5bc9c7b30a4e1ef59d03625ccc71cc330a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038404363.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "726af97ba225a5a91e3c02defb7adb3c459879debbe3134b1311c2041a4f5cff",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038404364.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "0ea453721a483a7602d7e56ad51f4f9f8f238ba0cd35bda07103bf3633544e66",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038468301.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "9a32e0f602649b78e1f1e8464dfb6a398b77d2ed32818bb993f72f8a734ef21c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038468302.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "9c72d339c8889822d53446ce0a946c083a8f67093c27c83fcd8c66e47df38b7e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038533577.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "c0715631de56d78f987085b1577c422829ba3116a8f4c81e926b9658b7fe8f2f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_038533578.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "57d8161209e27a657fe9943977b5fea2162184de192aa0b88ce0fbff4d98a98d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "XP_537759.2",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "cd000ede782073c655a5f581e31253d8d661e0787f160ea29b7173199427f3db",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "GLOD4__GENE_ENSCAFG00845013647",
+        "right",
+        "A0A8I3NSX2",
+        "GENE_LINKED_UNIPROT_MODEL"
+      ],
+      "scientific_sha256": "b6b4942898af703dbf71a3ddce26fa348d6e276911041acb152cc5302078ca91",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "P22626",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "fb441ec9bd28176379d6f86aa54ee24e00050945c86512f7deffebf24f57d006",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001424992.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a513ec5b17f0d36e0cbe6a4bed9b48eaad642445255ea1bc62193945f6cb9da3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001425497.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "40fbb349572778eb76b8afb0067b55334741a1b9f51766eb97a99407f45920f9",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001425498.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "43d08ea275a17b10a777bac01dde86f11df293f8c900c7d19c6e70c19e4bdbe9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001425499.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "64fe5224b283ca85b2df524fd07c27b0c0d90fdf49e49cdd18082210cf35b3f4",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001425500.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "062a4d916719e35141b138f271cfd1eab067915fa37130acaafff4162ba44739",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_001425501.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "908867cb426defc232860c1cfe8db9b3934075b3c2f5a3402ed6e4d117cfa243",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_002128.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "43cf43eeb2e95c382e2a39c3e742a4015f37c46c5bde86ae109ecf0bcce15d85",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "NP_112533.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d4255942ac29790ecbd31d95bd6fbf3ce0ed22ee93e04e44e70bc302145ef816",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "P22626-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "79d7c19c5c436cdc54d85d3184e28077e4d72a1f70a739651da39dba88a7b272",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "left",
+        "P22626-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "d5be0d118930872a81ba691f3093a9523bbf7eb40921a7162e6b3c10fb4c1ff5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "A0A8I3NCE9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0efb4806d63ea4631c1bd1e7e565222f78de921d14dea585d8d852f226405d5c",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_005628703.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "735bfd4a43d415ee36b5f02a983ce5198358815141c80a72ef291890432ed038",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_022283204.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7c0b54b93927a6f594a7f6fcfe0fd04c10b5d845e558d1af8b7b6125bb6e6cb0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038413074.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "28064882dcbdf0c261fe6b9281d8f097c22602f69acba9ff9e726b96cd4d297b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038413075.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "58bf1245818634af0cbb63ee0ced2883df4b2cea4ec8eecf4ca794a7f366843b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038542689.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "da1f3ce121839ec9a314c921866b42ffcc04143b85cce85eacb256c29208aca9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038542690.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ce4e877075427299d3b2b9cebb74f3f7219948ccea856ed57876c62abe7f1646",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "A0A8I3N6G9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "507b56055dd68db727721729fd1919ae746134e43bd8942ea55d0cc707033fa5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_022283206.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "be191fbfd890d4693d2d1471b7d6ca7fb273275f5f680efb5363d8ccbee5948b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038413076.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "974117c192614a672d3ad3f6f1dc5b7f57aaaf8fdf051b3be07db56d1d07710e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "XP_038542691.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b3212a8e0499fbfa766f57af849bc3dc94df0b03c4a4269d8b427539a188e35e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HNRNPA2B1__GENE_ENSCAFG00845010976",
+        "right",
+        "A0A8I3NG98",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9097686cb7bd56bedb88f21f93c5d4cfb61a4216983afc715a534aa6a01c1819",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "left",
+        "P04792",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "a81dba8a4706aacd19db2a8f4734d656419c4e85ca553efb879c5cf8895e57c3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "left",
+        "NP_001531.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d84e32475ef58a9acc21c627fa9ae3ca61ed7d21f30179553c422077ce9a5d30",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "right",
+        "P42929",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0d4d86c9dd5c4614352b3b321d038461c9fb45b17feb89810e08af28e1b2ebd5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "right",
+        "A0A8I3MMS7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "71306f76be0b88bcf1d03ba000a9c4bb7948595d8ae9ddd128034ed736ff928f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "right",
+        "NP_001003295.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "6e002a7873486aac8963bef375715a86d53d8361e7130e67bf499c75ac9e4e91",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "HSPB1__GENE_ENSCAFG00845004436",
+        "right",
+        "A0A8I3MMU2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "05eb807ebfd167478aff80b531fcfac27e48db84fd1d433044afada9e7a28e3f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "KRT1__GENE_ENSCAFG00000007322",
+        "left",
+        "P04264",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "02b4be39abef35408537b6226b7886db25d2eaa07ad5a00eff29f44bf19854cf",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "KRT1__GENE_ENSCAFG00000007322",
+        "left",
+        "NP_006112.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "253874594bfd71df9c84a9181687bd1076ab424804f857038ef10143433deeb6",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "KRT1__GENE_ENSCAFG00000007322",
+        "right",
+        "Q6EIY9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b4609e1a3fbd3b051193e62091d8440831103455831bfdb077e10a9e92fc712d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "KRT1__GENE_ENSCAFG00000007322",
+        "right",
+        "NP_001003392.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1f3b1f7bafb34218d3785d439e9ff86ea9163256ad977f048f49fb48163a5132",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "KRT5__GENE_100687760",
+        "left",
+        "P13647",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "08331d7548d530b398afe2929f83c02ef3d04fbda6caae972c9caebd8b365337",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "KRT5__GENE_100687760",
+        "left",
+        "NP_000415.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "0eba41c3fa7cf4ff278c23d5da983d801051a19f1aa77e251eb0f0f856fef170",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "KRT5__GENE_100687760",
+        "right",
+        "NP_001332964.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "dc459602074a589cbac90d584637c6fb448f1509a6c27497afe1a5a6f6b85a77",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "left",
+        "Q9GZZ8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7ab987576c760b4d7a97444db54a5ce4ed3fc60a59de188ae5133935e2907c0f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "left",
+        "NP_150593.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "f9cb479003f0da04c944c7eac9ec273bc353d697cd42495de7df6ad26fd0447d",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "right",
+        "XP_022267068.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "9c80a2fc4abfd90584a80288cd2887b2d896e49dc9516afdfa9e3b49e6831983",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "right",
+        "XP_038370182.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "9df59fa539a219a1e153c4f233f045e9cbe43d02cf7c99b0dbe457098df0438b",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "right",
+        "XP_038432119.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "3e65806aea708725d1b6dc56f4ecb9deb6838baac100ebe7ece33f429fab9ac9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "right",
+        "XP_038496234.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "d1c936c8ef759268134f6b8617d877ee28fd369e4a1f489a750fa1ebf1dcf1a1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LACRT__GENE_100687562",
+        "right",
+        "XP_038293763.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "5dbde1ec99abceedb340749b42232141bb99cea5aab000d81a9a5aa2963b4987",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "left",
+        "P31025",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "26628d6e24a19c876d6f73939cd7fa27a285660ec5d902e8b5f949f07dfe5c6d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "left",
+        "NP_001239546.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "69d38e6500eb9bc4eae7e63577a65ebccaab2d4c8cfef717da82797a4bae3b7c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "left",
+        "NP_001239547.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b1279c71668d0f99ac779482e0b6d4784ff60b1183adbbb1afbf4adf81fb84bb",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "left",
+        "NP_001239548.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "87db676a2b2a553011ce2a789d1c97b0c86ef29dc765954ab7421ea860901fc3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "left",
+        "NP_002288.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "8c5e10844f6b90ae071a17bcedf22cebef4104fdf444786855d313b01bb76832",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "right",
+        "O18873",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "df9ead63df77a7f10a1977634b13ea4d17e5bac5a7ea6e5bb1b9e7de109a2c95",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__Canf1",
+        "right",
+        "NP_001003190.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "72989810c182c5d1d8c9785c431a0049875336ae1392407d1f24f4fcfad0e415",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "left",
+        "P31025",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "cb954e38e2294993719a109ded48c97377b17e86b34a0e9ee4c7e9eaa505e804",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "left",
+        "NP_001239546.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ee7163a5016dc2401d1289b52599439a8f717013aeb9756757e05c9832ef3c7c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "left",
+        "NP_001239547.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "8ca1f7c5eb7b981da67279ae38a5ff5c595032a9f1e51e96bfef988259fd78b8",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "left",
+        "NP_001239548.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7c34d4c5bf859c90a86a189c8b09f5f779e62f59f6b909b52e61f143fe696938",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "left",
+        "NP_002288.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "639bfe9ff8d0d180fa4c758e7414fccc00464bd6a78619b3d113f3de6ae74fd7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LCN1__GENE_ENSCAFG00845009522",
+        "right",
+        "A0A8I3NBT3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "3af1584dec646f27d0abdf1551d4f0ba0ff8835373c7cae603c74e52f528ed92",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "P02788",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "e79defcb187f9e07f48835367cbc480f43d22065f89cc988c2d2aa223e19591b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "NP_001186078.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e53f90966e71873e4147f0aad4318292a30cb80f576aceb56ed6c420a6a4ff7b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "NP_001308050.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "4f5fddd3bf3c26426db9978ae7faf0477b7e5d73d5d1cdb4efa7578c48f8d6bb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "NP_001308051.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9780b254753f3bc06b461a8f60fda5f897c5be01bc4f8d26f1ef9b51e5a39f8f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "NP_002334.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d89b71c1e7c6fc26c16006d02e49df2a023c6597a6bd701fd2e18a277bf011f4",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "P02788-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "87d56bb859a661b63aff6d4810207749d359fbc66ea2343f67c1640e6cfb669b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "left",
+        "P02788-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "8d120da9be383a496f0322b57e4f8093c1a8803b5091e4f39d0bda57fde981af",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "right",
+        "A0A8I3NMR3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6d74dde6308fad3785c5dbbecdc679115ec40d309633de6370aed39deb2bdd9f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "right",
+        "NP_001274005.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7f8a52c96e46b72017c7f6566be8989a12c04b78bb0ba7065e28d9f243266ee0",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "right",
+        "A0A8I3NFB3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "c26124efc000252d04a4007d141119abdcd33099663f09666126becd4230ac12",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "right",
+        "A0A8I3NB09",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ade6258d4f8424907758d0a618b14661c627fbb0b37ee01e129d4096bbf70ebd",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LTF__GENE_ENSCAFG00845011930",
+        "right",
+        "A0A8I3NKN6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b7eb7513b955a197ce22325fa9920b416354deb66ef3e5a2bd5bc8ccad389cc1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LYZ__GENE_ENSCAFG00845017223",
+        "left",
+        "P61626",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "8021d6923d7fb711d710c5877d2cfc4faa1a8bbc8839ff13e614d2d08a46133c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LYZ__GENE_ENSCAFG00845017223",
+        "left",
+        "NP_000230.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "229dec62b5436fd961724d68e0abf7c627c0be3ddafa5704911d6dc1e006f715",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "LYZ__GENE_ENSCAFG00845017223",
+        "right",
+        "P81709",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "14cfe49db47fe6fcf79021aa1ed37062ee87c8a2cd2a97e0871d5d163114450a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "LYZ__GENE_ENSCAFG00845017223",
+        "right",
+        "A0A8I3NX55",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ac6b11f37cd5e4398b79a1da8b4cd2c441ffe9ebd1cda609cbb8357dffc3d81f",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "MMP9__GENE_ENSCAFG00845017615",
+        "left",
+        "P14780",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "89daa68ae35deee699be1d0dfac5dee3a01a5c5c036417d7baacaad3b69b4485",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MMP9__GENE_ENSCAFG00845017615",
+        "left",
+        "NP_004985.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "3cb550647aa7f0ab8d7852ca708689f24eda454ee38e71122c1864a77b7a0024",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "MMP9__GENE_ENSCAFG00845017615",
+        "right",
+        "O18733",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "f991a18318bea7cfea65d55beca9231d1388d5b2c9d2b8017608c2ab9a286041",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MMP9__GENE_ENSCAFG00845017615",
+        "right",
+        "A0A8I3P478",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "2289e0b8eb83eaf812f2cefa1769e73132dc49c214282ceac5dc11ca8f93eda6",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "MMP9__GENE_ENSCAFG00845017615",
+        "right",
+        "A0A8I3S2Q7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0765a9e4909170206f0c0d2c5090e56979d577ea82406db3d7d51b4fa2e68125",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ec1b86a09418a32f1f7156e2a372dcd742d0cfa5fd1de70781271fa46bf2315e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "NP_001070654.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "f600cdf37b537600b6b61abd2b151441759d015abeb35237275a01b112dd307a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "NP_001139281.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "063502d47a29dc139820868248688a71684007fc7f2684f11d86c6565b051231",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "NP_079005.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "57e9acbb3ce77d0f40612a166749d9abdf11f7bc199222c78937a4f31918183a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "603792be98edaaebdcb8eb67263cfd5640667521e6c780f74c09a7e68bfb3b98",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "88acc295e608772c7ba58393aa3fe07c0e80b1e99902419681feb06fcecb4aa6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "a70f02dc226bb7b51d50a7262c75999d00e05649c2f94d07db93eefe1a905131",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406-5",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "3c17bcc80a4326445829415db51cbbf21283754deb708641595afe9c33b21664",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "left",
+        "Q7Z406-6",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "21f87e41292e46360fea0cba40e94573ea341a9ee82f6d2c927524c8af076a01",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "A0A8I3P4Q1",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "5578798f8ed617d583f02ec6c79e657dcd4f1ebe0b1129a929418a3c4a496d42",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "A0A8I3P8R0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6452d606d231bd4a2b66af910530dcf88d0e9dfd67dd9ebca0b81d3f7ae5c7d7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_003432769.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1947b998bc430ad80962ac49bc79ca1e1c16e5bec6a400ba7eba16585b634dd7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_022279084.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2e787cd40569f7a51b75b0fa7d6cbe5e6f8027410d3d159eb0252df8dd8cd19a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_022279090.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "f88daafa4c5eb094d3d9ac9e7a7ba6eee2920ead4e3ea2b7b75ffd7f36dbec02",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038384035.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1e810669dfe1ddedb484689ba381aff3b0496f4e936cd7bd2b9e64fb41591665",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038384036.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "528664c5766b6d8c27983daa0e0ee9992fff96ce8fa21372f188e3d67659227a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038384037.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "828570db224699004e559273536c0a22102c5178caae06908b1fcab6c827e3b0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038512124.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9442adada42debd1aa2fe83c2e31751e21fca7be8c4afb113f9e7d49b4e56c9a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038512125.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "18b5ac9f44cd1adda06bd10a4f11479a12a55b7c418503fbb59ed921ab2d0aee",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "XP_038512126.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "20d6a46e83dc5070d1d068f2bdd3df2ab257f32714b5372dc9ee28ebbae54e72",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "MYH14__GENE_ENSCAFG00845018757",
+        "right",
+        "A0A8I3PD38",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9a2817d949c3a365e53ddef39816d4c93014e1e802143aeca809f735d341a096",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "left",
+        "P19338",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "52a60ef89727e574ccc76833e71db7469fe903be70fc8130ddd62fb889d7f02b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "left",
+        "NP_005372.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "4ed97038e68b4c45cec7b16939c496342c400a1bf591e0cb9d7a2634758256fb",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "right",
+        "A0A8I3PNX7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b0b8962f5099b06e9328a0c9f83ac33db11b88d765e41271a0ea28075980aba0",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "right",
+        "A0A8I3PF75",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "33924ff2d5daed7c13094d982ab9d8a269d3f675c9b9efd8c193ff8aa369d590",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "right",
+        "A0A8I3PNR2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "154e3b8c59c65014134eb8aa1fe22ffae8cecb0f88f4e0c11966ff53d7f6e05d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "NUCLEOLIN__GENE_ENSCAFG00845023546",
+        "right",
+        "A0A8I3PJR6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7cef3e08ed218e1e119fdb92a5b4385a763b1be3c56e120c0a1f206892922855",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "OBP2B__Canf1_INTERNAL",
+        "left",
+        "A0A8I3NBT3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "28d1b782ccc7283cf9f45695b8e3d80db4005d9ffd3e461597ace4424067a068",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "OBP2B__Canf1_INTERNAL",
+        "right",
+        "O18873",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "5939427a28c753672400d72d0ff096ba72f1463dc222c41c27ce281278096415",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "OBP2B__Canf1_INTERNAL",
+        "right",
+        "NP_001003190.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "6bf6fe23b7fd0eeab01cb40627d757a69db494d432983686438afa35db8e1fec",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "OPRPN__GENE_UNRESOLVED",
+        "left",
+        "Q99935",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9c9f1c00def2d1fad9e2e6d7fb07ceed5c6998d9d9fb53fddc85bce6c03efa80",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "OPRPN__GENE_UNRESOLVED",
+        "left",
+        "NP_067048.4",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "183ef777b44a165f7d54389db0ff31e3a4ec439bc01685921cc8357c9fc464d9",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "OPRPN__GENE_UNRESOLVED",
+        "right",
+        "",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "f6cec931e7f769d228a50d8ce6c5eec1eb66cc8272681e1190ef5fe55784e37a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "left",
+        "P02763",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b3b2fb1fbc65dd7ae5cca52dc0f62a5f31ff5f3e57fa65d0c02c086e0bf701eb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "left",
+        "NP_000598.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2699dd587353a4d840ae7009a48673bbbabd4e51d980a4d4c7600a5f46575f7d",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "right",
+        "A0A8I3NBJ3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "2780eb96f5bdd53ba8b0db04357beb1550e2c2a45a3bf2306120667afc2db44e",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "right",
+        "XP_003431634.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "281c11226d90b18eb432305b61cd9196a71b49adc24195fa6940786c98fb1630",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "right",
+        "XP_038409135.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "3c4ef7b4b57dfac132a49e4565ef7d1a3a48094a510f421084aca5114172f93f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ORM1__GENE_ENSCAFG00845009765",
+        "right",
+        "XP_038538464.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "357d8c4c00fcc4ac7be9be224dfd087dc361a91c6bc3158ff32b66b9f242e7dd",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PDIA4__GENE_ENSCAFG00845011832",
+        "left",
+        "P13667",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "601b4dbfda9ace1fc74256afc1852580db413dbecd79715b6758137daf19898f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PDIA4__GENE_ENSCAFG00845011832",
+        "left",
+        "NP_004902.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "47c5ef0fe467d5a62cb405b47f480442145f0d7f87a7507c4ab1ac93a1e784aa",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PDIA4__GENE_ENSCAFG00845011832",
+        "right",
+        "A0A8I3RYV6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0fcb12c702aee8cdd2e6a3e82510ea8d21fd726b0fcc7be9633b84e4aa8bbc71",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PDIA4__GENE_ENSCAFG00845011832",
+        "right",
+        "A0A8I3NL88",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "e79702321a19a72570e9e10b2bd5ca36d6ef458619c89171f29ec0168adbe791",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PIP__GENE_ENSCAFG00845017820",
+        "left",
+        "P12273",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "1f328885f7194f1dadaf24ec42ae321830d1a9abecc95a1fe60d423c6d28417d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PIP__GENE_ENSCAFG00845017820",
+        "left",
+        "NP_002643.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "98e84d332b69fbcda3879e9d2e6e402cd2589af04f19d26e1bef904a8640e3aa",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PIP__GENE_ENSCAFG00845017820",
+        "right",
+        "A0A8I3PBW1",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "c526338960b37b958bef3928d15e08eecccfbef10a5e74c07f15d743466ae575",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PIP__GENE_ENSCAFG00845017820",
+        "right",
+        "A0A8I3P4J7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "5b6ef6ae53c8e80b7f96b8787892fc68c462783cfe255e63e5d78f4bc778f6f3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "O60664",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "af11c23db9aa887dccabfa69edc65fad3237876b8e6e8de5e123f4102b636124",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "NP_001157661.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5a488d8556720a58810fd76755f4218236b5091c5cdd8821492635ccd3c5ec36",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "NP_001157666.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d88ab9dda5258730b87df6db177bf7ef6c28fdaea95e224133e67cde8c55fa32",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "NP_005808.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "bc1d4e2b14314e8b3c940964e32226f1a24c3825cedccc90ee11e2d30abb7d50",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "O60664-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "eb030c9f2052aa7b02d258d412ab3e6477b0a24a7023367175d6d5b4257c7966",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "O60664-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "ccb0b87b015c977c06501432ddb5e0dd8f3296a0cf0c524ef5ce4fbb6b90ba77",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "O60664-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "b092bf78fc6ec2265aea7e8ab160ee8f2ab06919d6a00521f00a0c004ac8208f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "left",
+        "O60664-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "c4d759aead7c859c2b0d47bd248f91018ae2fbf7bc04275eb3e2fa6bd8c6e2b9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "right",
+        "A0A8I3S0Q9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7b6d4c0363accd24cb9bd00080bb2189fb4237bc88a9c7588c21425112d89dee",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "right",
+        "XP_038284950.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d1dacf0f5888ec8553895e8f1ee1a38f64bdc2881f793d49dce4c0dea1bab0d5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "right",
+        "XP_038311437.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b75da010ed2e5f2a29abb96ae5bd44eba139bf0ffba51bd1e917448a9737c4ca",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PLIN3__GENE_ENSCAFG00845014253",
+        "right",
+        "XP_038423630.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7e9692f1fc7f43cdb887917bf14d4ade16fb52179f31e9c7d172da3dfce9afdd",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "557c7a82edee1ef67f9e3001e4364e2b9ca7b6f069bc41d0e9ffa5c20af63e4e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269338.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "cc989858dabd4aa34871c64a787e87c1cb2a8d1485715a8490786069ab258449",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269339.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e058435dbfee479f842f3cfd9a3fa3d1f815c7523c15ce232c79fe636208e91d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269340.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "bee4463685779f6264073a6b0adaaec5eea2763e8207267c13e6dfcda5038199",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269341.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ff1f461c48d3982a9d7804a50adde09d5d30053309d632eb4374e206278dbede",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269342.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "f6ebac61c72644ffee78ed114bd9672ae2811a1b0989a0785a5708caa8e57569",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_001269343.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "14abe18526726003905f534d099caa07ff3f5028b113a6708b4ee8a670e0942c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "NP_002703.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b2757620eca77a671fd2f61299b0d79827835edff217eeadd807009a9a8b6f55",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "57ea2417232ac92c52cbb4321e47646559a839baeafd35bd226104e942c464a1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "f0813a66d59927519e484111a0e6dfacddac7f61c6a72ddf24ca62344a490de3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "47043856800c059d8fc688c97fe503e1f6a3930aee67db8dad1d100373d9d062",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "6dd4378aa5cc204a424f04b761762644f92b3e4db931902063b88171e616a95a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "left",
+        "Q15435-5",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "4abca51f50d01a00411d5349a8a2f90dbc2fcf55e9849d2ac7c402f68c680ce2",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "A0A8I3PB67",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "18da4881c69286131b2d5e6e78395ed829ee594ca888f4f552de5cdecfa107a2",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "A0A8I3PB10",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6e2264abd13b697a529b7de3557f04a447da0053898fd4d53b43ad5e4aaad527",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "A0A8I3S5N5",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "5e1d0e86bc303e944035e3f116c894e55377c9ad0bcdd759fa12012b1717ce05",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "A0A8I3PJF3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "913d0143252cc7387d4960c446130e3bc5e5c77ae5a26a0db521e1f59686836f",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "XP_003639940.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d620d0655ea406646216fc9e9fa7bb361f4e821a0fcd4a4590361a2232c81377",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PPP1R7__GENE_ENSCAFG00845022243",
+        "right",
+        "A0A8I3PB05",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "8d001ac88a96e94b32372015ce1b330ae23e639a63b58e19eb1eb859abf18466",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "left",
+        "Q16378",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "8e8382c5bb0bc17c03e5f12d988d1697962b754924adc00c32e0529071aed78b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "left",
+        "NP_001092008.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "14394372d74ab3f155119b27e5dd9077e0bc7515397498682133f674bd773f02",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "left",
+        "NP_009175.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a7f575289084540360c24a2186dfcb014848bbad5ba01f744566e87c44708927",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "left",
+        "Q16378-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "d91036bef413be211bb9415140633c1e0aa7f26cc7a1a0a715d5524c29ff7645",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "left",
+        "Q16378-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "48b6a15cacd95da838cb0ddce596157f7612565c5c043b79f3c92e8e260c5673",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PRR4__GENE_UNRESOLVED",
+        "right",
+        "",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "836adc2ea8d640f3390441c237cceaee9dc11b990cba3a252303df1d59fbe901",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "P62195",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ac4db27b32cda6f57fa76b6f14c49077cab715393ef586c9ec8d5be1c85f5ef6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "NP_001186092.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e3d2cc73a8e2f268cf1786d2c8af934a039d32019a790adaa018e9ed412b5001",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "NP_002796.4",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "ac095fd9dca5e057053c8ca3a3ce2f0a8a669a9ea6c8fb74647dbf3e7eac92a1",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "XP_054172684.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "4865d731e2ee98dc2006776b28d9c950107c78b0a3dcf9a29fe3cba4c6bcecbc",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "P62195-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "0275c03fbb4af95c50cbe9281512b65fd9d5b9ca2c2d0400378b96fa340d8983",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "left",
+        "P62195-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "f1be8adbb2317175eeedb283d9681cfa5985b10e71d0726474c3ddb339e84c6a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMC5__GENE_ENSCAFG00845020751",
+        "right",
+        "A0A8I3S1Z6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "06e3fd49fe59a19d9f65ee59ffd52a48a0e3ef02c32c7afda99092027130ec7c",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "left",
+        "Q16401",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "97f554406cfb43bdb0a25011841007564a3cc7a5e19d29069473d7bf374abb02",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "left",
+        "NP_001257356.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "958b4ce3db416db7b2c90cd5d38613145f6e0703c0f6575ea8917fc489f367ff",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "left",
+        "NP_005038.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "c3b7141c6ee50112ebc507ee6d010bbb9653913ca24408f8e6bae8e07e91d0ea",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "left",
+        "Q16401-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "4e9f1a2735b1c71b77c5db33d50992cc456ee61ad58cb455942bb6f022c115a8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "left",
+        "Q16401-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "3cb6ea10e4a82d9fdd9254da89a95d9a6a80fc7fcbabe8e71c7e84ed7df5b1bf",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "right",
+        "A0A8I3NUK8",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "4c6416258245bf9aa3d518deabe105ed74b37b26aebd30cbd4fe7c929307b1d2",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845014705",
+        "right",
+        "A0A8I3NY49",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6d575a77d8ac73993809a3ce266ca069b89525dfd6d1b4306c0b7f71d238cb65",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "left",
+        "Q16401",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "640e08e3aebfd80ad41b7b1d6770600306e47d9165ae9d19a451d5e322354f9b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "left",
+        "NP_001257356.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "81c7e8a496d86d515ad79b8facbfaa0e2084ae5439a39d6f6fe00cce49252402",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "left",
+        "NP_005038.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9750fbe75f2693fe3886fd6e7b6347af5c5b794b6cd48c68ed24e12ea415942c",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "left",
+        "Q16401-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "892e6b062310790ef11fe9d64d1ed4c4a636f32b856242871e6dd9a7684d0da9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "left",
+        "Q16401-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "a92b955f7e3222723b8ab9f2b896fc08222d16008eee17ae2865c0d1365659cf",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "PSMD5__GENE_ENSCAFG00845025338",
+        "right",
+        "A0A8I3S9A3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "179a065d039c7dba0cb6f08e6cf9061fb7dd3e8689f6b32948a646b18102e6b9",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "left",
+        "P05387",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0b85a08ab6b66368b7ea02ba4d702571de5629fa9e4709042e048610830d050c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "left",
+        "NP_000995.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "fcc83831da2f3fb46f6fdee8980133b8ab48d959df122cb52ce502c594c71f56",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "right",
+        "A0A8I3N5I3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "718815bfc6f711de18c69281200408587c9fad72fd9978a13e85ba1c66755838",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "right",
+        "XP_038279466.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b49af5deca607cafed593f5bf861284828141ee795ef5737e023a42b1f398271",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "right",
+        "XP_038418416.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "219c396cdec0f2f193854e8ed0e9571f7d468e3255d8bfb53558258243b24a52",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "RPLP2__GENE_ENSCAFG00845006496",
+        "right",
+        "XP_533197.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "810914ad388d87e858921c9b5ae8fa69e00691d1d20aa10d9d7c7e9822fa1c78",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "left",
+        "P80511",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "52495bfe4d53ecbe969a60a29ca3e2f883b21d64de0d9ded0a5a4b4b080f3e76",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "left",
+        "NP_005612.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "39d7366290a839b5dd8be5da279e544aecef41702e941d3367119999975212df",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "right",
+        "A0A8I3N1I2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9fd02310fa8fd354a9a552990331595f83103062ef72e25a73c666066a33b3b4",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "right",
+        "A0A8I3MKN5",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "def870eeb5c5a74a6b8efa6b84c5e19664cab345a93eddafdfae1cc737fb1d14",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "right",
+        "XP_003434953.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "c397234254e14aff194848bec4203e706aff1ea9269b3bece8ae041c18905f6c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "right",
+        "XP_038397712.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7244f445f65da37f66428034410d8ef754c4f9637c11db1c9a161f299fcfd345",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A12__GENE_ENSCAFG00845002254",
+        "right",
+        "XP_038526547.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5e5b03083a16a528a326be1ad8c78212899116c093dc49b518b1c45e3162c5a1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "left",
+        "P05109",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "67c8268e635590e33f9b6c89941df2df34109ead9222b3df44b9c08e343e8d68",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "left",
+        "NP_001306126.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1f8f13cbd1cb168b7404bee0b765dc52a93a718eec9672a66f41d8ec73e27890",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "left",
+        "NP_001306127.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1b7e2acedc42bf045f972b0275a36b107cc4a904ec9f2eb4ea279b209cc0d789",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "left",
+        "NP_001306130.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "852eecfb7f7eb8ba297ab2723ac613503c5be19d95a2f7d268512343b81f747c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "left",
+        "NP_002955.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "09c2c9edbf1c144fea0c2d51f294caaa76d3effdcbdccb72a5c4217d4070abc1",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "right",
+        "A0A8I3MKE4",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "529f2b1fb486e9d20f18fdc6e63fd07efd750b6a899488b447c5f89ffcce9fd3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "right",
+        "A0A8I3MMF4",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "78e139d0b45ee3dcd6e5c77c29605b33d77e907091359e11b5c25eef56a23271",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "right",
+        "NP_001139616.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "baedec202bdef621c70efc778cf5a2f99559bf981a5e10e63b31e63e512ecd78",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A8__GENE_ENSCAFG00845002217",
+        "right",
+        "XP_038526478.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "842f99d9c55edc009a3ef9ac22db2d8236ec59aeecb7caba6dc86ff5d73f685a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "left",
+        "P06702",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "f74b187de6bc009d5b25e6b04b563b66b38f4985199bc0bd1d4fbd3a8bf12db9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "left",
+        "NP_002956.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "937d6f4c4c5d3a995cd24957b8a1341b235597a1b2082e9b602d439b5bd9c998",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "A0A8I3MLA2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "7353cb68244a0cc3f909f3d357afd83f98e5094658c17d587f015d6c34f3d15c",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "A0A8I3MFK0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "d6a7efe93195d2ac55421542ab74e0a0cc0a4096e270d964f49a851b9a3e3232",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_005622884.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "44d2f8a42b96ff34b692b827f6edf0cd0bba7e96f23adf54118ee345d05dc4b9",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_013970900.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "deb5891bbd3dffb97618b0f89170363949290cec63400152767e0850da2775cd",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_013970901.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "8153429ebbb9b26d19d869260fd6cf40a285a78f76487c1360e180f1d43fecf5",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038399251.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e2934210bb99665aae4b2b65f1aca9811a7b914fb9c54ddda362af8651a812c3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038399252.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "c05ce17ebb092042f3b52155f244c9e6f6d8038bdf5bd290d904dfa0d7c847ef",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038399253.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "fac19dd25521b1681e7bd9ee4b2178a97d158b2a93a28f650aff57bb06630175",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038528057.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "beba2d26e3cca15fc96a5d40d18245e9b283eccab24da440b02bb817a5c485da",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038528058.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2a10e8c6d3564c39535bb1b4e561f3495b93aec815af26d9f1cb4b6e1a6e5df7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "S100A9__GENE_ENSCAFG00845002276",
+        "right",
+        "XP_038528059.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5388e27c72bb16209cd02ac1635037a49ce2c16ed4f6f469490c18c12ae6ee19",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "left",
+        "O75556",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "0fbaf47645cad306c64a5e9729570855c8327270c1118861c4736591614cf7ec",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "left",
+        "NP_002398.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e4948b3e1cf881ce21b818cf5efaa97909700f1d9f3291c0c618dee45c873f29",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3NC85",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "744d0dc8fea5d3d401cd42ca89ccaa8cffde4282784c1948163d4fcc20afab99",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3NE33",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "3e026f23c134c55e60de9ef9c72df4df6b3ebcd1be61162875f47877f6af6276",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3NER3",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "15f01877be086cdfc71d16aa1885af660d1fc748c3b0c3942b8d275512c52010",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3N381",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9ba650560ca0826909070204a337a384b69efb906ecf5c72e5e9be7a6b652572",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3NEQ6",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "a1f6052fdac18c3cc37fc198f042b81b8403aeb3e192962989a7f1ec00390f2d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SCGB2A1__GENE_ENSCAFG00845010032",
+        "right",
+        "A0A8I3RVK5",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9fda96ad53045c36ce4630fe7636ad80b35b03ef357396e1d7d74c121346f2bb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "P01009",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "b09a8e323aa743e9fdc647472945d5481409d1ac56f98f3ca427b89cdeb43ff8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_000286.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a4108817f0851df3d28d6377cffcc6423f741cde3db52d4cacbf3cbc296eabd0",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001002235.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e9db97fdf5dc58d22599c9f8ea04270f84afe02144495e0a8a9061edea475144",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001002236.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b8c8d4768c389c32252de36fb1d028e0acffe1e46c9477319161efcca682d2fe",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121172.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "23f14ffc018ef93ac744ff0622b533345d19cc5437d0e9cc405011aff3157518",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121173.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "83c2f477ecca5e2540a799369b16e8094c09faeb875453632fedf69751883698",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121174.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "00fc0af904a0aa794a8d2d693142483cbb65d1f1a618b85a92f6a0eec8dd9132",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121175.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "7e3ecbc674c5e5e8712d8fc1629d59e7932432ac0b8ec93da68c73c38001db54",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121176.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b04ed554e320ef1780e28e8e9d5daefcd97519fb7ba803b6f8225e5ae2b7364d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121177.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "9a0d7bab2f14dec8d57bc7f907a50f4ef056ee2aece03207af5da89624ce39f6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121178.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "226aadd240fca3066ac1ac9779a5a31467250e0ae88528dd30a00d660cc9a7ca",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "NP_001121179.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "e6663c5e2769fc5c18ea2787e9ea587fc5858abca36711cd78fea3e390fdb1f0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "XP_016876859.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "6f6e8eaf5a5abb1a9507fe4233823645cd9817d797552ba52a6dfc7120de28b7",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "XP_047287434.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "dfd69f2482ce6ff9f2f7b134ac8465f25d1dde23284de6009ab7040d15520e0d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "XP_047287435.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "47594c6df898f097316697261748718e09bd6eb1b0c4d621bb58fcc2e368db7e",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "P01009-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "6826aa90950cb8f599b131e0f6bced3fbf45f9be7c068f79263108bcb1e21908",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "P01009-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "ba7d9598a8cf51d95efb902c661f609ad9d00e1308600dee8781b1e64c0a8f7c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "left",
+        "P01009-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "88ba12e46bc10a515e7277fb161e96a4017f521834d3d38157ea16509c80c7a0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "right",
+        "A0A8I3MPS2",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "906d52254b875873e1f51e0caa5b2053cb33b25b12523b9450070a5ab85db33a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "right",
+        "NP_001073578.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "c29f13cb9b381cd2c0fabe51fee504ea369b86aa556cb702a4bcbcc501f82629",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "right",
+        "XP_038528818.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "2b4873227553f96f2f5fb1b0c646989d931926ea80e3bbc7eb66af0710f0c872",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "right",
+        "XP_038528819.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5aad009e3bd4d10e1802e7fde72d326ed06e8078398c3cf98819c80964003200",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SERPINA1__GENE_ENSCAFG00845002999",
+        "right",
+        "XP_038528820.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "accb771d2415314e9583570b661f5745c8772f7097742a774bf4b863d161620c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "Q01105",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ec8c5a0d229c6ba538265ec12849029994b934cd6ba5119fa310c62d97668bd6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "NP_001116293.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "59595a54bf145a1b4b70e7aa9d558e54dd50f843001462b19a60b13ad8bdeeac",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "NP_001234929.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "3b93b2d4329b5392436ff4e209a04e73bde9de6873abe1d91af67f85ceec04ac",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "NP_001234930.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "0e1349456dab1cd338dc233cff26065b14f7ee2720b74b2d013a8147f14b9474",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "NP_001361255.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1eebb2994c13a35dbbfb1a839df6d7de1218f9bb7ef76d8089fca77304c3b041",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "NP_003002.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1203bcd29898e5d2c07a4f55e37616faaa359d35d73bf1f6e89cf8e4392fbaa0",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "XP_054219489.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d1634cb79cfb9329854bce7572c5e62502c596d39898f505454884b859ae1482",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "Q01105-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "484e8eab0d125588137b48f1a48b19712b3e7eda9158066e6a1b5121433b03f3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "Q01105-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "e896fb29dba338e3929ba0076a5edfa8c282852f20dee14e3f8f20d9efb33405",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "Q01105-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "2e1cff82a03b8ca029bbb01c441d9ccf99ffe501df28fe963496ce48683cbcba",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "left",
+        "Q01105-4",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "3c810c3e014e766c3af8bd426edf9bdb8b42ec8118b15f4439980ae8b0b598ea",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SET__GENE_ENSCAFG00845004293",
+        "right",
+        "A0A8I3MMK0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "6d0c87d7b54ceab8cc739bcf1039619b346232b538cf788186c75725a784d7ea",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "left",
+        "P55011",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "55b156ff26330aa7b623b88670e168f28a46efc30846db86676d1d7d3bae9418",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "left",
+        "NP_001037.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b27e23e42883b831227a2c7589ba5eb6ecea9b8969af69fe419f2cd3db9a9fc6",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "left",
+        "NP_001243390.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "c2f25964b1084f159b43ed23c325a8037decd7285467b749c0d74afe176abc39",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "left",
+        "P55011-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "e3b84f7768664712465f3f583c1699d0c588126cfa54fd751cf027f65fb9264c",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "left",
+        "P55011-3",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "de978934ecba8183c6219d02cc4f635617f64082d70c2f01accb2d0677de8d48",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "A0A8I3NAD4",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "a98479055c112447066d073b0a850352322345de8356cd4a04407b1785132649",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "XP_038537342.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "6800516aae656576a072e88ba9337ea2b7a52989ef2c486eca5b77bc21c8f3bc",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "A0A8I3NAK7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "51210301602d9d9e7c1e2647da325a1b2a0706ac398d11eda12cdd6e1162d03d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "XP_038537343.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "a77d38d162684357e07b33239c2bbd38b69cb0cfa58291165a1ed7be57619386",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "A0A8I3NL98",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "d38a7c234d8499df0f927443027ae84491a4c904266c6588bbe95f154d526145",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SLC12A2__GENE_ENSCAFG00845011539",
+        "right",
+        "A0A8I3RZA7",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "9ebffb882379f93259f5da3c24f530b6a555e3024e765f3aab3c6ed23a396514",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SPRR3__GENE_ENSCAFG00845025276",
+        "left",
+        "Q9UBC9",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "936f86660feee74016347cd6746170460dc4a87f3bde67bdbcf8e4280c2dee86",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SPRR3__GENE_ENSCAFG00845025276",
+        "left",
+        "NP_001091058.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "535aecf74a1010cfd7c622f7500503675f92466250fa937fac434750c4145201",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SPRR3__GENE_ENSCAFG00845025276",
+        "left",
+        "NP_005407.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "3905efb247483d0653e4f6427f3d17a7295c54cc2e44416585f98d5bf04b0573",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "SPRR3__GENE_ENSCAFG00845025276",
+        "right",
+        "A0A8I3PK41",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "f9d7f361ef7758925e0069fde4a734e7721ab1fa261903f1c848bfd570293a14",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "SPRR3__GENE_ENSCAFG00845025276",
+        "right",
+        "XP_038307448.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "eafd92a4aa4c510e485ee1bccaa8283bbf6292e8647c391ca1f6534a7eaffcc3",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "left",
+        "P02787",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "938441241cb1fbd3553493c78835ae8c2403363c7e3b8d87cc6f43403dbd401d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "left",
+        "NP_001054.2",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "1075469e494488773f600a53ea8a9de3d18d3cde6dff967f160660c33b7b6cee",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "right",
+        "XP_038363612.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "eb2f9d64997553d92f917b6d66075008f17faab0716ef3f6107573de6e57a432",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "right",
+        "XP_038426852.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "5d11875a17a799889fc508cd4341625bbd07ab14db7db5c32fb2ad277a13da2d",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "right",
+        "XP_038491045.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "d2afdd2f15649fe8596d235a2b775762d406f33b43bcb709496b052ad46c7c15",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "right",
+        "XP_038288313.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "e2dbb7f95046ed4ec88977b0f584be4fc82da283017efd58df99c662506cd7ce",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "TF__GENE_ENSCAFG00000006540",
+        "right",
+        "XP_534268.4",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "571b0c8248d8a496c9a5cfcd7073fa03541a484eaa08d8703c0c428939cb3150",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "P63104",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "fb422a56b5c79e4b6ae04f2ce92dacbf72e1e3583916b4d8884d9e90fe78b800",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_001129171.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "704c939cb7c8b68202bad8e646e6f6d5834521e95b7b98fcb50cf2b67d53417f",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_001129172.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "5b4767e3be5664d0623bcff19d84f95cb36b08578bf86be619aa03f78b3eca15",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_001129173.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "3530be2336f9f0c19799e4e773399a4d6327a51265e72dfcf28f8447b34b9587",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_001129174.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "da960f8df745881963566a85807b92df4a1e6c776b8d5171517ca743a5a97364",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_003397.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "78f30299afec52512945176e1d0eadf065f3d13d71ba1723f6768907b62292cb",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "NP_663723.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "034102e672ee9c696a6169d1d37735313e9f9e73c09d01893b5eaf6fd490dcb6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_005251118.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "4ce591574564a436e19b026c1101467df4d1b9fb1ac49492fcbc894ad1bc7218",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_005251120.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "342bbaaff3579260db4273bcf7ea80be72ed8fd5625450ee5b3e6f6e8a7d2481",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_016869299.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "cc38fcbd1779d7c6d4e25df1fd8cdd2583daa02cf6570a5f7af5fa43180c88e8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_016869300.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "d408a75b3c0b0e39fb90fdda7744a17fa40486a44dad5d894adbf9444cd3bb6a",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_054217157.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "fd068e580554a0d31b97b9662dee68ce539c0d1f06c18f1090419d5c8863f5f8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_054217158.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "da8cc2fbc63ab5d7d31103d0d0281fa087694d13377dab439efce093ae898964",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_054217159.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "33056cde5c5506e3d1252c1cb21309271090dca79947e19e1ae24481d03ec1fd",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "XP_054217160.1",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b987a3462faaf5960ccc74c8824523d8fc36b6301b30f93782d7fe87d6ff2d3b",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "P63104-1",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "ab20d8fe24b3ff969d7aae9d64a58699656d4dbf2ab4a74d1146695e19053902",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "left",
+        "P63104-2",
+        "ALTERNATE_UNIPROT_ISOFORM"
+      ],
+      "scientific_sha256": "1924be0924f20e51d0e092b2342d60347b01c648d2d50ead9240e1d6a9251ed6",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "right",
+        "XP_038309868.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "f9384f0ca682135fa3a20a96487a1454401adbbbfd59d1b2e6ae02afcd2f4ef2",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "right",
+        "XP_038357653.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "828505770f76129fb265192e75afe8a2a22e0c52343b460fbfe04942ae6d6363",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "right",
+        "XP_038418542.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "40f7b12816f7700ae6e1d47bc7b953ad70353bcb8143327805957bd255bdd625",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "right",
+        "XP_038482622.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "f6f0e75ac14cef6b2fa98bbf9277ac8a3f854383b0aeee5aaaa9af29c04087d8",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "YWHAZ__GENE_ENSCAFG00845011171",
+        "right",
+        "XP_038279593.1",
+        "REFSEQ_GENE_ORTHOLOG_LINKED_MODEL"
+      ],
+      "scientific_sha256": "bd0d7e04392d6961e66b8d4a6fa1121e4475a451f8b7ff0a5678e6f9ff509ca2",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ZG16B__GENE_ENSCAFG00845003676",
+        "left",
+        "Q96DA0",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "ab631a3cab02bc3885d52c98b7d9285f47fa6e16c6539d807c0927a2f2155dfc",
+      "primary": "False"
+    },
+    {
+      "key": [
+        "ZG16B__GENE_ENSCAFG00845003676",
+        "left",
+        "NP_660295.3",
+        "REFSEQ_CROSSREFERENCED_ALTERNATE"
+      ],
+      "scientific_sha256": "b4e7e143b7411c7f5b4f2d53aae5156127cfda95dcdda3dd4e6058322e0bcaf0",
+      "primary": "True"
+    },
+    {
+      "key": [
+        "ZG16B__GENE_ENSCAFG00845003676",
+        "right",
+        "",
+        "CANONICAL_UNIPROT"
+      ],
+      "scientific_sha256": "2664a7d4c7a0c08aad21807afa54528c2a41a110d76646eaf7a0a9ca1e547bda",
+      "primary": "False"
+    }
+  ],
+  "old_columns": [
+    "target_label",
+    "panel_label",
+    "candidate_group",
+    "selection_provenance_json",
+    "alias_labels",
+    "pair_id",
+    "human_accession",
+    "dog_accession",
+    "relation_type",
+    "evidence_tier",
+    "pair_purpose",
+    "ortholog_evidence_json",
+    "sequence_side",
+    "taxon",
+    "species",
+    "canonical_uniprot",
+    "sequence_role",
+    "sequence_status",
+    "sequence",
+    "signal_status",
+    "mature_status",
+    "interpro_status",
+    "protein_accession",
+    "accession_version",
+    "gene_names_json",
+    "protein_completeness",
+    "entry_version",
+    "length",
+    "sequence_sha256",
+    "sequence_evidence_path",
+    "signal_start",
+    "signal_end",
+    "signal_intervals_json",
+    "chain_start",
+    "chain_end",
+    "chain_intervals_json",
+    "feature_evidence_path",
+    "interpro_ids_json",
+    "domain_evidence_path",
+    "interpro_api_status",
+    "feature_transfer_status",
+    "taxon_verification_status",
+    "left_taxon",
+    "gene_link_ncbi_id",
+    "refseq_select_or_mane",
+    "is_primary_for_analysis",
+    "primary_selection_rule",
+    "alternative_count",
+    "primary_selected_accession",
+    "analysis_sequence_role",
+    "annotation_source_relation",
+    "annotation_proxy_source_accession",
+    "annotation_proxy_source_sequence_sha256",
+    "annotation_proxy_source_evidence_path",
+    "taxon_evidence_path"
+  ]
+}

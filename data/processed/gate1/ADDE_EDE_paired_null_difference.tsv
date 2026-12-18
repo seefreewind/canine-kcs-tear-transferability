@@ -1,0 +1,9 @@
+scope_analysis	background	contrast	sign_delta_A_minus_B	overlap_delta_A_minus_B	A_overlap_n	B_overlap_n	p_sign_delta_empirical	p_overlap_delta_empirical	null_valid_paired_sign_replicates	permutation_B	seed	status	fdr_sign_delta_empirical	fdr_overlap_delta_empirical	fdr_family_size
+all_scopes	U_L1_baseline	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	1	0	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+all_scopes	L1_baseline_observed_strict_ortholog_union_identity_sensitivity	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	1	0	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+all_scopes	U_union	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	0.953504649535	6900	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+all_scopes	observed_strict_ortholog_union_identity_sensitivity	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	0.956204379562	6885	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+bidirectional_only	U_L1_baseline	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	1	0	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+bidirectional_only	L1_baseline_observed_strict_ortholog_union_identity_sensitivity	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	1	0	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+bidirectional_only	U_union	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	0.398560143986	1023	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188
+bidirectional_only	observed_strict_ortholog_union_identity_sensitivity	KCS_to_A_minus_KCS_to_B	NA	0	0	0	NA	0.404359564044	1026	10000	20261216	OVERLAP_DELTA_TESTABLE_SIGN_DELTA_UNDEFINED	NA	1	188

@@ -1,0 +1,3 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+Sussadee2021_CsA	10.14202/vetworld.2021.1711-1717	Canis lupus familiaris	L2_Canine_Disease	Canine-CsA	Post-CsA vs. Pre-CsA/KCS		HSPB1	Heat shock protein beta-1	DOWN						data/raw/pmc_papers/PMC8304416_ncbi.xml#T1:row1
+Sussadee2021_CsA	10.14202/vetworld.2021.1711-1717	Canis lupus familiaris	L2_Canine_Disease	Canine-CsA	Post-CsA vs. Pre-CsA/KCS		S100A12	Protein S100-A12	DOWN						data/raw/pmc_papers/PMC8304416_ncbi.xml#T1:row2

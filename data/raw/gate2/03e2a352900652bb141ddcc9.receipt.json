@@ -1,0 +1,1 @@
+{"bytes": 1340, "final_url": "https://rest.uniprot.org/uniprotkb/P55011-1.fasta", "headers": {"Content-Type": "text/plain;format=fasta"}, "ok": true, "params": null, "sha256": "d2d8bb6c82debaca7d8f65e3cf4d906caa2c024bf29c8fc1bb4bb7827e57bc97", "status": 200, "url": "https://rest.uniprot.org/uniprotkb/P55011-1.fasta", "utc": "2026-12-16T02:35:45.738816+00:00"}

@@ -1,0 +1,82 @@
+LOCUS       NP_001139616              89 aa            linear   MAM 18-JAN-2021
+DEFINITION  protein S100-A8 [Canis lupus familiaris].
+ACCESSION   NP_001139616 XP_547583
+VERSION     NP_001139616.1
+DBSOURCE    REFSEQ: accession NM_001146144.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+REFERENCE   1  (residues 1 to 89)
+  AUTHORS   Grellet A, Heilmann RM, Lecoindre P, Feugier A, Day MJ, Peeters D,
+            Freiche V, Hernandez J, Grandjean D, Suchodolski JS and Steiner JM.
+  TITLE     Fecal calprotectin concentrations in adult dogs with chronic
+            diarrhea
+  JOURNAL   Am. J. Vet. Res. 74 (5), 706-711 (2013)
+   PUBMED   23627383
+  REMARK    GeneRIF: These results showed that fecal calprotectin may be a
+            useful biomarker in dogs with chronic diarrhea, especially dogs
+            with histologic lesions.
+REFERENCE   2  (residues 1 to 89)
+  AUTHORS   Chung TH, Oh JS, Lee YS, Kang KS, Jung JW, Youn HY and Hwang CY.
+  TITLE     Elevated serum levels of S100 calcium binding protein A8 (S100A8)
+            reflect disease severity in canine atopic dermatitis
+  JOURNAL   J. Vet. Med. Sci. 72 (6), 693-700 (2010)
+   PUBMED   20110624
+REFERENCE   3  (residues 1 to 89)
+  AUTHORS   Heilmann RM, Suchodolski JS and Steiner JM.
+  TITLE     Purification and partial characterization of canine calprotectin
+  JOURNAL   Biochimie 90 (9), 1306-1315 (2008)
+   PUBMED   18405670
+  REMARK    GeneRIF: canine calprotectin can be successfully purified from
+            canine whole blood using this reproducible, rapid and efficient
+            method
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence was derived from FJ752688.1.
+            
+            On Mar 31, 2009 this sequence version replaced XP_547583.2.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: FJ752688.1, GR887754.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA4547739, SAMEA4547740
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..89
+                     /organism="Canis lupus familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="7"
+                     /map="7"
+                     /breed="Beagle"
+     Protein         1..89
+                     /product="protein S100-A8"
+                     /calculated_mol_wt=10244
+     Region          3..86
+                     /region_name="calgranulins"
+                     /note="Calgranulins: S-100 domain found in proteins
+                     belonging to the Calgranulin subgroup of the S100 family
+                     of EF-hand calcium-modulated proteins, including S100A8,
+                     S100A9, and S100A12 . Note that the S-100 hierarchy, to
+                     which this Calgranulin group belongs; cd05030"
+                     /db_xref="CDD:240156"
+     Site            order(3,9,11,17,41,43,68,76,78)
+                     /site_type="other"
+                     /note="dimerization interface [polypeptide binding]"
+                     /db_xref="CDD:240156"
+     Site            order(20,25,28,33,59,61,63,65,70)
+                     /site_type="other"
+                     /note="Ca2+ binding site [ion binding]"
+                     /db_xref="CDD:240156"
+     CDS             1..89
+                     /gene="S100A8"
+                     /coded_by="NM_001146144.1:56..325"
+                     /db_xref="GeneID:490461"
+                     /db_xref="VGNC:VGNC:45833"
+ORIGIN      
+        1 mltelesain slievyhkys lvkgnyhaly rddlkkllet ecpqymkkkd adtwfqeldv
+       61 nsdgainfee flilvikvgv ashkdihke
+//
+

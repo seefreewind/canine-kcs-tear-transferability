@@ -1,0 +1,4 @@
+cohort_id	doi_or_accession	species	layer	disease_subtype	contrast_standardized	protein_id_raw	gene_symbol_raw	protein_name_raw	direction	log2fc	fold_change_raw	p_value	adj_p_value	is_significant	source_table_ref
+Yogo2026_KCS_direction	10.3390/ani16020160	Canis lupus familiaris	L2_Canine_Disease	Canine-KCS	Disease vs. Healthy Control	P49822		Serum albumin	UP						data/raw/pmc_papers/PMC12837657_ncbi.xml#animals-16-00160-t003:row1
+Yogo2026_KCS_direction	10.3390/ani16020160	Canis lupus familiaris	L2_Canine_Disease	Canine-KCS	Disease vs. Healthy Control	Q9XSJ6		Lactotransferrin isoform 1	UP						data/raw/pmc_papers/PMC12837657_ncbi.xml#animals-16-00160-t003:row2
+Yogo2026_KCS_direction	10.3390/ani16020160	Canis lupus familiaris	L2_Canine_Disease	Canine-KCS	Disease vs. Healthy Control	A0A5F4C7V2		Immunoglobulin gamma heavy chain C	UP						data/raw/pmc_papers/PMC12837657_ncbi.xml#animals-16-00160-t003:row3

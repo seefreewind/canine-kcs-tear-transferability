@@ -1,0 +1,135 @@
+{
+  "pmcid": "PMC8689002",
+  "doi": "10.3389/fphar.2021.787193",
+  "assets": [
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Image2.pdf",
+      "name": "Image2.pdf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "d511ffe5dcb715ea3c46bf1ee811aff0dddb5bb5fa2d274bf552df1cbdf834f7",
+      "bytes": 242299
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet2.PDF",
+      "name": "DataSheet2.PDF",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "73fa4a668cc138b28da67e11bc31988867149b1e82b8b27bfda877b2e597c876",
+      "bytes": 260471
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Image1.pdf",
+      "name": "Image1.pdf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "73fa4a668cc138b28da67e11bc31988867149b1e82b8b27bfda877b2e597c876",
+      "bytes": 260471
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Table1.xlsx",
+      "name": "Table1.xlsx",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "8934b4d8e39ddb5ad337b7e8e67ff314bce35c74e9e528063a094c45b164769a",
+      "bytes": 779479
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet7.docx",
+      "name": "DataSheet7.docx",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "5d695ab353aa286990c1bfee566e2af88d5b637f90b6f614281df4bac4bd26ef",
+      "bytes": 24334
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet6.PDF",
+      "name": "DataSheet6.PDF",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "00ea8779ce28ca73f5c4eb24c27a09a3977ac33c634838c8b495bceb68295099",
+      "bytes": 104538
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Image4.pdf",
+      "name": "Image4.pdf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "772789c35e7cddc33fa157142331bc5acec832a14825e8bc8f34edfd9d4a3d80",
+      "bytes": 225630
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet3.PDF",
+      "name": "DataSheet3.PDF",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "d511ffe5dcb715ea3c46bf1ee811aff0dddb5bb5fa2d274bf552df1cbdf834f7",
+      "bytes": 242299
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet4.PDF",
+      "name": "DataSheet4.PDF",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "6bfba42f092d28db4db325b59b52c16988aa0306f720f6b12674b49bbd97377a",
+      "bytes": 326763
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Image5.pdf",
+      "name": "Image5.pdf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "00ea8779ce28ca73f5c4eb24c27a09a3977ac33c634838c8b495bceb68295099",
+      "bytes": 104538
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet5.PDF",
+      "name": "DataSheet5.PDF",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "772789c35e7cddc33fa157142331bc5acec832a14825e8bc8f34edfd9d4a3d80",
+      "bytes": 225630
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/DataSheet1.XLSX",
+      "name": "DataSheet1.XLSX",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "e9ba62e834fbbe7afb750292ef1e2337cbc459ca390c1f3d16bc7786e71a59d8",
+      "bytes": 780455
+    },
+    {
+      "doi": "10.3389/fphar.2021.787193",
+      "pmcid": "PMC8689002",
+      "path": "data/processed/gate1_5/curation/assets/PMC8689002/Image3.pdf",
+      "name": "Image3.pdf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "sha256": "6bfba42f092d28db4db325b59b52c16988aa0306f720f6b12674b49bbd97377a",
+      "bytes": 326763
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "retrieved_utc": "2026-12-15T23:55:20.563249+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689002/supplementaryFiles",
+      "content_type": "application/zip",
+      "bytes": 4498675,
+      "body_path": "data/processed/gate1_5/curation/cache/2b6f90b798604ea9be95.body",
+      "sha256": "e54994ad2815d5bff0b84a70c4a43c6e9719b0fa264deac70b4f2b32b69fae89"
+    }
+  ]
+}

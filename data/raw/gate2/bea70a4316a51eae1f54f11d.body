@@ -1,0 +1,76 @@
+LOCUS       XP_038288313             705 aa            linear   MAM 07-JAN-2021
+DEFINITION  serotransferrin [Canis lupus familiaris].
+ACCESSION   XP_038288313
+VERSION     XP_038288313.1
+DBLINK      BioProject: PRJNA681562
+DBSOURCE    REFSEQ: accession XM_038432385.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_051827.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..705
+                     /organism="Canis lupus familiaris"
+                     /isolate="SID07034"
+                     /db_xref="taxon:9615"
+                     /chromosome="23"
+                     /sex="male"
+                     /tissue_type="fibroblast, soft palate"
+                     /dev_stage="adult"
+                     /breed="Labrador retriever"
+     Protein         1..705
+                     /product="serotransferrin"
+                     /calculated_mol_wt=77948
+     Region          26..350
+                     /region_name="Transferrin"
+                     /note="pfam00405"
+                     /db_xref="CDD:395328"
+     Region          361..689
+                     /region_name="PBP2_transferrin_C"
+                     /note="The C-lobe of transferrin, a member of the type 2
+                     periplasmic binding protein fold superfamily; cd13617"
+                     /db_xref="CDD:270335"
+     Site            order(414,449,475,479..482,543,611)
+                     /site_type="active"
+                     /db_xref="CDD:270335"
+     CDS             1..705
+                     /gene="LOC477072"
+                     /coded_by="XM_038432385.1:116..2233"
+                     /db_xref="GeneID:477072"
+ORIGIN      
+        1 mrlavralla cavlglclav spektvrwct vsnheaskcs sfmenmktvl engpfvscvk
+       61 rtsylecika iwaneadavt ldaglvfeag lnpynlkpvv aefygkdkqt ryyavavvkk
+      121 sstfnlnqlq gkkschtglg rsagwnipmg llywklpepr eslqkaassf ftascvpcvd
+      181 rtafpklcql cvgkgtdkca csnhepyfgy sgafkclmed agevafvkhs tvlenlpnka
+      241 dldqyellcp dnkrkpvgey kqcylakvps havvarsvgg kedliwelln qaqehygkdk
+      301 skvfqlfsst lgkdllfkds aegffrippk mdtwlylgye yvtalrnlre dvrpdtprde
+      361 ckkvkwcavg hheiakcdew svnsegkiec esaestedci akiakgeada msldggyiyi
+      421 agqcglvpvl aenyktqgst csntaeegyl avavvkeldk tiswnnlqgr kschtavdrt
+      481 agwnipmgll ynrinhcefd kffsqgcapg smrnsslcal cigsanvpgk ecvpnnhery
+      541 ygytgafrcl vekgdvafvk dqtvlqntgg kntedwakdl keedfellcp dgqrksvdka
+      601 pecflakapn havvsrkdka scvskmlldq qllfgrngnd csgkfclfhs atkdllfrdd
+      661 tqclaklped ttyksylgae yitavanlrq cstsklleac tfhts
+//
+

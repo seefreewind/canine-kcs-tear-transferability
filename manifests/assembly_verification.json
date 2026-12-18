@@ -1,0 +1,16 @@
+[
+  {
+    "source": "data/raw/api_snapshots/e0155e2c58aacdb4bfd08822.json",
+    "sha256": "f5866b36a54958c55c20eb0f7564045e26b72a9a8d796e55bab230436acb22b5",
+    "id": "ENSCAFG00845027033",
+    "species": "canis_lupus_familiaris",
+    "assembly_name": "ROS_Cfam_1.0"
+  },
+  {
+    "source": "data/raw/api_snapshots/ed6d99dc5a0d228d2a4fbea2.json",
+    "sha256": "9816d5328943b65ae14c6e40cf49e9b62ba58a54149ed1805f41ab2f272b0d3a",
+    "id": "ENSG00000132623",
+    "species": "homo_sapiens",
+    "assembly_name": "GRCh38"
+  }
+]

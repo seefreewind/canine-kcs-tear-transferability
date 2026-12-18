@@ -1,0 +1,202 @@
+LOCUS       NP_002796                406 aa            linear   PRI 19-APR-2026
+DEFINITION  26S proteasome regulatory subunit 8 isoform 1 [Homo sapiens].
+ACCESSION   NP_002796
+VERSION     NP_002796.4
+DBSOURCE    REFSEQ: accession NM_002805.6
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 406)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 406)
+  AUTHORS   Lee,C.Y., Hubrich,D., Varga,J.K., Schafer,C., Welzel,M.,
+            Schumbera,E., Djokic,M., Strom,J.M., Schonfeld,J., Geist,J.L.,
+            Polat,F., Gibson,T.J., Keller Valsecchi,C.I., Kumar,M.,
+            Schueler-Furman,O. and Luck,K.
+  TITLE     Systematic discovery of protein interaction interfaces using
+            AlphaFold and experimental validation
+  JOURNAL   Mol Syst Biol 20 (2), 75-97 (2024)
+   PUBMED   38225382
+REFERENCE   3  (residues 1 to 406)
+  AUTHORS   Sun,C., Desch,K., Nassim-Assir,B., Giandomenico,S.L., Nemcova,P.,
+            Langer,J.D. and Schuman,E.M.
+  TITLE     An abundance of free regulatory (19S) proteasome particles
+            regulates neuronal synapses
+  JOURNAL   Science 380 (6647), eadf2018 (2023)
+   PUBMED   37228199
+REFERENCE   4  (residues 1 to 406)
+  AUTHORS   Zhao,J., Makhija,S., Zhou,C., Zhang,H., Wang,Y., Muralidharan,M.,
+            Huang,B. and Cheng,Y.
+  TITLE     Structural insights into the human PA28-20S proteasome enabled by
+            efficient tagging and purification of endogenous proteins
+  JOURNAL   Proc Natl Acad Sci U S A 119 (33), e2207200119 (2022)
+   PUBMED   35858375
+REFERENCE   5  (residues 1 to 406)
+  AUTHORS   Cho,N.H., Cheveralls,K.C., Brunner,A.D., Kim,K., Michaelis,A.C.,
+            Raghavan,P., Kobayashi,H., Savy,L., Li,J.Y., Canaj,H., Kim,J.Y.S.,
+            Stewart,E.M., Gnann,C., McCarthy,F., Cabrera,J.P., Brunetti,R.M.,
+            Chhun,B.B., Dingle,G., Hein,M.Y., Huang,B., Mehta,S.B.,
+            Weissman,J.S., Gomez-Sjoberg,R., Itzhak,D.N., Royer,L.A., Mann,M.
+            and Leonetti,M.D.
+  TITLE     OpenCell: Endogenous tagging for the cartography of human cellular
+            organization
+  JOURNAL   Science 375 (6585), eabi6983 (2022)
+   PUBMED   35271311
+REFERENCE   6  (residues 1 to 406)
+  AUTHORS   Akiyama,K., Yokota,K., Kagawa,S., Shimbara,N., DeMartino,G.N.,
+            Slaughter,C.A., Noda,C. and Tanaka,K.
+  TITLE     cDNA cloning of a new putative ATPase subunit p45 of the human 26S
+            proteasome, a homolog of yeast transcriptional factor Sug1p
+  JOURNAL   FEBS Lett 363 (1-2), 151-156 (1995)
+   PUBMED   7729537
+REFERENCE   7  (residues 1 to 406)
+  AUTHORS   Lee,J.W., Ryan,F., Swaffield,J.C., Johnston,S.A. and Moore,D.D.
+  TITLE     Interaction of thyroid-hormone receptor with a conserved
+            transcriptional mediator
+  JOURNAL   Nature 374 (6517), 91-94 (1995)
+   PUBMED   7870181
+REFERENCE   8  (residues 1 to 406)
+  AUTHORS   Lee,J.W., Choi,H.S., Gyuris,J., Brent,R. and Moore,D.D.
+  TITLE     Two classes of proteins dependent on either the presence or absence
+            of thyroid hormone for interaction with the thyroid hormone
+            receptor
+  JOURNAL   Mol Endocrinol 9 (2), 243-254 (1995)
+   PUBMED   7776974
+REFERENCE   9  (residues 1 to 406)
+  AUTHORS   Dubiel,W., Ferrell,K., Pratt,G. and Rechsteiner,M.
+  TITLE     Subunit 4 of the 26 S protease is a member of a novel eukaryotic
+            ATPase family
+  JOURNAL   J Biol Chem 267 (32), 22699-22702 (1992)
+   PUBMED   1429620
+REFERENCE   10 (residues 1 to 406)
+  AUTHORS   Nelbock,P., Dillon,P.J., Perkins,A. and Rosen,C.A.
+  TITLE     A cDNA for a protein that interacts with the human immunodeficiency
+            virus Tat transactivator
+  JOURNAL   Science 248 (4963), 1650-1653 (1990)
+   PUBMED   2194290
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BP209525.1 and BC001932.1.
+            
+            On Nov 3, 2002 this sequence version replaced NP_002796.3.
+            
+            Summary: The 26S proteasome is a multicatalytic proteinase complex
+            with a highly ordered structure composed of 2 complexes, a 20S core
+            and a 19S regulator. The 20S core is composed of 4 rings of 28
+            non-identical subunits; 2 rings are composed of 7 alpha subunits
+            and 2 rings are composed of 7 beta subunits. The 19S regulator is
+            composed of a base, which contains 6 ATPase subunits and 2
+            non-ATPase subunits, and a lid, which contains up to 10 non-ATPase
+            subunits. Proteasomes are distributed throughout eukaryotic cells
+            at a high concentration and cleave peptides in an
+            ATP/ubiquitin-dependent process in a non-lysosomal pathway. An
+            essential function of a modified proteasome, the immunoproteasome,
+            is the processing of class I MHC peptides. This gene encodes one of
+            the ATPase subunits, a member of the triple-A family of ATPases
+            which have a chaperone-like activity. In addition to participation
+            in proteasome functions, this subunit may participate in
+            transcriptional regulation since it has been shown to interact with
+            the thyroid hormone receptor and retinoid X receptor-alpha. Two
+            transcript variants encoding different isoforms have been found for
+            this gene. [provided by RefSeq, Nov 2010].
+            
+            Transcript Variant: This variant (1) encodes the longer isoform
+            (1).
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR5189661.64386.1,
+                                           SRR3476690.144098.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000310144.11/ ENSP00000310572.6
+            RefSeq Select criteria :: based on conservation, expression,
+                                      longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..406
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="17"
+                     /map="17q23.3"
+     Protein         1..406
+                     /product="26S proteasome regulatory subunit 8 isoform 1"
+                     /note="thyroid receptor interactor 1; proteasome subunit
+                     p45; MSUG1 protein; Tat-binding protein homolog 10;
+                     proteasome 26S ATPase subunit 5; 26S protease regulatory
+                     subunit 8; thyroid hormone receptor-interacting protein 1;
+                     26S proteasome AAA-ATPase subunit RPT6; proteasome
+                     (prosome, macropain) 26S subunit, ATPase, 5; testicular
+                     tissue protein Li 149; 26S proteasome regulatory subunit
+                     8"
+                     /calculated_mol_wt=45495
+     Site            1
+                     /site_type="acetylation"
+                     /note="N-acetylmethionine.
+                     /evidence=ECO:0007744|PubMed:22814378; propagated from
+                     UniProtKB/Swiss-Prot (P62195.1)"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylalanine.
+                     /evidence=ECO:0000269|PubMed:25489052,
+                     ECO:0007744|PubMed:19413330, ECO:0007744|PubMed:22223895,
+                     ECO:0007744|PubMed:22814378; propagated from
+                     UniProtKB/Swiss-Prot (P62195.1)"
+     Region          24..400
+                     /region_name="PRK03992"
+                     /note="proteasome-activating nucleotidase; Provisional"
+                     /db_xref="CDD:179699"
+     Site            120
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P62195.1)"
+     Region          186..406
+                     /region_name="May mediate interaction with PRPF9.
+                     /evidence=ECO:0000250|UniProtKB:P62196"
+                     /note="propagated from UniProtKB/Swiss-Prot (P62195.1)"
+     Site            222
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P62195.1)"
+     CDS             1..406
+                     /gene="PSMC5"
+                     /gene_synonym="p45; p45/SUG; RPT6; S8; SUG-1; SUG1; TBP10;
+                     TRIP1; YKNS"
+                     /coded_by="NM_002805.6:61..1281"
+                     /note="isoform 1 is encoded by transcript variant 1"
+                     /db_xref="CCDS:CCDS11645.1"
+                     /db_xref="GeneID:5705"
+                     /db_xref="HGNC:HGNC:9552"
+                     /db_xref="MIM:601681"
+ORIGIN      
+        1 maldgpeqme leegkagsgl rqyylskiee lqlivndksq nlrrlqaqrn elnakvrllr
+       61 eelqllqeqg syvgevvram dkkkvlvkvh pegkfvvdvd knidindvtp ncrvalrnds
+      121 ytlhkilpnk vdplvslmmv ekvpdstyem iggldkqike ikevielpvk hpelfealgi
+      181 aqpkgvllyg ppgtgktlla ravahhtdct firvsgselv qkfigegarm vrelfvmare
+      241 hapsiifmde idsigssrle ggsggdsevq rtmlellnql dgfeatknik vimatnridi
+      301 ldsallrpgr idrkiefppp neearldilk ihsrkmnltr ginlrkiael mpgasgaevk
+      361 gvcteagmya lrerrvhvtq edfemavakv mqkdseknms ikklwk
+//
+

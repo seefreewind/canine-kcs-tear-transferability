@@ -1,0 +1,221 @@
+LOCUS       NP_001177766            1271 aa            linear   PRI 04-SEP-2026
+DEFINITION  dynactin subunit 1 isoform 6 [Homo sapiens].
+ACCESSION   NP_001177766
+VERSION     NP_001177766.1
+DBSOURCE    REFSEQ: accession NM_001190837.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 1271)
+  AUTHORS   Bu,W. and Su,L.K.
+  TITLE     Characterization of functional domains of human EB1 family proteins
+  JOURNAL   J Biol Chem 278 (50), 49721-49731 (2003)
+   PUBMED   14514668
+  REMARK    GeneRIF: neither APC nor p150glued binding domain is necessary for
+            EB1 or EBF3 to induce microtubule bundling
+REFERENCE   2  (residues 1 to 1271)
+  AUTHORS   Askham,J.M., Vaughan,K.T., Goodson,H.V. and Morrison,E.E.
+  TITLE     Evidence that an interaction between EB1 and p150(Glued) is
+            required for the formation and maintenance of a radial microtubule
+            array anchored at the centrosome
+  JOURNAL   Mol Biol Cell 13 (10), 3627-3645 (2002)
+   PUBMED   12388762
+REFERENCE   3  (residues 1 to 1271)
+  AUTHORS   Pushkin,A., Abuladze,N., Newman,D., Tatishchev,S. and Kurtz,I.
+  TITLE     Genomic organization of the DCTN1-SLC4A5 locus encoding both NBC4
+            and p150(Glued)
+  JOURNAL   Cytogenet Cell Genet 95 (3-4), 163-168 (2001)
+   PUBMED   12063394
+  REMARK    GeneRIF: Genomic organization of the DCTN1-SLC4A5 locus encoding
+            both NBC4 and p150(Glued).
+REFERENCE   4  (residues 1 to 1271)
+  AUTHORS   Tokito,M.K. and Holzbaur,E.L.
+  TITLE     The genomic structure of DCTN1, a candidate gene for limb-girdle
+            muscular dystrophy (LGMD2B)
+  JOURNAL   Biochim Biophys Acta 1442 (2-3), 432-436 (1998)
+   PUBMED   9805007
+REFERENCE   5  (residues 1 to 1271)
+  AUTHORS   Collin,G.B., Nishina,P.M., Marshall,J.D. and Naggert,J.K.
+  TITLE     Human DCTN1: genomic structure and evaluation as a candidate for
+            Alstrom syndrome
+  JOURNAL   Genomics 53 (3), 359-364 (1998)
+   PUBMED   9799602
+REFERENCE   6  (residues 1 to 1271)
+  AUTHORS   Karki,S., LaMonte,B. and Holzbaur,E.L.
+  TITLE     Characterization of the p22 subunit of dynactin reveals the
+            localization of cytoplasmic dynein and dynactin to the midbody of
+            dividing cells
+  JOURNAL   J Cell Biol 142 (4), 1023-1034 (1998)
+   PUBMED   9722614
+  REMARK    Erratum:[J Cell Biol 1998 Oct 19;143(2):following 560]
+REFERENCE   7  (residues 1 to 1271)
+  AUTHORS   Holzbaur,E.L. and Tokito,M.K.
+  TITLE     Localization of the DCTN1 gene encoding p150Glued to human
+            chromosome 2p13 by fluorescence in situ hybridization
+  JOURNAL   Genomics 31 (3), 398-399 (1996)
+   PUBMED   8838327
+REFERENCE   8  (residues 1 to 1271)
+  AUTHORS   Dulski,J., Konno,T. and Wszolek,Z.
+  TITLE     DCTN1-Related Neurodegeneration
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20945553
+REFERENCE   9  (residues 1 to 1271)
+  AUTHORS   Siddique,N. and Siddique,T.
+  TITLE     Amyotrophic Lateral Sclerosis Overview
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301623
+REFERENCE   10 (residues 1 to 1271)
+  AUTHORS   Holzbaur,E.L., Hammarback,J.A., Paschal,B.M., Kravit,N.G.,
+            Pfister,K.K. and Vallee,R.B.
+  TITLE     Homology of a 150K cytoplasmic dynein-associated polypeptide with
+            the Drosophila gene Glued
+  JOURNAL   Nature 351 (6327), 579-583 (1991)
+   PUBMED   1828535
+  REMARK    Erratum:[Nature. 1992 Dec 17;360(6405):695. doi: 10.1038/360695a0.
+            PMID: 1361213]
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC005041.2.
+            
+            Summary: This gene encodes the largest subunit of dynactin, a
+            macromolecular complex consisting of 10 subunits ranging in size
+            from 22 to 150 kD. Dynactin binds to both microtubules and
+            cytoplasmic dynein. Dynactin is involved in a diverse array of
+            cellular functions, including ER-to-Golgi transport, the
+            centripetal movement of lysosomes and endosomes, spindle formation,
+            chromosome movement, nuclear positioning, and axonogenesis. This
+            subunit interacts with dynein intermediate chain by its domains
+            directly binding to dynein and binds to microtubules via a highly
+            conserved glycine-rich cytoskeleton-associated protein (CAP-Gly)
+            domain in its N-terminus. Alternative splicing of this gene results
+            in multiple transcript variants encoding distinct isoforms.
+            Mutations in this gene cause distal hereditary motor neuronopathy
+            type VIIB (HMN7B) which is also known as distal spinal and bulbar
+            muscular atrophy (dSBMA). [provided by RefSeq, Oct 2008].
+            
+            Transcript Variant: This variant (6) has multiple differences in
+            the 5' end and in the 3' coding region, compared to variant 4.
+            These differences cause translation initiation from an upstream AUG
+            and a protein (isoform 6) with longer N- and C-termini, compared to
+            isoform 4.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            RNAseq introns :: mixed sample support SAMEA1965299, SAMEA1966682
+                              [ECO:0006172]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1271
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="2"
+                     /map="2p13.1"
+     Protein         1..1271
+                     /product="dynactin subunit 1 isoform 6"
+                     /note="dynactin 1 (p150, glued homolog, Drosophila); 150
+                     kDa dynein-associated polypeptide"
+                     /calculated_mol_wt=140756
+     Region          1..25
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q14203.3)"
+     Region          29..94
+                     /region_name="CAP_GLY"
+                     /note="CAP-Gly domain; pfam01302"
+                     /db_xref="CDD:460154"
+     Region          <81..>220
+                     /region_name="Herpes_BLLF1"
+                     /note="Herpes virus major outer envelope glycoprotein
+                     (BLLF1); pfam05109"
+                     /db_xref="CDD:282904"
+     Site            108
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:19690332; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Site            138
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by SLK.
+                     /evidence=ECO:0000269|PubMed:23985322; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Site            139
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by SLK.
+                     /evidence=ECO:0000269|PubMed:23985322; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Site            140
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by SLK.
+                     /evidence=ECO:0000269|PubMed:23985322; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Site            172
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by PLK1.
+                     /evidence=ECO:0000269|PubMed:20679239; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Site            205
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by CDK1.
+                     /evidence=ECO:0000269|PubMed:20679239; propagated from
+                     UniProtKB/Swiss-Prot (Q14203.3)"
+     Region          213..>533
+                     /region_name="SMC_prok_B"
+                     /note="chromosome segregation protein SMC, common
+                     bacterial type; TIGR02168"
+                     /db_xref="CDD:274008"
+     Region          520..798
+                     /region_name="Dynactin"
+                     /note="Dynein associated protein; pfam12455"
+                     /db_xref="CDD:463591"
+     Region          904..1271
+                     /region_name="Interaction with HPS6.
+                     /evidence=ECO:0000269|PubMed:25189619"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q14203.3)"
+     Region          <919..>1039
+                     /region_name="Smc"
+                     /note="Chromosome segregation ATPase Smc [Cell cycle
+                     control, cell division, chromosome partitioning]; COG1196"
+                     /db_xref="CDD:440809"
+     CDS             1..1271
+                     /gene="DCTN1"
+                     /gene_synonym="DAP-150; DP-150; HMND14; P135"
+                     /coded_by="NM_001190837.2:275..4090"
+                     /note="isoform 6 is encoded by transcript variant 6"
+                     /db_xref="CCDS:CCDS54369.1"
+                     /db_xref="GeneID:1639"
+                     /db_xref="HGNC:HGNC:2711"
+                     /db_xref="MIM:601143"
+ORIGIN      
+        1 maqskrhvys rtpsgsrmsa easarplrvg srvevigkgh rgtvayvgat lfatgkwvgv
+       61 ildeakgknd gtvqgrkyft cdeghgifvr qsqiqvfedg adttspetpd ssaskvlkre
+      121 gtdttaktsk laptarkttt rrpkptrpas tgvagasssl gpsgsasage lsssepstpa
+      181 qtplaapiip tpvltspgav pplpspskee eglraqvrdl eekletlrlk raedkaklke
+      241 lekhkiqleq vqewkskmqe qqadlqrrlk earkeakeal eakerymeem adtadaiema
+      301 tldkemaeer aeslqqevea lkervdeltt dleilkaeie ekgsdgaass yqlkqleeqn
+      361 arlkdalvrm rdlsssekqe hvklqklmek knqelevvrq qrerlqeels qaestidelk
+      421 eqvdaalgae emvemltdrn lnleekvrel retvgdleam nemndelqen aretelelre
+      481 qldmagarvr eaqkrveaaq etvadyqqti kkyrqltahl qdvnreltnq qeasverqqq
+      541 pppetfdfki kfaetkahak aiemelrqme vaqanrhmsl ltafmpdsfl rpggdhdcvl
+      601 vlllmprlic kaelirkqaq ekfelsencs erpglrgaag eqlsfaaglv yslsllqatl
+      661 hryehalsqc svdvykkvgs lypemsaher sldfliellh kdqldetvnv epltkaikyy
+      721 qhlysihlae qpedctmqla dhikftqsal dcmsvevgrl raflqggqea tdialllrdl
+      781 etscsdirqf ckkirrrmpg tdapgipaal afgpqvsdtl ldcrkhltwv vavlqevaaa
+      841 aaqliaplae negllvaale elafkaseqi ygtpssspye clrqscnili stmnklatam
+      901 qegeydaerp pskpppvelr aaalraeitd aeglglkled retvikelkk slkikgeels
+      961 eanvrlslle kkldsaakda deriekvqtr leetqallrk kekefeetmd alqadidqle
+     1021 aekaelkqrl nsqskrtieg lrgpppsgia tlvsgiagee qqrgaipgqa pgsvpgpglv
+     1081 kdsplllqqi samrlhisql qhensilkga qmkaslaslp plhvaklshe gpgselpaga
+     1141 lyrktsqlle tlnqlsthth vvditrtspa akspsaqlme qvaqlkslsd tveklkdevl
+     1201 ketvsqrpga tvptdfatfp ssaflrakee qqddtvymgk vtfscaagfg qrhrlvltqe
+     1261 qlhqlhsrli s
+//
+

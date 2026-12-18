@@ -1,0 +1,138 @@
+{
+  "source_xml": "data/raw/pmc_papers/PMC12837657_ncbi.xml",
+  "source_xml_sha256": "5472b20e15a409bd416639fc35184492c311d970bde589dd576d6608dead8d93",
+  "source_table3_text": "animals-16-00160-t003_Table 3Table 3Proteins identified by MALDI-TOF MS.No.Coverage (%)TIC (%)Mean Error (Da)Data Tolerance (Da)MS-Digest IndexProtein MW (Da/pI)Accession No.Protein Name137.044.0 0.02890.2550 11,96668,605/5.5P49822Serum albumin243.643.0 0.03830.2420 1,983,88277,296/8.6Q9XSJ6 (canine lactotransferrin)Lactotransferrin isoform 1325.322.0 0.09860.3490 2,248,32751,843/6.2A0A5F4C7V2 (canine IgG heavy chain constant region)Immunoglobulin gamma heavy chain C458.626.0 0.1180 0.3350 118,38719,248/5.9O18873Major allergen Can f 1536.422.0 −0.01370.0223 129,50514,472/8.6P81708Lysozyme C, milk isozymeNote: Proteins were identified by PMF using MALDI-TOF MS. This table presents qualitative protein identification only; no quantitative comparison or statistical analysis was performed. Sequence coverage ranged from 25% to 59%. Although lower coverage (<30%) may reflect partial ionization or post-translational modifications, all identifications were supported by consistent theoretical peptide mass matching. Coverage (%) indicates the proportion of matched peptide sequences relative to the theoretical protein sequence. TIC (%) represents the relative total ion current. Protein molecular weight (MW) and isoelectric point (pI) were calculated based on the corresponding accession entries in the UniProt database.",
+  "reported_protein": "Lactotransferrin isoform 1",
+  "reported_accession": "Q9XSJ6",
+  "reported_MW_Da": 77296,
+  "reported_sequence_coverage_percent": 43.6,
+  "current_accession_conflict": "Q9XSJ6 is current canine IL15 and cannot carry the source LTF direction to IL15",
+  "cached_official_name_search": {
+    "taxon": 9615,
+    "recommended_name_contains": "lactotransferrin",
+    "candidate_entries": [
+      {
+        "accession": "A0A8I3NMR3",
+        "recommended_name": "Lactotransferrin",
+        "gene_names": [
+          "LTF"
+        ],
+        "molecular_weight": 77295,
+        "length": 708,
+        "gene_refs": [
+          {
+            "database": "Ensembl",
+            "id": "ENSCAFT00845021265.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSCAFP00845016722.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSCAFG00845011930.1"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "484787",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          }
+        ],
+        "entry_jsonpath": "$.all_current_entries[46]"
+      },
+      {
+        "accession": "A0A8I3NB09",
+        "recommended_name": "Lactotransferrin",
+        "gene_names": [
+          "LTF"
+        ],
+        "molecular_weight": 66749,
+        "length": 609,
+        "gene_refs": [
+          {
+            "database": "Ensembl",
+            "id": "ENSCAFT00845021204.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSCAFP00845016671.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSCAFG00845011930.1"
+              }
+            ]
+          }
+        ],
+        "entry_jsonpath": "$.all_current_entries[47]"
+      },
+      {
+        "accession": "A0A8I3NFB3",
+        "recommended_name": "Lactotransferrin",
+        "gene_names": [
+          "LTF"
+        ],
+        "molecular_weight": 74486,
+        "length": 685,
+        "gene_refs": [
+          {
+            "database": "Ensembl",
+            "id": "ENSCAFT00845021319.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSCAFP00845016767.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSCAFG00845011930.1"
+              }
+            ]
+          }
+        ],
+        "entry_jsonpath": "$.all_current_entries[48]"
+      },
+      {
+        "accession": "A0A8I3NKN6",
+        "recommended_name": "Lactotransferrin",
+        "gene_names": [
+          "LTF"
+        ],
+        "molecular_weight": 65969,
+        "length": 603,
+        "gene_refs": [
+          {
+            "database": "Ensembl",
+            "id": "ENSCAFT00845021418.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSCAFP00845016833.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSCAFG00845011930.1"
+              }
+            ]
+          }
+        ],
+        "entry_jsonpath": "$.all_current_entries[49]"
+      }
+    ],
+    "source_path": "data/processed/uniprot_candidates_v2.json",
+    "source_sha256": "40261391fe436a790f7be43fbd530c1ea81f2e51361c44fce91b3faa4fac31f4"
+  },
+  "independent_semantic_assessment": "All cached official-name candidates refer to gene LTF, same ENSCAFG00845011930 locus; full-length A0A8I3NMR3 is 708 aa / 77295 Da (1 Da from source theoretical mass). This supports gene-level name rescue to LTF, not source accession correction or peptide/isoform identity proof. Preserve raw Q9XSJ6 and rescue reason; require existing official LTF orthology evidence for strict transfer.",
+  "limitations": [
+    "Published summary has coverage/Mascot identification but not the matched peptide list needed for independent peptide-sequence reidentification.",
+    "Several isoform accessions share the same gene; exact source isoform remains uncertain.",
+    "Molecular-weight proximity is supportive, never sole identification criterion."
+  ]
+}

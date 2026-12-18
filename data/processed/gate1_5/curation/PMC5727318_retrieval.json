@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC5727318",
+  "doi": "10.1038/s41598-017-17536-2",
+  "assets": [],
+  "attempts": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5727318/supplementaryFiles",
+      "retrieved_utc": "2026-12-16T00:07:32.769133+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5727318/supplementaryFiles",
+      "content_type": "application/zip",
+      "bytes": 756421,
+      "body_path": "data/processed/gate1_5/curation/cache/c71d7051aa0d201e9003.body",
+      "sha256": "c631b2376353fccedc6b27f873f47dda853e679474fe434af1e8d43fa43da9ba"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC5727318",
+      "retrieved_utc": "2026-12-16T00:07:59.531568+00:00",
+      "status": 404,
+      "final_url": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC5727318",
+      "content_type": "text/html; charset=ISO-8859-1",
+      "bytes": 1584,
+      "body_path": "data/processed/gate1_5/curation/cache/d62d83b69baa49d98161.body",
+      "sha256": "da4a21b299f093a7fa15aec54dc09ea6c23a515d975eafed0406a503dd85df4a"
+    }
+  ]
+}

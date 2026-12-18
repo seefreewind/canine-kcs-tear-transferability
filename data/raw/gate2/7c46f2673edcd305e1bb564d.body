@@ -1,0 +1,206 @@
+LOCUS       NP_000995                115 aa            linear   PRI 20-NOV-2025
+DEFINITION  large ribosomal subunit protein P2 [Homo sapiens].
+ACCESSION   NP_000995
+VERSION     NP_000995.1
+DBSOURCE    REFSEQ: accession NM_001004.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 115)
+  AUTHORS   Li,H., Huo,Y., He,X., Yao,L., Zhang,H., Cui,Y., Xiao,H., Xie,W.,
+            Zhang,D., Wang,Y., Zhang,S., Tu,H., Cheng,Y., Guo,Y., Cao,X.,
+            Zhu,Y., Jiang,T., Guo,X., Qin,Y. and Sha,J.
+  TITLE     A male germ-cell-specific ribosome controls male fertility
+  JOURNAL   Nature 612 (7941), 725-731 (2022)
+   PUBMED   36517592
+REFERENCE   2  (residues 1 to 115)
+  AUTHORS   Kao,B.R., Malerba,A., Lu-Nguyen,N.B., Harish,P., McCarthy,J.J.,
+            Dickson,G. and Popplewell,L.J.
+  TITLE     Knockdown of Muscle-Specific Ribosomal Protein L3-Like Enhances
+            Muscle Function in Healthy and Dystrophic Mice
+  JOURNAL   Nucleic Acid Ther 31 (6), 457-464 (2021)
+   PUBMED   34081545
+REFERENCE   3  (residues 1 to 115)
+  AUTHORS   Horbowicz-Drozdzal,P., Kamel,K., Kmiecik,S., Borkiewicz,L.,
+            Tumer,N.E., Shaw,P.C., Tchorzewski,M. and Grela,P.
+  TITLE     Phosphorylation of the conserved C-terminal domain of ribosomal
+            P-proteins impairs the mode of interaction with plant toxins
+  JOURNAL   FEBS Lett 595 (17), 2221-2236 (2021)
+   PUBMED   34328639
+  REMARK    GeneRIF: Phosphorylation of the conserved C-terminal domain of
+            ribosomal P-proteins impairs the mode of interaction with plant
+            toxins.
+REFERENCE   4  (residues 1 to 115)
+  AUTHORS   Cai,Z., Wu,Y., Zhang,F. and Wu,H.
+  TITLE     A three-gene signature and clinical outcome in pediatric acute
+            myeloid leukemia
+  JOURNAL   Clin Transl Oncol 23 (4), 866-873 (2021)
+   PUBMED   32862280
+  REMARK    GeneRIF: A three-gene signature and clinical outcome in pediatric
+            acute myeloid leukemia.
+REFERENCE   5  (residues 1 to 115)
+  AUTHORS   Campos,R.K., Wijeratne,H.R.S., Shah,P., Garcia-Blanco,M.A. and
+            Bradrick,S.S.
+  TITLE     Ribosomal stalk proteins RPLP1 and RPLP2 promote biogenesis of
+            flaviviral and cellular multi-pass transmembrane proteins
+  JOURNAL   Nucleic Acids Res 48 (17), 9872-9885 (2020)
+   PUBMED   32890404
+  REMARK    GeneRIF: Ribosomal stalk proteins RPLP1 and RPLP2 promote
+            biogenesis of flaviviral and cellular multi-pass transmembrane
+            proteins.
+REFERENCE   6  (residues 1 to 115)
+  AUTHORS   Wool,I.G., Chan,Y.L. and Gluck,A.
+  TITLE     Structure and evolution of mammalian ribosomal proteins
+  JOURNAL   Biochem Cell Biol 73 (11-12), 933-947 (1995)
+   PUBMED   8722009
+  REMARK    Review article
+REFERENCE   7  (residues 1 to 115)
+  AUTHORS   Matoba,R., Okubo,K., Hori,N., Fukushima,A. and Matsubara,K.
+  TITLE     The addition of 5'-coding information to a 3'-directed cDNA library
+            improves analysis of gene expression
+  JOURNAL   Gene 146 (2), 199-207 (1994)
+   PUBMED   8076819
+REFERENCE   8  (residues 1 to 115)
+  AUTHORS   Hochstrasser,D.F., Frutiger,S., Paquet,N., Bairoch,A., Ravier,F.,
+            Pasquali,C., Sanchez,J.C., Tissot,J.D., Bjellqvist,B., Vargas,R. et
+            al.
+  TITLE     Human liver protein map: a reference database established by
+            microsequencing and gel comparison
+  JOURNAL   Electrophoresis 13 (12), 992-1001 (1992)
+   PUBMED   1286669
+REFERENCE   9  (residues 1 to 115)
+  AUTHORS   Sharp,M.G., Adams,S.M., Elvin,P., Walker,R.A., Brammar,W.J. and
+            Varley,J.M.
+  TITLE     A sequence previously identified as metastasis-related encodes an
+            acidic ribosomal phosphoprotein, P2
+  JOURNAL   Br J Cancer 61 (1), 83-88 (1990)
+   PUBMED   2153399
+REFERENCE   10 (residues 1 to 115)
+  AUTHORS   Rich,B.E. and Steitz,J.A.
+  TITLE     Human acidic ribosomal phosphoproteins P0, P1, and P2: analysis of
+            cDNA clones, in vitro synthesis, and assembly
+  JOURNAL   Mol Cell Biol 7 (11), 4065-4074 (1987)
+   PUBMED   3323886
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff in
+            collaboration with Francesco Amaldi. The reference sequence was
+            derived from BC005354.1 and BC007573.1.
+            
+            Summary: Ribosomes, the organelles that catalyze protein synthesis,
+            consist of a small 40S subunit and a large 60S subunit. Together
+            these subunits are composed of 4 RNA species and approximately 80
+            structurally distinct proteins. This gene encodes a ribosomal
+            phosphoprotein that is a component of the 60S subunit. The protein,
+            which is a functional equivalent of the E. coli L7/L12 ribosomal
+            protein, belongs to the L12P family of ribosomal proteins. It plays
+            an important role in the elongation step of protein synthesis.
+            Unlike most ribosomal proteins, which are basic, the encoded
+            protein is acidic. Its C-terminal end is nearly identical to the
+            C-terminal ends of the ribosomal phosphoproteins P0 and P1. The P2
+            protein can interact with P0 and P1 to form a pentameric complex
+            consisting of P1 and P2 dimers, and a P0 monomer. The protein is
+            located in the cytoplasm. As is typical for genes encoding
+            ribosomal proteins, there are multiple processed pseudogenes of
+            this gene dispersed through the genome. [provided by RefSeq, Jul
+            2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: CB152601.1, DB577310.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000321153.9/ ENSP00000322419.4
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..115
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="11"
+                     /map="11p15.5"
+     Protein         1..115
+                     /product="large ribosomal subunit protein P2"
+                     /note="60S acidic ribosomal protein P2; acidic ribosomal
+                     phosphoprotein P2; renal carcinoma antigen NY-REN-44;
+                     ribosomal protein, large, P2"
+                     /calculated_mol_wt=11534
+     Region          1..>66
+                     /region_name="Ribosomal_P2"
+                     /note="Ribosomal protein P2. This subfamily represents the
+                     eukaryotic large ribosomal protein P2. Eukaryotic P1 and
+                     P2 are functionally equivalent to the bacterial protein
+                     L7/L12, but are not homologous to L7/L12. P2 is located in
+                     the L12 stalk, with proteins...; cd05833"
+                     /db_xref="CDD:100111"
+     Site            1
+                     /site_type="acetylation"
+                     /note="N-acetylmethionine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     Site            17
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:16964243,
+                     ECO:0007744|PubMed:18669648, ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:21406692,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     Site            19
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     Site            21
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, alternate.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     Region          78..115
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P05387.1)"
+     Site            79
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:18691976, ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P05387.1)"
+     Site            86
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:23186163, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P05387.1)"
+     Site            102
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000269|PubMed:14997482; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     Site            105
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P99027; propagated from
+                     UniProtKB/Swiss-Prot (P05387.1)"
+     CDS             1..115
+                     /gene="RPLP2"
+                     /gene_synonym="D11S2243E; LP2; P2; RPP2"
+                     /coded_by="NM_001004.4:75..422"
+                     /db_xref="CCDS:CCDS7717.1"
+                     /db_xref="GeneID:6181"
+                     /db_xref="HGNC:HGNC:10377"
+                     /db_xref="MIM:180530"
+ORIGIN      
+        1 mryvasylla alggnsspsa kdikkildsv gieadddrln kviselngkn iedviaqgig
+       61 klasvpagga vavsaapgsa apaagsapaa aeekkdekke eseesdddmg fglfd
+//
+

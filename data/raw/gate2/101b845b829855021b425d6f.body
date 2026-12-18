@@ -1,0 +1,316 @@
+LOCUS       NP_001243390            1196 aa            linear   PRI 28-APR-2025
+DEFINITION  solute carrier family 12 member 2 isoform 2 [Homo sapiens].
+ACCESSION   NP_001243390
+VERSION     NP_001243390.1
+DBSOURCE    REFSEQ: accession NM_001256461.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 1196)
+  AUTHORS   Chen,D.Y., Zhang,Y.Y., Nie,H.H., Wang,H.Z., Qiu,P.S., Wang,F.,
+            Peng,Y.N., Xu,F., Zhao,Q. and Zhang,M.
+  TITLE     Comprehensive analyses of solute carrier family members identify
+            SLC12A2 as a novel therapy target for colorectal cancer
+  JOURNAL   Sci Rep 14 (1), 4459 (2024)
+   PUBMED   38396064
+  REMARK    GeneRIF: Comprehensive analyses of solute carrier family members
+            identify SLC12A2 as a novel therapy target for colorectal cancer.
+REFERENCE   2  (residues 1 to 1196)
+  AUTHORS   Neumann,C., Rosenbaek,L.L., Flygaard,R.K., Habeck,M., Karlsen,J.L.,
+            Wang,Y., Lindorff-Larsen,K., Gad,H.H., Hartmann,R., Lyons,J.A.,
+            Fenton,R.A. and Nissen,P.
+  TITLE     Cryo-EM structure of the human NKCC1 transporter reveals mechanisms
+            of ion coupling and specificity
+  JOURNAL   EMBO J 41 (23), e110169 (2022)
+   PUBMED   36239040
+  REMARK    GeneRIF: Cryo-EM structure of the human NKCC1 transporter reveals
+            mechanisms of ion coupling and specificity.
+REFERENCE   3  (residues 1 to 1196)
+  AUTHORS   Li,Y., Li,Y.L., Liu,Y.L., Fu,J., Zhang,W.W. and Piao,Y.S.
+  TITLE     [Expression of cation chloride cotransporter (NKCC1/KCC2) in brain
+            tissue of children with focal cortical dysplasia type ]
+  JOURNAL   Zhonghua Bing Li Xue Za Zhi 51 (11), 1123-1128 (2022)
+   PUBMED   36323541
+  REMARK    GeneRIF: [Expression of cation chloride cotransporter (NKCC1/KCC2)
+            in brain tissue of children with focal cortical dysplasia type ].
+REFERENCE   4  (residues 1 to 1196)
+  AUTHORS   Koumangoye,R., Penny,P. and Delpire,E.
+  TITLE     Loss of NKCC1 function increases epithelial tight junction
+            permeability by upregulating claudin-2 expression
+  JOURNAL   Am J Physiol Cell Physiol 323 (4), C1251-C1263 (2022)
+   PUBMED   35968893
+  REMARK    GeneRIF: Loss of NKCC1 function increases epithelial tight junction
+            permeability by upregulating claudin-2 expression.
+REFERENCE   5  (residues 1 to 1196)
+  AUTHORS   Mohaghghegh,H., Ananloo,E.S., Hadjighasem,M., Karimipour,M.,
+            Hashemizadeh,S. and Abhari,S.A.A.
+  TITLE     NKCC1 to KCC2 mRNA Ratio in Schizophrenia and Its Psychopathology:
+            a Case-Control Study
+  JOURNAL   J Mol Neurosci 72 (8), 1670-1681 (2022)
+   PUBMED   35624355
+  REMARK    GeneRIF: NKCC1 to KCC2 mRNA Ratio in Schizophrenia and Its
+            Psychopathology: a Case-Control Study.
+REFERENCE   6  (residues 1 to 1196)
+  AUTHORS   Moore-Hoon,M.L. and Turner,R.J.
+  TITLE     The structural unit of the secretory Na+-K+-2Cl- cotransporter
+            (NKCC1) is a homodimer
+  JOURNAL   Biochemistry 39 (13), 3718-3724 (2000)
+   PUBMED   10736171
+REFERENCE   7  (residues 1 to 1196)
+  AUTHORS   Haas,M. and Forbush,B. 3rd.
+  TITLE     The Na-K-Cl cotransporters
+  JOURNAL   J Bioenerg Biomembr 30 (2), 161-172 (1998)
+   PUBMED   9672238
+  REMARK    Review article
+REFERENCE   8  (residues 1 to 1196)
+  AUTHORS   Gress,T.M., Muller-Pillasch,F., Geng,M., Zimmerhackl,F.,
+            Zehetner,G., Friess,H., Buchler,M., Adler,G. and Lehrach,H.
+  TITLE     A pancreatic cancer-specific expression profile
+  JOURNAL   Oncogene 13 (8), 1819-1830 (1996)
+   PUBMED   8895530
+REFERENCE   9  (residues 1 to 1196)
+  AUTHORS   Gillen,C.M., Brill,S., Payne,J.A. and Forbush,B. 3rd.
+  TITLE     Molecular cloning and functional expression of the K-Cl
+            cotransporter from rabbit, rat, and human. A new member of the
+            cation-chloride cotransporter family
+  JOURNAL   J Biol Chem 271 (27), 16237-16244 (1996)
+   PUBMED   8663127
+REFERENCE   10 (residues 1 to 1196)
+  AUTHORS   Payne,J.A., Xu,J.C., Haas,M., Lytle,C.Y., Ward,D. and Forbush,B.
+            3rd.
+  TITLE     Primary structure, functional expression, and chromosomal
+            localization of the bumetanide-sensitive Na-K-Cl cotransporter in
+            human colon
+  JOURNAL   J Biol Chem 270 (30), 17977-17985 (1995)
+   PUBMED   7629105
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC011332.8, AY280459.1,
+            BC144221.1, AC008577.7 and AI493213.1.
+            
+            Summary: The protein encoded by this gene mediates sodium and
+            chloride transport and reabsorption. The encoded protein is a
+            membrane protein and is important in maintaining proper ionic
+            balance and cell volume. This protein is phosphorylated in response
+            to DNA damage. Three transcript variants encoding two different
+            isoforms have been found for this gene. [provided by RefSeq, Jan
+            2012].
+            
+            Transcript Variant: This variant (2) lacks an alternate in-frame
+            exon compared to variant 1. The resulting isoform (2) has the same
+            N- and C-termini but is shorter compared to isoform 1.
+            
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC146839.1, SRR1803617.119671.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1196
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="5"
+                     /map="5q23.3"
+     Protein         1..1196
+                     /product="solute carrier family 12 member 2 isoform 2"
+                     /note="bumetanide-sensitive sodium-(potassium)-chloride
+                     cotransporter 1; basolateral Na-K-Cl symporter; solute
+                     carrier family 12 (sodium/potassium/chloride
+                     transporters), member 2; protein phosphatase 1, regulatory
+                     subunit 141; solute carrier family 12
+                     (sodium/potassium/chloride transporter), member 2;
+                     Na-K-2Cl cotransporter 1; bumetanide-sensitive
+                     sodium-(potassium)-chloride cotransporter 2;
+                     bumetanide-sensitive cotransporter type 2"
+                     /calculated_mol_wt=129549
+     Site            1
+                     /site_type="acetylation"
+                     /note="N-acetylmethionine.
+                     /evidence=ECO:0007744|PubMed:22223895; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Region          36..81
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            77
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            79
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Region          80..83
+                     /region_name="RFXV motif 1.
+                     /evidence=ECO:0000269|PubMed:16669787"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Region          112..138
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Region          138..141
+                     /region_name="RFXV motif 2.
+                     /evidence=ECO:0000269|PubMed:16669787"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Region          150..193
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            203
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by OXSR1 and STK39.
+                     /evidence=ECO:0000269|PubMed:16669787; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            207
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by OXSR1 and STK39.
+                     /evidence=ECO:0000269|PubMed:16669787; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            212
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by OXSR1 and STK39.
+                     /evidence=ECO:0000269|PubMed:12145305,
+                     ECO:0000269|PubMed:16669787; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Region          216..1196
+                     /region_name="2a30"
+                     /note="K-Cl cotransporter; TIGR00930"
+                     /db_xref="CDD:273347"
+     Site            217
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0000269|PubMed:12145305,
+                     ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            230
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0000250|UniProtKB:P55016; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            242
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P55016; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            266
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0000250|UniProtKB:P55012; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            287..316
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            317..336
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            368..395
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            406..429
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            433..454
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            487..504
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            520..541
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            553
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU00498; propagated
+                     from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            562
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU00498; propagated
+                     from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            599..623
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            652..672
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            673..691
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            715..732
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            733..745
+                     /site_type="transmembrane region"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Region          761..778
+                     /region_name="Scissor helix.
+                     /evidence=ECO:0000269|PubMed:35585053,
+                     ECO:0000269|PubMed:36306358, ECO:0007744|PDB:7MXO,
+                     ECO:0007744|PDB:7N3N, ECO:0007744|PDB:7S1X,
+                     ECO:0007744|PDB:7SFL, ECO:0007744|PDB:7SMP"
+                     /note="propagated from UniProtKB/Swiss-Prot (P55011.1)"
+     Site            940
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            944
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P55012; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     Site            978
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P55011.1)"
+     CDS             1..1196
+                     /gene="SLC12A2"
+                     /gene_synonym="BSC; BSC-2; BSC2; CCC1; hNKCC1; KILQS;
+                     NKCC1; PPP1R141"
+                     /coded_by="NM_001256461.2:190..3780"
+                     /note="isoform 2 is encoded by transcript variant 2"
+                     /db_xref="CCDS:CCDS58965.1"
+                     /db_xref="GeneID:6558"
+                     /db_xref="HGNC:HGNC:10911"
+                     /db_xref="MIM:600840"
+ORIGIN      
+        1 meprptapss gapglagvge tpsaaalaaa rvelpgtavp svpedaapas rdgggvrdeg
+       61 paaagdglgr plgptpsqsr fqvdlvsena graaaaaaaa aaaaaaagag agakqtpadg
+      121 easgesepak gseeakgrfr vnfvdpaass saedslsdaa gvgvdgpnvs fqnggdtvls
+      181 egsslhsggg ggsghhqhyy ydthtntyyl rtfghntmda vpridhyrht aaqlgekllr
+      241 pslaelhdel ekepfedgfa ngeestptrd avvtytaesk gvvkfgwikg vlvrcmlniw
+      301 gvmlfirlsw ivgqagigls vlvimmatvv ttitglstsa iatngfvrgg gayylisrsl
+      361 gpefggaigl ifafanavav amyvvgfaet vvellkehsi lmideindir iigaitvvil
+      421 lgisvagmew eakaqivllv illlaigdfv igtfiplesk kpkgffgyks eifnenfgpd
+      481 freeetffsv faiffpaatg ilaganisgd ladpqsaipk gtllailitt lvyvgiavsv
+      541 gscvvrdatg nvndtivtel tnctsaackl nfdfsscess pcsyglmnnf qvmsmvsgft
+      601 plisagifsa tlssalaslv sapkifqalc kdniypafqm fakgygknne plrgyiltfl
+      661 ialgfiliae lnviapiisn fflasyalin fsvfhaslak spgwrpafky ynmwisllga
+      721 ilccivmfvi nwwaalltyv ivlglyiyvt ykkpdvnwgs stqaltylna lqhsirlsgv
+      781 edhvknfrpq clvmtgapns rpallhlvhd ftknvglmic ghvhmgprrq amkemsidqa
+      841 kyqrwliknk mkafyapvha ddlregaqyl mqaaglgrmk pntlvlgfkk dwlqadmrdv
+      901 dmyinlfhda fdiqygvvvi rlkegldish lqgqeellss qekspgtkdv vvsveyskks
+      961 dldtskplse kpithkeskg pivplnvadq klleastqfq kkqgkntidv wwlfddgglt
+     1021 llipyllttk kkwkdckirv figgkinrid hdrramatll skfridfsdi mvlgdintkp
+     1081 kkeniiafee iiepyrlhed dkeqdiadkm kedepwritd nelelyktkt yrqirlnell
+     1141 kehsstanii vmslpvarkg avssalymaw lealskdlpp illvrgnhqs vltfys
+//
+

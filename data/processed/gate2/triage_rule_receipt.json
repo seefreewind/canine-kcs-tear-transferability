@@ -1,0 +1,186 @@
+{
+  "gate2_identity_update_scope": "Current canine alias/entry correction applies only to Gate2 target, sequence and interpretation. Gate0/Gate1.5 Tier3 records and old permutation outputs are not rewritten or rerun; no claim that old backgrounds/permutation values are numerically unaffected. Frozen Gate1.5 human consensus and the seven named non-Ig canine KCS directions are retained as input evidence.",
+  "missing_primary_pairs": [
+    {
+      "pair_id": "OPRPN__GENE_UNRESOLVED",
+      "target_label": "OPRPN",
+      "relation_type": "",
+      "risk": "NA"
+    },
+    {
+      "pair_id": "PRR4__GENE_UNRESOLVED",
+      "target_label": "PRR4",
+      "relation_type": "",
+      "risk": "NA"
+    },
+    {
+      "pair_id": "ZG16B__GENE_ENSCAFG00845003676",
+      "target_label": "ZG16B",
+      "relation_type": "ortholog_one2one",
+      "risk": "NA"
+    }
+  ],
+  "pair_count_denominator_note": "Actual sequence combinations only in pair_risk_counts; three missing-primary placeholders retained in pair risk TSV but excluded from counts. Master includes all41 targets.",
+  "input_sha256": {
+    "data/processed/gate2/target_candidate_selection.tsv": "1f1a472fc9e234dfd53d394943b37d9ab47fc693532935b2995b609a2e65d8fe",
+    "data/processed/gate2/candidate_sequence_audit.tsv": "55a15593ac3956491bf38a1466286a66b1fef7fa8f3a2dfe657b588749fb800c",
+    "data/processed/gate2/target_pair_registry.tsv": "853c5f01c1bcab727954b7b6585e3fc774b0febf651f0b7b1b461fed7e4df6d4",
+    "data/processed/gate1_5/inherited_absence_evidence_review.json": "96f9745b3b062d6c21248cab853258979ea02856d9c7f2894b3f36cf965557f7",
+    "data/processed/gate1_5/human_subtype_consensus.tsv": "17cb96a257cf202d04ea3bddf849d8c70827eccd8acf56416cae09584869035d",
+    "data/processed/gate1_5/human_source_discrepancy_exclusion_sensitivity.tsv": "65c666c80d516fa995eebae08717e48afa7ae31984ac427dc362484ac44cb4e9",
+    "data/processed/gate2/sequence_epitope_conservation.tsv": "e07ffd502d1882eaaa2033f88247c5d7a6a7550c402d2b9b76cd7fe879ca5291",
+    "data/processed/gate2/target_panel_sequences.tsv": "8b4a3b28f9ec4ef21c3518a5c9aca59a1fafabee463877c67a35037db1b15f57",
+    "data/processed/gate2/canonical_selection_and_alias_correction.json": "e87495d1e275cf42cef3e42c9c36dafc2cd8107072789cab34ef27f36ba19a99"
+  },
+  "yogo_total_protein_wetting_proxy": {
+    "total_concentration_ratio": 2.6695652173913045,
+    "stt_wetting_ratio": 0.23580786026200876,
+    "product_of_group_means_ratio": 0.6295044617429277,
+    "paper_approximation": 0.64,
+    "critical_relative_fraction_fold_for_total_wetting_proxy": 1.5885510918084207,
+    "protein_specific_flux_inferred": false,
+    "limitation": "STT mm/min is a wetting flow proxy, not volumetric flow; product of means is not mean individual protein flux; no protein-specific FC or flux inferred"
+  },
+  "pair_risk_counts": {
+    "primary_formal/-5pp": {
+      "LOW": 3,
+      "MODERATE": 3,
+      "HIGH": 3,
+      "NA": 30,
+      "denominator": 39
+    },
+    "all_formal_alternate_sensitivity/-5pp": {
+      "LOW": 11,
+      "MODERATE": 93,
+      "HIGH": 32,
+      "NA": 1094,
+      "denominator": 1230
+    },
+    "family_internal_descriptive/-5pp": {
+      "LOW": 2,
+      "MODERATE": 6,
+      "HIGH": 4,
+      "NA": 9,
+      "denominator": 21
+    },
+    "primary_formal/+0pp": {
+      "LOW": 1,
+      "MODERATE": 3,
+      "HIGH": 5,
+      "NA": 30,
+      "denominator": 39
+    },
+    "all_formal_alternate_sensitivity/+0pp": {
+      "LOW": 4,
+      "MODERATE": 90,
+      "HIGH": 42,
+      "NA": 1094,
+      "denominator": 1230
+    },
+    "family_internal_descriptive/+0pp": {
+      "LOW": 2,
+      "MODERATE": 0,
+      "HIGH": 10,
+      "NA": 9,
+      "denominator": 21
+    },
+    "primary_formal/+5pp": {
+      "LOW": 0,
+      "MODERATE": 4,
+      "HIGH": 5,
+      "NA": 30,
+      "denominator": 39
+    },
+    "all_formal_alternate_sensitivity/+5pp": {
+      "LOW": 0,
+      "MODERATE": 91,
+      "HIGH": 45,
+      "NA": 1094,
+      "denominator": 1230
+    },
+    "family_internal_descriptive/+5pp": {
+      "LOW": 2,
+      "MODERATE": 0,
+      "HIGH": 10,
+      "NA": 9,
+      "denominator": 21
+    }
+  },
+  "category_priority": [
+    "CAT5",
+    "CAT4",
+    "CAT2",
+    "CAT1",
+    "CAT3"
+  ],
+  "category_definitions": {
+    "CAT1": "Unconflicted human significant consensus and matching reported canine KCS direction; canine significance limitations retained",
+    "CAT2": "Canine KCS reported and opposite or human mixed directions, or canine relative fraction/flux interpretation conflict; does not prove per-protein output reversal",
+    "CAT3": "Human significant evidence and verified gene ortholog but KCS not reported",
+    "CAT4": "Antigen naming/entry-assignment risk or Ig multilocus policy. Official alias/gene orthology is retained separately; historical presumed paralogy is not assumed",
+    "CAT5": "Successful official dual-database no annotated ortholog; not evolutionary loss"
+  },
+  "risk_thresholds": {
+    "low_mature_ge": 80,
+    "low_surface_ge": 75,
+    "low_window_fraction_ge": 0.5,
+    "high_mature_lt": 60,
+    "high_surface_lt": 55
+  },
+  "threshold_offsets_pp": [
+    -5,
+    0,
+    5
+  ],
+  "window_internal_identity_cutoff_fixed": 80,
+  "target_aggregation": "Provider-designated primary formal combinations only (alternates retained in pair sensitivity): any HIGH; else any NA or absent => NA; else all LOW => LOW; else MODERATE. Family/internal excluded. CAT4/5 override context-policy risk to HIGH only.",
+  "counts": {
+    "Primary_All_Bidirectional/-5pp": {
+      "LOW": 3,
+      "MODERATE": 2,
+      "HIGH": 7,
+      "NA": 29,
+      "denominator": 41
+    },
+    "Primary_All_Bidirectional/+0pp": {
+      "LOW": 1,
+      "MODERATE": 3,
+      "HIGH": 8,
+      "NA": 29,
+      "denominator": 41
+    },
+    "Primary_All_Bidirectional/+5pp": {
+      "LOW": 0,
+      "MODERATE": 4,
+      "HIGH": 8,
+      "NA": 29,
+      "denominator": 41
+    },
+    "Sensitivity_No_IOVS/-5pp": {
+      "LOW": 3,
+      "MODERATE": 2,
+      "HIGH": 7,
+      "NA": 29,
+      "denominator": 41
+    },
+    "Sensitivity_No_IOVS/+0pp": {
+      "LOW": 1,
+      "MODERATE": 3,
+      "HIGH": 8,
+      "NA": 29,
+      "denominator": 41
+    },
+    "Sensitivity_No_IOVS/+5pp": {
+      "LOW": 0,
+      "MODERATE": 4,
+      "HIGH": 8,
+      "NA": 29,
+      "denominator": 41
+    }
+  },
+  "blockers": [],
+  "go_status": "CLASSIFICATION_COMPLETE",
+  "sequence_input_present": true,
+  "dog_evidence_path": "data/processed/gate1/gene_direction_evidence.tsv",
+  "dog_evidence_sha256": "e3519580577a125ff3a4e148375ca4fb42847c93fa01249fdf220be7ad574508"
+}

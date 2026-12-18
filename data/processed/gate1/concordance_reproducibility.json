@@ -1,0 +1,20 @@
+{
+  "B": 10000,
+  "identical_replays": true,
+  "input_sha256": {
+    "analysis_backgrounds.tsv": "b7930e4cfe8a481ae3dd780ad7f8d505e6fe785bd0f34b3b97dfdcb8a2314967",
+    "gene_direction_evidence.tsv": "e3519580577a125ff3a4e148375ca4fb42847c93fa01249fdf220be7ad574508",
+    "human_subtype_consensus.tsv": "bb94368d13f050f464b865028c13b3d0aba643e3c894679e97382d4be63209f6"
+  },
+  "outputs": {
+    "ADDE_EDE_paired_null_difference.tsv": "51dbb54bdd5066f41652fda5a10b22cd2f59eca54a803e8ed0c78f87803d885a",
+    "background_exclusions.tsv": "ede7e06e245c2972759dabdf8b91aee43e1458696d0a6b7e6bcfb9c27c09df89",
+    "canine_gene_direction_consensus.tsv": "ff5a73540a1e8bd1d01c277b717382f73574510a38c272b181b0183c2522e26d",
+    "concordance_null_protocol.json": "ea96e7ef4099f53e9c1774b08a24e5f97e52f39d0c1c43e9fe20667da00f8e23",
+    "concordance_permutation_tests.tsv": "3db8302904fd88851d27a03fe09af9f714cb526a060b31e2552ea63a862724f3",
+    "cross_species_gene_matrix.tsv": "f3951e10432d28656d740b3803d3d88bc5ad5dd380ced2c7d8a3942ec011d638",
+    "human_conflicts_excluded.tsv": "8546d4404a589f48fb9962ef283a447ae1ec19b08d32fc74718c0e739955f09d",
+    "sampling_confounding_audit.tsv": "d36ebaa829045dbd4c0053422ab1ad814893d02a14fee8418233d6dc8e83d58f"
+  },
+  "seed": 20261216
+}

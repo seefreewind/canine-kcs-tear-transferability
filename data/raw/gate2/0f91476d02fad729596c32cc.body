@@ -1,0 +1,210 @@
+LOCUS       NP_001269338             317 aa            linear   PRI 20-NOV-2025
+DEFINITION  protein phosphatase 1 regulatory subunit 7 isoform 2 [Homo
+            sapiens].
+ACCESSION   NP_001269338 XP_005247087
+VERSION     NP_001269338.1
+DBSOURCE    REFSEQ: accession NM_001282409.1
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 317)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 317)
+  AUTHORS   Huttlin,E.L., Bruckner,R.J., Navarrete-Perea,J., Cannon,J.R.,
+            Baltier,K., Gebreab,F., Gygi,M.P., Thornock,A., Zarraga,G., Tam,S.,
+            Szpyt,J., Gassaway,B.M., Panov,A., Parzen,H., Fu,S., Golbazi,A.,
+            Maenpaa,E., Stricker,K., Guha Thakurta,S., Zhang,T., Rad,R.,
+            Pan,J., Nusinow,D.P., Paulo,J.A., Schweppe,D.K., Vaites,L.P.,
+            Harper,J.W. and Gygi,S.P.
+  TITLE     Dual proteome-scale networks reveal cell-specific remodeling of the
+            human interactome
+  JOURNAL   Cell 184 (11), 3022-3040 (2021)
+   PUBMED   33961781
+REFERENCE   3  (residues 1 to 317)
+  AUTHORS   Jiang,Y., Scott,K.L., Kwak,S.J., Chen,R. and Mardon,G.
+  TITLE     Sds22/PP1 links epithelial integrity and tumor suppression via
+            regulation of myosin II and JNK signaling
+  JOURNAL   Oncogene 30 (29), 3248-3260 (2011)
+   PUBMED   21399659
+  REMARK    GeneRIF: human Sds22 is focally deleted and downregulated in
+            multiple carcinomas, and this downregulation correlates with tumor
+            progression, suggesting that sds22 inactivation may contribute to
+            tumorigenesis and metastatic potential
+REFERENCE   4  (residues 1 to 317)
+  AUTHORS   Posch,M., Khoudoli,G.A., Swift,S., King,E.M., Deluca,J.G. and
+            Swedlow,J.R.
+  TITLE     Sds22 regulates aurora B activity and microtubule-kinetochore
+            interactions at mitosis
+  JOURNAL   J Cell Biol 191 (1), 61-74 (2010)
+   PUBMED   20921135
+  REMARK    GeneRIF: Sds22 specifically defines protein phosphatase 1 function
+            and localization in mitosis.
+REFERENCE   5  (residues 1 to 317)
+  AUTHORS   Gonzales,P.A., Pisitkun,T., Hoffert,J.D., Tchapyjnikov,D.,
+            Star,R.A., Kleta,R., Wang,N.S. and Knepper,M.A.
+  TITLE     Large-scale proteomics and phosphoproteomics of urinary exosomes
+  JOURNAL   J Am Soc Nephrol 20 (2), 363-379 (2009)
+   PUBMED   19056867
+REFERENCE   6  (residues 1 to 317)
+  AUTHORS   Lesage,B., Beullens,M., Pedelini,L., Garcia-Gimeno,M.A.,
+            Waelkens,E., Sanz,P. and Bollen,M.
+  TITLE     A complex of catalytically inactive protein phosphatase-1
+            sandwiched between Sds22 and inhibitor-3
+  JOURNAL   Biochemistry 46 (31), 8909-8919 (2007)
+   PUBMED   17630778
+  REMARK    GeneRIF: Sds22 and Inhibitor-3 form a heterotrimeric complex with
+            PP1, both in cell lysates and after purification. A pool of PP1 is
+            complexly controlled by both Sds22 and Inhibitor-3.
+REFERENCE   7  (residues 1 to 317)
+  AUTHORS   Ceulemans,H., Vulsteke,V., De Maeyer,M., Tatchell,K., Stalmans,W.
+            and Bollen,M.
+  TITLE     Binding of the concave surface of the Sds22 superhelix to the alpha
+            4/alpha 5/alpha 6-triangle of protein phosphatase-1
+  JOURNAL   J Biol Chem 277 (49), 47331-47337 (2002)
+   PUBMED   12226088
+REFERENCE   8  (residues 1 to 317)
+  AUTHORS   Ceulemans,H., Van Eynde,A., Perez-Callejon,E., Beullens,M.,
+            Stalmans,W. and Bollen,M.
+  TITLE     Structure and splice products of the human gene encoding sds22, a
+            putative mitotic regulator of protein phosphatase-1
+  JOURNAL   Eur J Biochem 262 (1), 36-42 (1999)
+   PUBMED   10231361
+REFERENCE   9  (residues 1 to 317)
+  AUTHORS   Renouf,S., Beullens,M., Wera,S., Van Eynde,A., Sikela,J.,
+            Stalmans,W. and Bollen,M.
+  TITLE     Molecular cloning of a human polypeptide related to yeast sds22, a
+            regulator of protein phosphatase-1
+  JOURNAL   FEBS Lett 375 (1-2), 75-78 (1995)
+   PUBMED   7498485
+REFERENCE   10 (residues 1 to 317)
+  AUTHORS   Berry,R., Stevens,T.J., Walter,N.A., Wilcox,A.S., Rubano,T.,
+            Hopkins,J.A., Weber,J., Goold,R., Soares,M.B. and Sikela,J.M.
+  TITLE     Gene-based sequence-tagged-sites (STSs) as the basis for a human
+            gene map
+  JOURNAL   Nat Genet 10 (4), 415-423 (1995)
+   PUBMED   7670491
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BC051689.1, AC005237.2 and
+            BM676947.1.
+            
+            On Sep 7, 2013 this sequence version replaced XP_005247087.1.
+            
+            Summary: This gene encodes a protein subunit that regulates the
+            activity of the serine/threonine phosphatase, protein
+            phosphatase-1. The encoded protein is required for completion of
+            the mitotic cycle and for targeting protein phosphatase-1 to
+            mitotic kinetochores. Alternate splicing results in multiple
+            transcript variants. [provided by RefSeq, Sep 2013].
+            
+            Transcript Variant: This variant (2) lacks an alternate in-frame
+            exon in the 5' coding region compared to variant 1. The encoded
+            protein (isoform 2, also known as sds22alpha2) is shorter compared
+            to isoform 1.
+            
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC051689.1, SRR1803613.67810.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..317
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="2"
+                     /map="2q37.3"
+     Protein         1..317
+                     /product="protein phosphatase 1 regulatory subunit 7
+                     isoform 2"
+                     /note="protein phosphatase 1 regulatory subunit 22;
+                     protein phosphatase 1, regulatory (inhibitor) subunit 7;
+                     testis secretory sperm-binding protein Li 210a"
+                     /calculated_mol_wt=36706
+     Region          <40..155
+                     /region_name="PPP1R42"
+                     /note="protein phosphatase 1 regulatory subunit 42;
+                     cl42388"
+                     /db_xref="CDD:455733"
+     Region          57..78
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          79..100
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          101..122
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          120..311
+                     /region_name="PPP1R42"
+                     /note="protein phosphatase 1 regulatory subunit 42;
+                     cl42388"
+                     /db_xref="CDD:455733"
+     Region          123..144
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          145..166
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          167..188
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          189..210
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          211..232
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     Region          233..254
+                     /region_name="leucine-rich repeat"
+                     /note="leucine-rich repeat [structural motif]"
+                     /db_xref="CDD:275380"
+     CDS             1..317
+                     /gene="PPP1R7"
+                     /gene_synonym="SDS22"
+                     /coded_by="NM_001282409.1:839..1792"
+                     /note="isoform 2 is encoded by transcript variant 2"
+                     /db_xref="CCDS:CCDS63194.1"
+                     /db_xref="GeneID:5510"
+                     /db_xref="HGNC:HGNC:9295"
+                     /db_xref="MIM:602877"
+ORIGIN      
+        1 maaergagqq qsqemmeeeh elpvdmetin ldrdaedvdl nhyrigkieg fevlkkvktl
+       61 clrqnlikci enleelqslr eldlydnqik kienlealte leildisfnl lrniegvdkl
+      121 trlkklflvn nkiskienls nlhqlqmlel gsnriraien idtltnlesl flgknkitkl
+      181 qnldaltnlt vlsmqsnrlt kieglqnlvn lrelylshng ievieglenn nkltmldias
+      241 nrikkienis hltelqefwm ndnlleswsd ldelkgarsl etvylernpl qkdpqyrrkv
+      301 mlalpsvrqi datfvrf
+//
+

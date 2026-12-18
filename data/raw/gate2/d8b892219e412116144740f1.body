@@ -1,0 +1,71 @@
+LOCUS       XP_003434953              92 aa            linear   MAM 06-JAN-2021
+DEFINITION  protein S100-A12 [Canis lupus familiaris].
+ACCESSION   XP_003434953
+VERSION     XP_003434953.1
+DBLINK      BioProject: PRJNA12384
+DBSOURCE    REFSEQ: accession XM_003434905.5
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_006589.4) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..92
+                     /organism="Canis lupus familiaris"
+                     /isolate="Tasha"
+                     /db_xref="taxon:9615"
+                     /chromosome="7"
+                     /sex="female"
+                     /breed="boxer"
+     Protein         1..92
+                     /product="protein S100-A12"
+                     /calculated_mol_wt=10374
+     Region          2..89
+                     /region_name="EFh"
+                     /note="EF-hand, calcium binding motif; A diverse
+                     superfamily of calcium sensors and calcium signal
+                     modulators; most examples in this alignment model have 2
+                     active canonical EF hands. Ca2+ binding induces a
+                     conformational change in the EF-hand motif, leading to...;
+                     cl08302"
+                     /db_xref="CDD:415501"
+     Site            order(2..19,25..27,36..37,39..41,69..72,74..75,77..80,
+                     82..89)
+                     /site_type="other"
+                     /note="dimerization interface [polypeptide binding]"
+                     /db_xref="CDD:240156"
+     Site            order(19,24,27,32..33,62,64,66,68,70,73)
+                     /site_type="other"
+                     /note="Ca2+ binding site [ion binding]"
+                     /db_xref="CDD:240156"
+     CDS             1..92
+                     /gene="S100A12"
+                     /coded_by="XM_003434905.5:168..446"
+                     /db_xref="GeneID:100683919"
+                     /db_xref="VGNC:VGNC:45824"
+ORIGIN      
+        1 mtkledhleg ivdvfhrysa rvghpdtlsk gemkqliire lpntlkntkd qatvdklfqd
+       61 ldadkdgqvn fnefislvsv vldtshknth ke
+//
+

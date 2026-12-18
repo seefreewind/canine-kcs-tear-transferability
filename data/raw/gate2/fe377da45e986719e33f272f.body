@@ -1,0 +1,226 @@
+LOCUS       NP_001139281            2036 aa            linear   PRI 09-SEP-2026
+DEFINITION  myosin-14 isoform 3 [Homo sapiens].
+ACCESSION   NP_001139281
+VERSION     NP_001139281.1
+DBSOURCE    REFSEQ: accession NM_001145809.2
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 2036)
+  AUTHORS   Duman,D., Ramzan,M., Subasioglu,A., Mutlu,A., Peart,L., Seyhan,S.,
+            Guo,S., Ila,K., Balta,B., Kalcioglu,M.T., Bademci,G. and Tekin,M.
+  TITLE     Identification of novel MYH14 variants in families with autosomal
+            dominant sensorineural hearing loss
+  JOURNAL   Am J Med Genet A 194 (6), e63563 (2024)
+   PUBMED   38352997
+  REMARK    GeneRIF: Identification of novel MYH14 variants in families with
+            autosomal dominant sensorineural hearing loss.
+REFERENCE   2  (residues 1 to 2036)
+  AUTHORS   Hiramatsu,K., Nishio,S.Y., Kitajiri,S.I., Kitano,T., Moteki,H.,
+            Usami,S.I. and On Behalf Of The Deafness Gene Study,Consortium.
+  TITLE     Prevalence and Clinical Characteristics of Hearing Loss Caused by
+            MYH14 Variants
+  JOURNAL   Genes (Basel) 12 (10), 1623 (2021)
+   PUBMED   34681017
+  REMARK    GeneRIF: Prevalence and Clinical Characteristics of Hearing Loss
+            Caused by MYH14 Variants.
+REFERENCE   3  (residues 1 to 2036)
+  AUTHORS   Weissenbruch,K., Grewe,J., Hippler,M., Fladung,M., Tremmel,M.,
+            Stricker,K., Schwarz,U.S. and Bastmeyer,M.
+  TITLE     Distinct roles of nonmuscle myosin II isoforms for establishing
+            tension and elasticity during cell morphodynamics
+  JOURNAL   Elife 10, e71888 (2021)
+   PUBMED   34374341
+  REMARK    GeneRIF: Distinct roles of nonmuscle myosin II isoforms for
+            establishing tension and elasticity during cell morphodynamics.
+REFERENCE   4  (residues 1 to 2036)
+  AUTHORS   Singh,R.R., McNamara,J.W. and Sadayappan,S.
+  TITLE     Mutations in myosin S2 alter cardiac myosin-binding protein-C
+            interaction in hypertrophic cardiomyopathy in a
+            phosphorylation-dependent manner
+  JOURNAL   J Biol Chem 297 (1), 100836 (2021)
+   PUBMED   34051236
+  REMARK    GeneRIF: Mutations in myosin S2 alter cardiac myosin-binding
+            protein-C interaction in hypertrophic cardiomyopathy in a
+            phosphorylation-dependent manner.
+REFERENCE   5  (residues 1 to 2036)
+  AUTHORS   Wang,M., Zhou,Y., Zhang,F., Fan,Z., Bai,X. and Wang,H.
+  TITLE     A novel MYH14 mutation in a Chinese family with autosomal dominant
+            nonsyndromic hearing loss
+  JOURNAL   BMC Med Genet 21 (1), 154 (2020)
+   PUBMED   32711451
+  REMARK    GeneRIF: A novel MYH14 mutation in a Chinese family with autosomal
+            dominant nonsyndromic hearing loss.
+REFERENCE   6  (residues 1 to 2036)
+  AUTHORS   Golomb,E., Ma,X., Jana,S.S., Preston,Y.A., Kawamoto,S.,
+            Shoham,N.G., Goldin,E., Conti,M.A., Sellers,J.R. and Adelstein,R.S.
+  TITLE     Identification and characterization of nonmuscle myosin II-C, a new
+            member of the myosin II family
+  JOURNAL   J Biol Chem 279 (4), 2800-2808 (2004)
+   PUBMED   14594953
+REFERENCE   7  (residues 1 to 2036)
+  AUTHORS   Leal,A., Endele,S., Stengel,C., Huehne,K., Loetterle,J.,
+            Barrantes,R., Winterpacht,A. and Rautenstrauss,B.
+  TITLE     A novel myosin heavy chain gene in human chromosome 19q13.3
+  JOURNAL   Gene 312, 165-171 (2003)
+   PUBMED   12909352
+REFERENCE   8  (residues 1 to 2036)
+  AUTHORS   Desjardins,P.R., Burkman,J.M., Shrager,J.B., Allmond,L.A. and
+            Stedman,H.H.
+  TITLE     Evolutionary implications of three novel members of the human
+            sarcomeric myosin heavy chain gene family
+  JOURNAL   Mol Biol Evol 19 (4), 375-393 (2002)
+   PUBMED   11919279
+REFERENCE   9  (residues 1 to 2036)
+  AUTHORS   Bement,W.M., Hasson,T., Wirth,J.A., Cheney,R.E. and Mooseker,M.S.
+  TITLE     Identification and overlapping expression of multiple
+            unconventional myosin genes in vertebrate cell types
+  JOURNAL   Proc Natl Acad Sci U S A 91 (14), 6549-6553 (1994)
+   PUBMED   8022818
+  REMARK    Erratum:[Proc Natl Acad Sci U S A. 1994 Nov 22;91(24):11767. doi:
+            10.1073/pnas.91.24.11767-c. PMID: 7972138]
+REFERENCE   10 (residues 1 to 2036)
+  AUTHORS   Shearer,A.E., Hildebrand,M.S., Odell,A.M. and Smith,R.J.H.
+  TITLE     Genetic Hearing Loss Overview
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301607
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC020906.6, BC129803.1,
+            AB290169.1, BC018933.2, AK125082.1, DB110776.1 and BC007877.2.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            Summary: This gene encodes a member of the myosin superfamily. The
+            protein represents a conventional non-muscle myosin; it should not
+            be confused with the unconventional myosin-14 (MYO14). Myosins are
+            actin-dependent motor proteins with diverse functions including
+            regulation of cytokinesis, cell motility, and cell polarity.
+            Mutations in this gene result in one form of autosomal dominant
+            hearing impairment. Multiple transcript variants encoding different
+            isoforms have been found for this gene. [provided by RefSeq, Dec
+            2011].
+            
+            Transcript Variant: This variant (3) represents the longest
+            transcript and encodes the longest isoform (3).
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AB290169.1 [ECO:0000332]
+            RNAseq introns              :: mixed sample support SAMEA1965299,
+                                           SAMEA1966682 [ECO:0006172]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000642316.2/ ENSP00000493594.1
+            RefSeq Select criteria :: based on manual assertion, conservation,
+                                      longest protein
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..2036
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19q13.33"
+     Protein         1..2036
+                     /product="myosin-14 isoform 3"
+                     /EC_number="5.6.1.8"
+                     /note="nonmuscle myosin heavy chain II-C; myosin, heavy
+                     polypeptide 14; myosin-14; MYH14 variant protein;
+                     non-muscle myosin heavy chain IIc; myosin heavy chain,
+                     non-muscle IIc; myosin, heavy chain 14, non-muscle"
+                     /calculated_mol_wt=231881
+     Region          119..829
+                     /region_name="MYSc_Myh14_mammals"
+                     /note="class II myosin heavy chain 14 motor domain;
+                     cd14930"
+                     /db_xref="CDD:276893"
+     Site            order(146..154,198..205,259..269,486..491)
+                     /site_type="other"
+                     /note="ATP binding site [chemical binding]"
+                     /db_xref="CDD:276893"
+     Site            146..154
+                     /site_type="other"
+                     /note="purine-binding loop"
+                     /db_xref="CDD:276893"
+     Site            198..205
+                     /site_type="other"
+                     /note="P-loop"
+                     /db_xref="CDD:276893"
+     Site            259..269
+                     /site_type="other"
+                     /note="switch I region"
+                     /db_xref="CDD:276893"
+     Site            486..491
+                     /site_type="other"
+                     /note="switch II region"
+                     /db_xref="CDD:276893"
+     Site            order(515..526,529..538)
+                     /site_type="active"
+                     /note="relay loop [active]"
+                     /db_xref="CDD:276893"
+     Site            761..770
+                     /site_type="other"
+                     /note="SH1 helix"
+                     /db_xref="CDD:276893"
+     Site            order(773..789,814..829)
+                     /site_type="other"
+                     /note="converter subdomain"
+                     /db_xref="CDD:276893"
+     Region          906..1986
+                     /region_name="Myosin_tail_1"
+                     /note="Myosin tail; pfam01576"
+                     /db_xref="CDD:460256"
+     CDS             1..2036
+                     /gene="MYH14"
+                     /gene_synonym="DFNA4; DFNA4A; FP17425; MHC16; MYH17;
+                     myosin; NMHC II-C; NMHC-II-C; PNMHH"
+                     /coded_by="NM_001145809.2:54..6164"
+                     /note="isoform 3 is encoded by transcript variant 3"
+                     /db_xref="CCDS:CCDS54295.1"
+                     /db_xref="GeneID:79784"
+                     /db_xref="HGNC:HGNC:23212"
+                     /db_xref="MIM:608568"
+ORIGIN      
+        1 maavtmsvpg rkapprpgpv peaaqpflft prgpsagggp gsgtspqvew tarrlvwvps
+       61 elhgfeaaal rdegeeeaev elaesgrrlr lprdqiqrmn ppkfskaedm aeltclneas
+      121 vlhnlreryy sgliytysgl fcvvinpykq lpiyteaive myrgkkrhev pphvyavteg
+      181 ayrsmlqdre dqsilctges gagktentkk viqylahvas spkgrkepgv pasvstvsyg
+      241 elerqllqan pileafgnak tvkndnssrf gkfirinfdv agyivganie tylleksrai
+      301 rqakdecsfh ifyqllggag eqlkadllle pcshyrfltn gpssspgqer elfqetlesl
+      361 rvlgfsheei ismlrmvsav lqfgnialkr erntdqatmp dntaaqklcr llglgvtdfs
+      421 ralltprikv grdyvqkaqt keqadfalea lakatyerlf rwlvlrlnra ldrsprqgas
+      481 flgildiagf eifqlnsfeq lcinytnekl qqlfnhtmfv leqeeyqreg ipwtfldfgl
+      541 dlqpcidlie rpanppglla lldeecwfpk atdksfvekv aqeqgghpkf qrprhlrdqa
+      601 dfsvlhyagk vdykanewlm knmdplndnv aallhqstdr ltaeiwkdeh ggfqqfsflg
+      661 sfppsppgsa ercssaispp gvegivgleq vsslgdgppg grprrgmfrt vgqlykesls
+      721 rlmatlsntn psfvrcivpn hekragklep rlvldqlrcn gvlegiricr qgfpnrilfq
+      781 efrqryeilt pnaipkgfmd gkqacekmiq aleldpnlyr vgqskiffra gvlaqleeer
+      841 dlkvtdiivs fqaaargyla rrafqkrqqq qsalrvmqrn caaylklrhw qwwrlftkvk
+      901 pllqvtrqde vlqaraqelq kvqelqqqsa revgelqgrv aqleeerarl aeqlraeael
+      961 caeaeetrgr laarkqelel vvselearvg eeeecsrqmq tekkrlqqhi qeleahleae
+     1021 egarqklqle kvtteakmkk feedlllled qnsklskerk lledrlaefs sqaaeeeekv
+     1081 kslnklrlky eatiadmedr lrkeekgrqe leklkrrldg esselqeqmv eqqqraeelr
+     1141 aqlgrkeeel qaalaraede ggaraqllks lreaqaalae aqedleserv artkaekqrr
+     1201 dlgeelealr geledtldst naqqelrskr eqevtelkkt leeetrihea avqelrqrhg
+     1261 qalgelaeql eqarrgkgaw ektrlaleae vselraelss lqtarqegeq rrrrlelqlq
+     1321 evqgragdge raraeaaekl qraqaelenv sgalneaesk tirlskelss teaqlhdaqe
+     1381 llqeetrakl algsrvrame aeaaglreql eeeaaarera grelqtaqaq lsewrrrqee
+     1441 eagaleagee arrraareae altqrlaekt etvdrlergr rrlqqeldda tmdleqqrql
+     1501 vstlekkqrk fdqllaeeka avlraveere raeaegrere aralsltral eeeqeareel
+     1561 erqnralrae leallsskdd vgksvheler acrvaeqaan dlraqvtele deltaaedak
+     1621 lrlevtvqal ktqherdlqg rdeageerrr qlakqlrdae verdeerkqr tlavaarkkl
+     1681 egeleelkaq masagqgkee avkqlrkmqa qmkelwreve etrtsreeif sqnresekrl
+     1741 kgleaevlrl qeelaasdra rrqaqqdrde madevangnl skaaileekr qlegrlgqle
+     1801 eeleeeqsns ellndryrkl llqvesltte lsaersfsak aesgrqqler qiqelrgrlg
+     1861 eedagararh kmtiaalesk laqaeeqleq etrerilsgk lvrraekrlk evvlqveeer
+     1921 rvadqlrdql ekgnlrvkql krqleeaeee asraqagrrr lqreledvte saesmnrevt
+     1981 tlrnrlrrgp ltfttrtvrq vfrleegvas deeaeeaqpg sgpspepegs ppahpq
+//
+

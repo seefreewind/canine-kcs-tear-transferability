@@ -1,0 +1,31 @@
+{
+  "scope": "Historical intermediate check only: input 2e4d613478e8abc793dd8c40d9747f5ddc2dc1dc7e6bb5f385259a6736b9650b, fragment-positive enum correction before subsequent primary reselection. These are not current artifact hashes.",
+  "superseded_by": "primary_reselection_input_validation.json and sequence_audit_replay_receipt.json",
+  "table_checks": {
+    "predicted_epitope_segments.tsv": {
+      "after_nonfragment_sha256": "3d5c0daf30ceac20228eec18d378a199f3fd8211d4cb49814bfa1d7230c94842",
+      "before_nonfragment_sha256": "3d5c0daf30ceac20228eec18d378a199f3fd8211d4cb49814bfa1d7230c94842",
+      "identical": true
+    },
+    "sequence_epitope_conservation.tsv": {
+      "after_nonfragment_sha256": "5a8062fff5d94e6a72b363955b31f95de2aedd8cb9561147c968e2049edfda7a",
+      "before_nonfragment_sha256": "5a8062fff5d94e6a72b363955b31f95de2aedd8cb9561147c968e2049edfda7a",
+      "identical": true
+    },
+    "sequence_epitope_conservation_summary.tsv": {
+      "after_nonfragment_sha256": "6c1b3df8ae6d29dce088b722116b0a058e0ffcf5f7b76e890ea85ee54da4c8c5",
+      "before_nonfragment_sha256": "6c1b3df8ae6d29dce088b722116b0a058e0ffcf5f7b76e890ea85ee54da4c8c5",
+      "identical": true
+    },
+    "sequence_property_profiles.tsv": {
+      "after_nonfragment_sha256": "a50681f731509f585ac97f97a136efcacf9ddfb53f5e299de5df641d73752c55",
+      "before_nonfragment_sha256": "a50681f731509f585ac97f97a136efcacf9ddfb53f5e299de5df641d73752c55",
+      "identical": true
+    },
+    "sliding_15mer_conservation.tsv": {
+      "after_nonfragment_sha256": "c7770dc59b0d6071da71bec78886c07a35a8eb7aa4af2e5e9f6bebf1c908c315",
+      "before_nonfragment_sha256": "c7770dc59b0d6071da71bec78886c07a35a8eb7aa4af2e5e9f6bebf1c908c315",
+      "identical": true
+    }
+  }
+}

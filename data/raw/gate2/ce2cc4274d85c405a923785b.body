@@ -1,0 +1,210 @@
+LOCUS       NP_000598                201 aa            linear   PRI 30-APR-2025
+DEFINITION  alpha-1-acid glycoprotein 1 precursor [Homo sapiens].
+ACCESSION   NP_000598
+VERSION     NP_000598.2
+DBSOURCE    REFSEQ: accession NM_000607.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 201)
+  AUTHORS   Yue,L., Xu,X., Dai,S., Xu,F., Zhao,W., Gu,J., Dai,X. and Qian,X.
+  TITLE     Orosomucoid 1 promotes colorectal cancer progression and liver
+            metastasis by affecting PI3K/AKT pathway and inducing macrophage M2
+            polarization
+  JOURNAL   Sci Rep 13 (1), 14092 (2023)
+   PUBMED   37640741
+  REMARK    GeneRIF: Orosomucoid 1 promotes colorectal cancer progression and
+            liver metastasis by affecting PI3K/AKT pathway and inducing
+            macrophage M2 polarization.
+REFERENCE   2  (residues 1 to 201)
+  AUTHORS   Martin-Fernandez,L., Garcia-Martinez,I., Lopez,S.,
+            Martinez-Perez,A., Vilalta,N., Plaza,M., Moret,C., Vinuela,A.,
+            Brown,A.A., Panousis,N.I., Buil,A., Dermitzakis,E.T., Corrales,I.,
+            Souto,J.C., Vidal,F. and Soria,J.M.
+  TITLE     Multiallelic Copy Number Variation in ORM1 is Associated with
+            Plasma Cell-Free DNA Levels as an Intermediate Phenotype for Venous
+            Thromboembolism
+  JOURNAL   Thromb Haemost 123 (4), 438-452 (2023)
+   PUBMED   36696913
+  REMARK    GeneRIF: Multiallelic Copy Number Variation in ORM1 is Associated
+            with Plasma Cell-Free DNA Levels as an Intermediate Phenotype for
+            Venous Thromboembolism.
+REFERENCE   3  (residues 1 to 201)
+  AUTHORS   Yang,B.F., Zhai,F., Yu,S., An,H.J., Cao,Z.H., Liu,Y.H., Wang,R. and
+            Cheng,X.X.
+  TITLE     Evaluation of IFIT3 and ORM1 as Biomarkers for Discriminating
+            Active Tuberculosis from Latent Infection
+  JOURNAL   Curr Med Sci 42 (6), 1201-1212 (2022)
+   PUBMED   36462134
+  REMARK    GeneRIF: Evaluation of IFIT3 and ORM1 as Biomarkers for
+            Discriminating Active Tuberculosis from Latent Infection.
+REFERENCE   4  (residues 1 to 201)
+  AUTHORS   Gu,J., Xu,S., Chen,X., Luo,H., Tan,G., Qi,W., Ling,F., Wang,C.,
+            Maimaiti,F., Chen,Y., Yang,L., Yin,M. and Chen,D.
+  TITLE     ORM 1 as a biomarker of increased vascular invasion and decreased
+            sorafenib sensitivity in hepatocellular carcinoma
+  JOURNAL   Bosn J Basic Med Sci 22 (6), 949-958 (2022)
+   PUBMED   35765957
+  REMARK    GeneRIF: ORM 1 as a biomarker of increased vascular invasion and
+            decreased sorafenib sensitivity in hepatocellular carcinoma.
+REFERENCE   5  (residues 1 to 201)
+  AUTHORS   Lopez,S., Martinez-Perez,A., Rodriguez-Rius,A., Vinuela,A.,
+            Brown,A.A., Martin-Fernandez,L., Vilalta,N., Arus,M.,
+            Panousis,N.I., Buil,A., Sabater-Lleal,M., Souto,J.C.,
+            Dermitzakis,E.T. and Soria,J.M.
+  TITLE     Integrated GWAS and Gene Expression Suggest ORM1 as a Potential
+            Regulator of Plasma Levels of Cell-Free DNA and Thrombosis Risk
+  JOURNAL   Thromb Haemost 122 (6), 1027-1039 (2022)
+   PUBMED   35272364
+  REMARK    GeneRIF: Integrated GWAS and Gene Expression Suggest ORM1 as a
+            Potential Regulator of Plasma Levels of Cell-Free DNA and
+            Thrombosis Risk.
+REFERENCE   6  (residues 1 to 201)
+  AUTHORS   Treuheit,M.J., Costello,C.E. and Halsall,H.B.
+  TITLE     Analysis of the five glycosylation sites of human alpha 1-acid
+            glycoprotein
+  JOURNAL   Biochem J 283 (Pt 1) (Pt 1), 105-112 (1992)
+   PUBMED   1567356
+REFERENCE   7  (residues 1 to 201)
+  AUTHORS   Zuffardi,O., Caiulo,A., Maraschio,P., Tupler,R., Bianchi,E.,
+            Amisano,P., Beluffi,G., Moratti,R. and Liguri,G.
+  TITLE     Regional assignment of the loci for adenylate kinase to 9q32 and
+            for alpha 1-acid glycoprotein to 9q31-q32. A locus for Goltz
+            syndrome in region 9q32-qter?
+  JOURNAL   Hum Genet 82 (1), 17-19 (1989)
+   PUBMED   2541064
+REFERENCE   8  (residues 1 to 201)
+  AUTHORS   Dube,J.Y., Paradis,G., Tetu,B. and Tremblay,R.R.
+  TITLE     Synthesis of alpha 1-acid glycoprotein by the human prostate
+  JOURNAL   Prostate 15 (3), 251-258 (1989)
+   PUBMED   2479939
+REFERENCE   9  (residues 1 to 201)
+  AUTHORS   Dente,L., Pizza,M.G., Metspalu,A. and Cortese,R.
+  TITLE     Structure and expression of the genes coding for human alpha 1-acid
+            glycoprotein
+  JOURNAL   EMBO J 6 (8), 2289-2296 (1987)
+   PUBMED   2822385
+REFERENCE   10 (residues 1 to 201)
+  AUTHORS   Dente,L., Ciliberto,G. and Cortese,R.
+  TITLE     Structure of the human alpha 1-acid glycoprotein gene: sequence
+            homology with other human acute phase protein genes
+  JOURNAL   Nucleic Acids Res 13 (11), 3941-3952 (1985)
+   PUBMED   2409529
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL356796.16.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            On Feb 14, 2008 this sequence version replaced NP_000598.1.
+            
+            Summary: This gene encodes a key acute phase plasma protein.
+            Because of its increase due to acute inflammation, this protein is
+            classified as an acute-phase reactant.  The specific function of
+            this protein has not yet been determined; however, it may be
+            involved in aspects of immunosuppression. [provided by RefSeq, Jul
+            2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BU930416.1, BG616847.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1966682, SAMEA2142363
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000259396.9/ ENSP00000259396.8
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..201
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="9"
+                     /map="9q32"
+     Protein         1..201
+                     /product="alpha-1-acid glycoprotein 1 precursor"
+                     /note="alpha-1-acid glycoprotein 1; AGP 1; OMD 1;
+                     epididymis secretory sperm binding protein Li 153w"
+                     /calculated_mol_wt=21588
+     sig_peptide     1..18
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=1969
+     mat_peptide     19..201
+                     /product="Alpha-1-acid glycoprotein 1. /id=PRO_0000017860"
+                     /note="propagated from UniProtKB/Swiss-Prot (P02763.2)"
+                     /calculated_mol_wt=21588
+     Site            19
+                     /site_type="pyrrolidone-carboxylic-acid"
+                     /note="Pyrrolidone carboxylic acid.
+                     /evidence=ECO:0000269|PubMed:4711474; propagated from
+                     UniProtKB/Swiss-Prot (P02763.2)"
+     Region          21..193
+                     /region_name="lipocalin_AGP-like"
+                     /note="alpha1-acid glycoprotein and similar proteins;
+                     cd19451"
+                     /db_xref="CDD:381226"
+     Site            33
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:12754519,
+                     ECO:0000269|PubMed:14760718, ECO:0000269|PubMed:15084671,
+                     ECO:0000269|PubMed:15253437, ECO:0000269|PubMed:1567356,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:19838169,
+                     ECO:0000269|PubMed:22171320; propagated from
+                     UniProtKB/Swiss-Prot (P02763.2)"
+     Site            order(39,43,45,59,67,69,78,80,82,93,95,97,106..108,115,
+                     117,119,128,130,132,141,143,145)
+                     /site_type="other"
+                     /note="ligand binding cavity [chemical binding]"
+                     /db_xref="CDD:381226"
+     Site            56
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:1567356, ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:4603214; propagated from
+                     UniProtKB/Swiss-Prot (P02763.2)"
+     Site            72
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) (complex) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:15253437, ECO:0000269|PubMed:1567356,
+                     ECO:0000269|PubMed:16335952, ECO:0000269|PubMed:19838169;
+                     propagated from UniProtKB/Swiss-Prot (P02763.2)"
+     Site            93
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:15084671, ECO:0000269|PubMed:15253437,
+                     ECO:0000269|PubMed:1567356, ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:16740002, ECO:0000269|PubMed:19159218,
+                     ECO:0000269|PubMed:4603214; propagated from
+                     UniProtKB/Swiss-Prot (P02763.2)"
+     Site            103
+                     /site_type="glycosylation"
+                     /note="N-linked (GlcNAc...) asparagine.
+                     /evidence=ECO:0000269|PubMed:14760718,
+                     ECO:0000269|PubMed:1567356, ECO:0000269|PubMed:16335952,
+                     ECO:0000269|PubMed:19159218. /id=CAR_000170; propagated
+                     from UniProtKB/Swiss-Prot (P02763.2)"
+     CDS             1..201
+                     /gene="ORM1"
+                     /gene_synonym="A1AG1; AGP-A; AGP1; HEL-S-153w; ORM"
+                     /coded_by="NM_000607.4:37..642"
+                     /db_xref="CCDS:CCDS6803.1"
+                     /db_xref="GeneID:5004"
+                     /db_xref="HGNC:HGNC:8498"
+                     /db_xref="MIM:138600"
+ORIGIN      
+        1 malswvltvl sllplleaqi plcanlvpvp itnatldrit gkwfyiasaf rneeynksvq
+       61 eiqatffyft pnktedtifl reyqtrqdqc iynttylnvq rengtisryv ggqehfahll
+      121 ilrdtktyml afdvndeknw glsvyadkpe ttkeqlgefy ealdclripk sdvvytdwkk
+      181 dkceplekqh ekerkqeege s
+//
+

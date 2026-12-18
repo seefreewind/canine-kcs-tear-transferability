@@ -1,0 +1,95 @@
+LOCUS       XP_866352               1281 aa            linear   MAM 06-JAN-2021
+DEFINITION  dynactin subunit 1 isoform X2 [Canis lupus familiaris].
+ACCESSION   XP_866352
+VERSION     XP_866352.1
+DBLINK      BioProject: PRJNA12384
+DBSOURCE    REFSEQ: accession XM_861259.6
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_006599.4) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1281
+                     /organism="Canis lupus familiaris"
+                     /isolate="Tasha"
+                     /db_xref="taxon:9615"
+                     /chromosome="17"
+                     /sex="female"
+                     /breed="boxer"
+     Protein         1..1281
+                     /product="dynactin subunit 1 isoform X2"
+                     /calculated_mol_wt=141736
+     Region          29..94
+                     /region_name="CAP_GLY"
+                     /note="CAP-Gly domain; pfam01302"
+                     /db_xref="CDD:460154"
+     Region          <91..211
+                     /region_name="DUF4813"
+                     /note="Domain of unknown function (DUF4813); pfam16072"
+                     /db_xref="CDD:435117"
+     Region          220..>540
+                     /region_name="SMC_prok_B"
+                     /note="chromosome segregation protein SMC, common
+                     bacterial type; TIGR02168"
+                     /db_xref="CDD:274008"
+     Region          527..805
+                     /region_name="Dynactin"
+                     /note="Dynein associated protein; pfam12455"
+                     /db_xref="CDD:463591"
+     Region          <926..>1046
+                     /region_name="Smc"
+                     /note="Chromosome segregation ATPase Smc [Cell cycle
+                     control, cell division, chromosome partitioning]; COG1196"
+                     /db_xref="CDD:440809"
+     CDS             1..1281
+                     /gene="DCTN1"
+                     /coded_by="XM_861259.6:134..3979"
+                     /db_xref="GeneID:483106"
+                     /db_xref="VGNC:VGNC:39816"
+ORIGIN      
+        1 maqskrhmys rtpsgsrmss etsarplrvg srvevigkgh rgtvayvgat lfatgkwvgv
+       61 ildeakgknd gtvqgrkyft cdeghgifvr qsqiqvfedg adttspetpd ssaskvlkre
+      121 gtdstaktsk lrglkpkkap tarktttrrp kptrpastgv pgassslgps gsasagelss
+      181 sepstpaqtp laapiiptpa ltspgaappl pspskeeegl raqvrdleek letlrlkrae
+      241 dkaklkelek hkiqleqvqe wkskmqeqqa dlqrrlkear keakealeak erymeemadt
+      301 adaiematld kemaeeraes lqqevealke rvdelttdle ilkaeieekg sdgaassyql
+      361 kqleeqnarl kdalvrmrdl sssekqehvk lqklmekknq elevvrqqre rlqeelsqae
+      421 stidelkeqv daalgaeemv emltdrnlnl eekvrelret vgdleamnem ndelqenare
+      481 telelreqld magarvreaq krveaaqetv adyqqtikky rqltahlqdv nreltnqqea
+      541 sverqqqppp etfdfkikfa etkahakaie melrqmevaq anrhmsllta fmpdsflrpg
+      601 gdhdcvlvll lmprlickae lirkqaqekf elsencserp glrgaageql sfaaglvysl
+      661 sllqatlhry ehalsqcnvd vykkvgslyp emsahersld fliellhkdq ldetvnvepl
+      721 tkaikyyqhl ysihlaeqpe dstmqladhi kftqsaldcm svevgrlraf lqggqeasdi
+      781 alllrdlets csdirqfckk irrrmpgtda pgipaalafg pqvsdtlldc rkhltwvvav
+      841 lqevaaaaaq liaplaeneg lpvaaleela fkaseqiygt pssspyeclr qssnilistm
+      901 nklatamqeg eydaerppsk pppvelraaa lraeitdaeg lglkledret vikelkkslk
+      961 ikgeelsean vrlsllekkl dsaakdader iekvqtrlee tqallrkkek efeetmdalq
+     1021 adidqleaek aelkqrlnsq skrtieglrg pppsgiatlv sgiageeqqr ggapgqapgs
+     1081 vpgpglvkds plllqqisam rlhisqlqhe nsilkgaqmk aslaalpplh vaklspsphe
+     1141 gpdselaaga lyrktsqlle tlnqlsthth vvditrtspa akspsaqlle qvaqlkslsd
+     1201 tieklkdevl ketvsqrpga tvptdfatfp ssaflrakee qqddtvymgk vtfscaaglg
+     1261 qrhrlvltqe qlhqlhgrli s
+//
+

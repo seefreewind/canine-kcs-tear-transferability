@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC4951640",
+  "doi": "10.1038/srep29629",
+  "assets": [
+    {
+      "doi": "10.1038/srep29629",
+      "pmcid": "PMC4951640",
+      "path": "data/processed/gate1_5/curation/assets/PMC4951640/srep29629-s1.doc",
+      "name": "srep29629-s1.doc",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4951640/supplementaryFiles",
+      "sha256": "fa3105e4cc40c5237cbccf3136a4f1a4cb5dd38008a8923284ff0249ea0177b3",
+      "bytes": 743936
+    }
+  ],
+  "attempts": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4951640/supplementaryFiles",
+      "retrieved_utc": "2026-12-16T00:07:32.768831+00:00",
+      "status": 200,
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4951640/supplementaryFiles",
+      "content_type": "application/zip",
+      "bytes": 1270063,
+      "body_path": "data/processed/gate1_5/curation/cache/63d51f8eb019799746af.body",
+      "sha256": "b4b686fdf9b2c83a86f05938842185d73adac99a9c67e0e9f76666604ad18c0b"
+    }
+  ]
+}

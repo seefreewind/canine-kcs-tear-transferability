@@ -1,0 +1,284 @@
+LOCUS       NP_001231178             318 aa            linear   PRI 14-FEB-2026
+DEFINITION  DNA repair nuclease/redox regulator APEX1 [Homo sapiens].
+ACCESSION   NP_001231178
+VERSION     NP_001231178.1
+DBSOURCE    REFSEQ: accession NM_001244249.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 318)
+  AUTHORS   Vemulapalli,S., Hashemi,M., Chen,Y., Pramanik,S., Bhakat,K.K. and
+            Lyubchenko,Y.L.
+  TITLE     Nanoscale Interaction of Endonuclease APE1 with DNA
+  JOURNAL   Int J Mol Sci 25 (10), 5145 (2024)
+   PUBMED   38791183
+  REMARK    GeneRIF: Nanoscale Interaction of Endonuclease APE1 with DNA.
+REFERENCE   2  (residues 1 to 318)
+  AUTHORS   Cao,X., Zheng,J., Zhang,R., Sun,Y. and Zhao,M.
+  TITLE     Live-cell imaging of human apurinic/apyrimidinic endonuclease 1 in
+            the nucleus and nucleolus using a chaperone@DNA probe
+  JOURNAL   Nucleic Acids Res 52 (8), e41 (2024)
+   PUBMED   38554110
+  REMARK    GeneRIF: Live-cell imaging of human apurinic/apyrimidinic
+            endonuclease 1 in the nucleus and nucleolus using a chaperone@DNA
+            probe.
+REFERENCE   3  (residues 1 to 318)
+  AUTHORS   Du,Y., Zhou,Y., Yan,X., Pan,F., He,L., Guo,Z. and Hu,Z.
+  TITLE     APE1 inhibition enhances ferroptotic cell death and contributes to
+            hepatocellular carcinoma therapy
+  JOURNAL   Cell Death Differ 31 (4), 431-446 (2024)
+   PUBMED   38418695
+  REMARK    GeneRIF: APE1 inhibition enhances ferroptotic cell death and
+            contributes to hepatocellular carcinoma therapy.
+REFERENCE   4  (residues 1 to 318)
+  AUTHORS   Mao,S., Xie,C., Liu,Y., Zhao,Y., Li,M., Gao,H., Xiao,Y., Zou,Y.,
+            Zheng,Z., Gao,Y., Xie,J., Tian,B., Wang,L., Hua,Y. and Xu,H.
+  TITLE     Apurinic/apyrimidinic endodeoxyribonuclease 1 (APE1) promotes
+            stress granule formation via YBX1 phosphorylation in ovarian cancer
+  JOURNAL   Cell Mol Life Sci 81 (1), 113 (2024)
+   PUBMED   38436697
+  REMARK    GeneRIF: Apurinic/apyrimidinic endodeoxyribonuclease 1 (APE1)
+            promotes stress granule formation via YBX1 phosphorylation in
+            ovarian cancer.
+REFERENCE   5  (residues 1 to 318)
+  AUTHORS   Rostami,M., Yalin,S.F., Altiparmak,M.R. and Guven,M.
+  TITLE     Investigation of APE1 and OGG1 expression in chronic hemodialysis
+            patients
+  JOURNAL   Mol Biol Rep 51 (1), 144 (2024)
+   PUBMED   38236479
+  REMARK    GeneRIF: Investigation of APE1 and OGG1 expression in chronic
+            hemodialysis patients.
+REFERENCE   6  (residues 1 to 318)
+  AUTHORS   Harrison,L., Ascione,G., Menninger,J.C., Ward,D.C. and Demple,B.
+  TITLE     Human apurinic endonuclease gene (APE): structure and genomic
+            mapping (chromosome 14q11.2-12)
+  JOURNAL   Hum Mol Genet 1 (9), 677-680 (1992)
+   PUBMED   1284593
+REFERENCE   7  (residues 1 to 318)
+  AUTHORS   Robson,C.N., Hochhauser,D., Craig,R., Rack,K., Buckle,V.J. and
+            Hickson,I.D.
+  TITLE     Structure of the human DNA repair gene HAP1 and its localisation to
+            chromosome 14q 11.2-12
+  JOURNAL   Nucleic Acids Res 20 (17), 4417-4421 (1992)
+   PUBMED   1383925
+REFERENCE   8  (residues 1 to 318)
+  AUTHORS   Xanthoudakis,S., Miao,G., Wang,F., Pan,Y.C. and Curran,T.
+  TITLE     Redox activation of Fos-Jun DNA binding activity is mediated by a
+            DNA repair enzyme
+  JOURNAL   EMBO J 11 (9), 3323-3335 (1992)
+   PUBMED   1380454
+REFERENCE   9  (residues 1 to 318)
+  AUTHORS   Zhao,B., Grandy,D.K., Hagerup,J.M., Magenis,R.E., Smith,L.,
+            Chauhan,B.C. and Henner,W.D.
+  TITLE     The human gene for apurinic/apyrimidinic endonuclease (HAP1):
+            sequence and localization to chromosome 14 band q12
+  JOURNAL   Nucleic Acids Res 20 (15), 4097-4098 (1992)
+   PUBMED   1380694
+REFERENCE   10 (residues 1 to 318)
+  AUTHORS   Cheng,X.B., Bunville,J. and Patterson,T.A.
+  TITLE     Nucleotide sequence of a cDNA for an apurinic/apyrimidinic
+            endonuclease from HeLa cells
+  JOURNAL   Nucleic Acids Res 20 (2), 370 (1992)
+   PUBMED   1371347
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from CB139337.1, AK291100.1 and
+            AI554786.1.
+            
+            Summary: The APEX gene encodes the major AP endonuclease in human
+            cells. It encodes the APEX endonuclease, a DNA repair enzyme with
+            apurinic/apyrimidinic (AP) activity. Such AP activity sites occur
+            frequently in DNA molecules by spontaneous hydrolysis, by DNA
+            damaging agents or by DNA glycosylases that remove specific
+            abnormal bases. The AP sites are the most frequent pre-mutagenic
+            lesions that can prevent normal DNA replication. Splice variants
+            have been found for this gene; all encode the same protein.
+            Disruptions in the biological functions related to APEX are
+            associated with many various malignancies and neurodegenerative
+            diseases.[provided by RefSeq, Dec 2019].
+            
+            Transcript Variant: This variant (4) uses a donor splice site for
+            exon 1 downstream of that used by variant 3.
+            
+            Sequence Note: This RefSeq record was created from transcript and
+            genomic sequence data to make the sequence consistent with the
+            reference genome assembly. The genomic coordinates used for the
+            transcript record were based on transcript alignments.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR7346977.189097.1,
+                                           SRR5189658.144409.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            gene product(s) localized to mito. :: inferred from homology
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..318
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="14"
+                     /map="14q11.2"
+     Protein         1..318
+                     /product="DNA repair nuclease/redox regulator APEX1"
+                     /EC_number="3.1.11.2"
+                     /note="AP endonuclease class I; deoxyribonuclease
+                     (apurinic or apyrimidinic); AP lyase; DNA-(apurinic or
+                     apyrimidinic site) lyase; apurinic/apyrimidinic (abasic)
+                     endonuclease; protein REF-1; apurinic-apyrimidinic
+                     endonuclease 1; redox factor-1; APEX nuclease
+                     (multifunctional DNA repair enzyme) 1; DNA-(apurinic or
+                     apyrimidinic site) endonuclease"
+                     /calculated_mol_wt=35423
+     Region          1..60
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Region          2..33
+                     /region_name="Necessary for interaction with YBX1, binding
+                     to RNA, NPM1-dependent association with rRNA,
+                     endoribonuclease activity on abasic RNA and localization
+                     in the nucleoli. /evidence=ECO:0000269|PubMed:18809583"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Site            6
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, by EP300.
+                     /evidence=ECO:0000269|PubMed:14633989; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            7
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine, by EP300.
+                     /evidence=ECO:0000269|PubMed:14633989; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Region          8..13
+                     /region_name="Nuclear localization signal (NLS)"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Region          23..33
+                     /region_name="Necessary for interaction with NPM1 and for
+                     efficient rRNA binding"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Site            27
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000269|PubMed:20699270; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            31..32
+                     /site_type="cleavage"
+                     /note="Cleavage, by granzyme A; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            31
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000269|PubMed:20699270; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     mat_peptide     32..318
+                     /product="DNA repair nuclease/redox regulator APEX1,
+                     mitochondrial. /evidence=ECO:0000250. /id=PRO_0000402572"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+                     /calculated_mol_wt=32245
+     Site            32
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000269|PubMed:20699270; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            35
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0000269|PubMed:20699270; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            54
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Region          62..316
+                     /region_name="Ape1-like_AP-endo"
+                     /note="Human Ape1-like subfamily of the ExoIII family
+                     apurinic/apyrimidinic (AP) endonucleases; cd09087"
+                     /db_xref="CDD:197321"
+     Region          64..80
+                     /region_name="Nuclear export signal (NES)"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Site            order(68,70..74,78,96,98,103,127..128,171,174,210,212,222,
+                     224,226,229..230,266,268..270,276,278,280,282..283,309)
+                     /site_type="active"
+                     /db_xref="CDD:197321"
+     Site            order(68,70..74,78,96,98,103,127..128,171,174,210,212,222,
+                     224,226,229..230,266,268..270,276,278,280,282,309)
+                     /site_type="DNA binding"
+                     /note="DNA binding site [nucleotide binding]"
+                     /db_xref="CDD:197321"
+     Site            order(68,96,171,174,210,212,309)
+                     /site_type="other"
+                     /note="putative phosphate binding site [ion binding]"
+                     /db_xref="CDD:197321"
+     Site            order(68,96,171,210,212,283,308..309)
+                     /site_type="active"
+                     /note="putative catalytic site [active]"
+                     /db_xref="CDD:197321"
+     Site            order(70,96,308)
+                     /site_type="metal-binding"
+                     /note="metal binding site A [ion binding]"
+                     /db_xref="CDD:197321"
+     Site            order(171,174,210,212,230,266,280,282,309)
+                     /site_type="other"
+                     /note="AP binding site [nucleotide binding]"
+                     /db_xref="CDD:197321"
+     Site            197
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            order(210,212,309)
+                     /site_type="metal-binding"
+                     /note="metal binding site B [ion binding]"
+                     /db_xref="CDD:197321"
+     Site            212
+                     /site_type="other"
+                     /note="Transition state stabilizer.
+                     /evidence=ECO:0000269|PubMed:8932375; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            233
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine, by CDK5.
+                     /evidence=ECO:0000250|UniProtKB:P28352; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Site            283
+                     /site_type="other"
+                     /note="Important for catalytic activity.
+                     /evidence=ECO:0000269|PubMed:21762700,
+                     ECO:0000269|PubMed:9804799; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     Region          289..318
+                     /region_name="Mitochondrial targeting sequence (MTS)"
+                     /note="propagated from UniProtKB/Swiss-Prot (P27695.2)"
+     Site            309
+                     /site_type="other"
+                     /note="Interaction with DNA substrate; propagated from
+                     UniProtKB/Swiss-Prot (P27695.2)"
+     CDS             1..318
+                     /gene="APEX1"
+                     /gene_synonym="APE; APE1; APEN; APEX; APX; HAP1; REF1"
+                     /coded_by="NM_001244249.2:233..1189"
+                     /db_xref="CCDS:CCDS9550.1"
+                     /db_xref="GeneID:328"
+                     /db_xref="HGNC:HGNC:587"
+                     /db_xref="MIM:107748"
+ORIGIN      
+        1 mpkrgkkgav aedgdelrte peakksktaa kkndkeaage gpalyedppd qktspsgkpa
+       61 tlkicswnvd glrawikkkg ldwvkeeapd ilclqetkcs enklpaelqe lpglshqyws
+      121 apsdkegysg vgllsrqcpl kvsygigdee hdqegrviva efdsfvlvta yvpnagrglv
+      181 rleyrqrwde afrkflkgla srkplvlcgd lnvaheeidl rnpkgnkkna gftpqerqgf
+      241 gellqavpla dsfrhlypnt pyaytfwtym mnarsknvgw rldyfllshs llpalcdski
+      301 rskalgsdhc pitlylal
+//
+

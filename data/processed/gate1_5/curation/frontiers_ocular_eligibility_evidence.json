@@ -1,0 +1,26 @@
+{
+  "doi": "10.3389/fphar.2021.787193",
+  "source_path": "data/raw/pmc_papers/PMC8689002_ncbi.xml",
+  "source_sha256": "c98d9c811d8c97c2a77b769b488a909196c9a7dbe3cdb9efeeb64f44634e9e68",
+  "source_evidence": [
+    {
+      "section": "Patient Information and Sample Collection",
+      "quote": "We were exempt from ethics for the analysis done as all samples were commercially purchased or from de-identified patients and from biobank indicated below. Tears and washes were collected from Sjogren\u2019s syndrome (SS) patients and healthy controls (Table 1). All collection procedures were performed at the Centre for Ocular Research and Education, University of Waterloo, Ontario, Canada. SS patients were identified using the following criteria: Ocular Surface disease Index (OSDI) \u2265 23, non-invasive tear breakup time (NIBUT) < 10 s, and diagnosis of primary SS using the American European Consensus Criterion (Vitali et al., 2002). Healthy controls were identified using the following criteria: OSDI score <13, NIBUT \u226510 s, and has not been diagnosed with dry eye and does not use artificial tears, gels, or rewetting drops to relieve ocular symptoms. To collect tear, up to 5 \u00b5l of tears were collected from the inferior temporal tear meniscus, without corneal anesthesia, using a glass microcapillary tube. A maximum of 5 min of tear collection was allowed per eye. Tears were collected from both eyes and stored at \u221280\u00b0C. In total, tears were collected from 22 SS patients (20 female, 2 male, 60.0 \u00b1 16.5 years old, mean \u00b1 SD) and 20 healthy patients (13 female, 7 male, 31.2 \u00b1 11.4 years old, mean \u00b1 SD) (Table 1 and Supplementary Material)."
+    },
+    {
+      "section": "Quantitative Proteomics of Human Sjogren\u2019s Syndrome Tear",
+      "quote": "To assess the global proteome changes in Sjogren\u2019s syndrome (SS) patients, we collected tears of 4 SS patients and 4 healthy controls using glass microcapillary tube, and we performed a quantitative shotgun proteomics analysis (Figure 1A). Tear lysates were digested with trypsin and isotopically labeled. Healthy control tears were tagged with light formaldehyde (+28 Da) and SS patients\u2019 tears with heavy formaldehyde (+34 Da; Figure 1A). Data were analyzed using MaxQuant (Cox and Mann, 2008) (Cox et al., 2011) at a 1% false discovery rate (FDR), and data integration for pathway and gene ontology (GO) enrichment was performed with Metascape (Zhou et al., 2019), STRING-db (Szklarczyk et al., 2019) and PIGNON (Nadeau et al., 2021). For the data interpretation, we describe changes in abundance of proteins as log2 fold change (SS tears over healthy controls), which means log2 values > 0 represent proteins that were upregulated in SS tears, <0 represents downregulation. In the proteomics analysis (Supplementary Figure S1 and Supplementary Table S1), we identified 83 unique proteins that were upregulated in SS tears and 112 unique downregulated proteins. By using the online meta-analysis tool Metascape (https://metascape.org/), we identified several enriched pathways between SS and healthy control tears (Figure 1B, Supplementary Figure S2A,B). Some enriched pathways in SS tears include leukocyte transendothelial migration (CTSB, ITGB2, MMP9), protein-lipid complex remodeling (PSAP, PLTP, APOE, MPO) and collagen catabolic process (CST3, VIM, MMP8, TGM2, ITGB2, MMP9, CTSB) (Figure 1B, Supplementary Table S1). Conversely, some enriched pathways in the healthy control tears include glycolysis/gluconeogenesis and glycolysis in senescence (ENO1, ENO2, ALDOA, PGD, PGK1, PGAM1), amino acid metabolism (MDH2, IDH1, ALDH1A1, GLO1, PKM) and VEGFA-VEGFR2 signaling pathway (HSP90AA1, PRDX2, PRDX6, RAN) (Figure 1B, Supplementary Table S1). Although we identified key differences in pathway enrichment and GO terms, there was some overlap between the SS and healthy control tears (Figure 1C)."
+    }
+  ],
+  "disease_eligibility": "VERIFIED_OCULAR_DRY_EYE_PHENOTYPE",
+  "case_criteria": "OSDI>=23 AND NIBUT<10s AND primarySS AECG diagnosis",
+  "healthy_criteria": "OSDI<13 AND NIBUT>=10s AND no dryeye diagnosis/no artificial tears/gels/rewettingdrops",
+  "discovery_cases": 4,
+  "discovery_controls": 4,
+  "limitations": [
+    "No individual clinical scores for discovery4+4 published in cached text",
+    "Methods totals22SStear versus Table1 17SStear inconsistent; do not substitute either overall count for direct4+4 discovery",
+    "Source capillary tear/wash caption ambiguity and pooled supplementaryfigure label retained"
+  ],
+  "overall_collection_count_table1_quote": "TABLE 1Patient\u2019s information.Healthy controlsSjogren\u2019s syndrome Tears Number2017Age31.2 \u00b1 11.4 years old56.2 \u00b1 16.7 years oldSex13 females7 males15 females2 males Tear Washes Number2914Age34.1 \u00b1 14.2 years old59.5 \u00b1 12.0 years oldSex17 females12 males13 females1 male Saliva Number1030Age46.8 \u00b1 14.5 years old45.2 \u00b1 14.6 years oldSex5 females5 males22 females8 males"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "source": "EuropePMC",
+    "query": "(dog OR canine OR Canis) AND (tear OR lacrimal OR keratoconjunctivitis OR \"dry eye\") AND (proteom* OR \"mass spectrometry\")",
+    "hits": 958
+  },
+  {
+    "source": "EuropePMC",
+    "query": "(human OR \"Homo sapiens\") AND tear AND (\"dry eye\" OR Sjogren OR meibomian OR keratoconjunctivitis) AND (proteom* OR \"mass spectrometry\") AND FIRST_PDATE:[2015-01-01 TO 2026-12-13]",
+    "hits": 1426
+  },
+  {
+    "source": "EuropePMC",
+    "query": "AUTH_LAST:Winiarczyk AND tear",
+    "hits": 3
+  },
+  {
+    "source": "EuropePMC",
+    "query": "AUTH_LAST:Ritchoo AND FIRST_PDATE:[2022-01-01 TO 2022-12-31] AND tear",
+    "hits": 0
+  },
+  {
+    "source": "EuropePMC",
+    "query": "DOI:10.1016/j.jtos.2025.05.004",
+    "hits": 1
+  },
+  {
+    "source": "EuropePMC",
+    "query": "DOI:10.3390/ani16020160",
+    "hits": 1
+  },
+  {
+    "source": "EuropePMC",
+    "query": "DOI:10.14202/vetworld.2021.1711-1717",
+    "hits": 1
+  },
+  {
+    "source": "EuropePMC",
+    "query": "DOI:10.1111/vop.70223",
+    "hits": 1
+  },
+  {
+    "source": "PRIDE",
+    "query": "tear",
+    "hits": 97
+  },
+  {
+    "source": "PRIDE",
+    "query": "lacrimal",
+    "hits": 6
+  },
+  {
+    "source": "PRIDE",
+    "query": "keratoconjunctivitis",
+    "hits": 1
+  },
+  {
+    "source": "PRIDE",
+    "query": "dry eye",
+    "hits": 17
+  },
+  {
+    "source": "GEO",
+    "query": "(Canis lupus familiaris[Organism]) AND (dry eye OR keratoconjunctivitis OR lacrimal OR conjunctiva) AND gse[Entry Type]",
+    "hits": 1
+  },
+  {
+    "source": "GEO",
+    "query": "Homo sapiens[Organism] AND (dry eye OR Sjogren OR meibomian) AND (conjunctiva OR lacrimal OR ocular surface) AND gse[Entry Type]",
+    "hits": 22
+  }
+]

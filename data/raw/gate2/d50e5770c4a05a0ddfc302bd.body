@@ -1,0 +1,77 @@
+LOCUS       XP_016876859             418 aa            linear   PRI 10-NOV-2026
+DEFINITION  alpha-1-antitrypsin isoform X1 [Homo sapiens].
+ACCESSION   XP_016876859
+VERSION     XP_016876859.1
+DBLINK      BioProject: PRJNA168
+DBSOURCE    REFSEQ: accession XM_017021370.2
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_000014.9) annotated using gene prediction method: Gnomon,
+            supported by mRNA and EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI RefSeq
+            Annotation Status           :: Updated annotation
+            Annotation Name             :: GCF_000001405.40-RS_2026_11
+            Annotation Pipeline         :: NCBI Eukaryotic Genome Annotation
+                                           Pipeline (EGAP)
+            Annotation Software Version :: 10.6
+            Annotation Method           :: Best-placed RefSeq; Gnomon;
+                                           RefSeqFE; cmsearch; tRNAscan-SE
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            Annotation Date             :: 11/07/2026
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..418
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="14"
+     Protein         1..418
+                     /product="alpha-1-antitrypsin isoform X1"
+                     /calculated_mol_wt=46606
+     Region          50..417
+                     /region_name="serpinA1_A1AT"
+                     /note="serpin family A member 1, alpha-1-antitrypsin;
+                     cd02056"
+                     /db_xref="CDD:381012"
+     Site            order(51,55,59,62,68..70,72..79,123,127,214,231..234,
+                     236..237,240,244,253,264,267,270..281,284,287..288,291,
+                     296,308..313,315..316,362,371..373,386..401,403..415)
+                     /site_type="other"
+                     /note="trimer interface [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            order(248,304,377..385)
+                     /site_type="other"
+                     /note="trypsin binding site [polypeptide binding]"
+                     /db_xref="CDD:381012"
+     Site            368..393
+                     /site_type="other"
+                     /note="reactive center loop (RCL)"
+                     /db_xref="CDD:381012"
+     CDS             1..418
+                     /gene="SERPINA1"
+                     /gene_synonym="A1A; A1AT; AAT; alpha1AT; nNIF; PI; PI1;
+                     PRO2275"
+                     /coded_by="XM_017021370.2:423..1679"
+                     /db_xref="GeneID:5265"
+                     /db_xref="HGNC:HGNC:8941"
+                     /db_xref="MIM:107400"
+ORIGIN      
+        1 mpssvswgil llaglcclvp vslaedpqgd aaqktdtshh dqdhptfnki tpnlaefafs
+       61 lyrqlahqsn stniffspvs iatafamlsl gtkadthdei leglnfnlte ipeaqihegf
+      121 qellrtlnqp dsqlqlttgn glflseglkl vdkfledvkk lyhseaftvn fgdteeakkq
+      181 indyvekgtq gkivdlvkel drdtvfalvn yiffkgkwer pfevkdteee dfhvdqvttv
+      241 kvpmmkrlgm fniqhckkls swvllmkylg nataifflpd egklqhlene lthdiitkfl
+      301 enedrrsasl hlpklsitgt ydlksvlgql gitkvfsnga dlsgvteeap lklskavhka
+      361 vltidekgte aagamfleai pmsippevkf nkpfvflmie qntksplfmg kvvnptqk
+//
+

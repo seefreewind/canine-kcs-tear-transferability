@@ -1,0 +1,96 @@
+LOCUS       XP_038417636            1256 aa            linear   MAM 06-JAN-2021
+DEFINITION  dynactin subunit 1 isoform X9 [Canis lupus familiaris].
+ACCESSION   XP_038417636
+VERSION     XP_038417636.1
+DBLINK      BioProject: PRJNA643630
+DBSOURCE    REFSEQ: accession XM_038561708.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049238.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1256
+                     /organism="Canis lupus familiaris"
+                     /isolate="Mischka"
+                     /db_xref="taxon:9615"
+                     /chromosome="17"
+                     /sex="female"
+                     /tissue_type="blood"
+                     /breed="German Shepherd"
+     Protein         1..1256
+                     /product="dynactin subunit 1 isoform X9"
+                     /calculated_mol_wt=138792
+     Region          29..94
+                     /region_name="CAP_GLY"
+                     /note="CAP-Gly domain; pfam01302"
+                     /db_xref="CDD:460154"
+     Region          <101..>195
+                     /region_name="Herpes_BLLF1"
+                     /note="Herpes virus major outer envelope glycoprotein
+                     (BLLF1); pfam05109"
+                     /db_xref="CDD:282904"
+     Region          200..>520
+                     /region_name="SMC_prok_B"
+                     /note="chromosome segregation protein SMC, common
+                     bacterial type; TIGR02168"
+                     /db_xref="CDD:274008"
+     Region          507..785
+                     /region_name="Dynactin"
+                     /note="Dynein associated protein; pfam12455"
+                     /db_xref="CDD:463591"
+     Region          <906..>1026
+                     /region_name="Smc"
+                     /note="Chromosome segregation ATPase Smc [Cell cycle
+                     control, cell division, chromosome partitioning]; COG1196"
+                     /db_xref="CDD:440809"
+     CDS             1..1256
+                     /gene="DCTN1"
+                     /coded_by="XM_038561708.1:132..3902"
+                     /db_xref="GeneID:483106"
+                     /db_xref="VGNC:VGNC:39816"
+ORIGIN      
+        1 maqskrhmys rtpsgsrmss etsarplrvg srvevigkgh rgtvayvgat lfatgkwvgv
+       61 ildeakgknd gtvqgrkyft cdeghgifvr qsqiqvfedg adttspetpd ssaskvlkre
+      121 gtdstaktsk lptrpastgv pgassslgps gsasagelss sepstpaqtp laapiiptpa
+      181 ltspgaappl pspskeeegl raqvrdleek letlrlkrae dkaklkelek hkiqleqvqe
+      241 wkskmqeqqa dlqrrlkear keakealeak erymeemadt adaiematld kemaeeraes
+      301 lqqevealke rvdelttdle ilkaeieekg sdgaassyql kqleeqnarl kdalvrmrdl
+      361 sssekqehvk lqklmekknq elevvrqqre rlqeelsqae stidelkeqv daalgaeemv
+      421 emltdrnlnl eekvrelret vgdleamnem ndelqenare telelreqld magarvreaq
+      481 krveaaqetv adyqqtikky rqltahlqdv nreltnqqea sverqqqppp etfdfkikfa
+      541 etkahakaie melrqmevaq anrhmsllta fmpdsflrpg gdhdcvlvll lmprlickae
+      601 lirkqaqekf elsencserp glrgaageql sfaaglvysl sllqatlhry ehalsqcnvd
+      661 vykkvgslyp emsahersld fliellhkdq ldetvnvepl tkaikyyqhl ysihlaeqpe
+      721 dstmqladhi kftqsaldcm svevgrlraf lqggqeasdi alllrdlets csdirqfckk
+      781 irrrmpgtda pgipaalafg pqvsdtlldc rkhltwvvav lqevaaaaaq liaplaeneg
+      841 lpvaaleela fkaseqiygt pssspyeclr qssnilistm nklatamqeg eydaerppsk
+      901 pppvelraaa lraeitdaeg lglkledret vikelkkslk ikgeelsean vrlsllekkl
+      961 dsaakdader iekvqtrlee tqallrkkek efeetmdalq adidqleaek aelkqrlnsq
+     1021 skrtieglrg pppsgiatlv sgiagggapg qapgsvpgpg lvkdsplllq qisamrlhis
+     1081 qlqhensilk gaqmkaslaa lpplhvakls psphegpdse laagalyrkt sqlletlnql
+     1141 sththvvdit rtspaaksps aqlleqvaql kslsdtiekl kdevlketvs qrpgatvptd
+     1201 fatfpssafl rakeeqqddt vymgkvtfsc aaglgqrhrl vltqeqlhql hgrlis
+//
+

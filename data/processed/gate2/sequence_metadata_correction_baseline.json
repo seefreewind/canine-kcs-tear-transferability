@@ -1,0 +1,7 @@
+{
+  "predicted_epitope_segments.tsv": "3d5c0daf30ceac20228eec18d378a199f3fd8211d4cb49814bfa1d7230c94842",
+  "sequence_epitope_conservation.tsv": "5a8062fff5d94e6a72b363955b31f95de2aedd8cb9561147c968e2049edfda7a",
+  "sequence_epitope_conservation_summary.tsv": "6c1b3df8ae6d29dce088b722116b0a058e0ffcf5f7b76e890ea85ee54da4c8c5",
+  "sequence_property_profiles.tsv": "a50681f731509f585ac97f97a136efcacf9ddfb53f5e299de5df641d73752c55",
+  "sliding_15mer_conservation.tsv": "c7770dc59b0d6071da71bec78886c07a35a8eb7aa4af2e5e9f6bebf1c908c315"
+}

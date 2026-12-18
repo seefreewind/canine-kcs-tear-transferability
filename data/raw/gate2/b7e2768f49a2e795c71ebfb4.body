@@ -1,0 +1,285 @@
+LOCUS       NP_079005               1995 aa            linear   PRI 10-SEP-2026
+DEFINITION  myosin-14 isoform 2 [Homo sapiens].
+ACCESSION   NP_079005
+VERSION     NP_079005.3
+DBSOURCE    REFSEQ: accession NM_024729.4
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 1995)
+  AUTHORS   Duman,D., Ramzan,M., Subasioglu,A., Mutlu,A., Peart,L., Seyhan,S.,
+            Guo,S., Ila,K., Balta,B., Kalcioglu,M.T., Bademci,G. and Tekin,M.
+  TITLE     Identification of novel MYH14 variants in families with autosomal
+            dominant sensorineural hearing loss
+  JOURNAL   Am J Med Genet A 194 (6), e63563 (2024)
+   PUBMED   38352997
+  REMARK    GeneRIF: Identification of novel MYH14 variants in families with
+            autosomal dominant sensorineural hearing loss.
+REFERENCE   2  (residues 1 to 1995)
+  AUTHORS   Hiramatsu,K., Nishio,S.Y., Kitajiri,S.I., Kitano,T., Moteki,H.,
+            Usami,S.I. and On Behalf Of The Deafness Gene Study,Consortium.
+  TITLE     Prevalence and Clinical Characteristics of Hearing Loss Caused by
+            MYH14 Variants
+  JOURNAL   Genes (Basel) 12 (10), 1623 (2021)
+   PUBMED   34681017
+  REMARK    GeneRIF: Prevalence and Clinical Characteristics of Hearing Loss
+            Caused by MYH14 Variants.
+REFERENCE   3  (residues 1 to 1995)
+  AUTHORS   Weissenbruch,K., Grewe,J., Hippler,M., Fladung,M., Tremmel,M.,
+            Stricker,K., Schwarz,U.S. and Bastmeyer,M.
+  TITLE     Distinct roles of nonmuscle myosin II isoforms for establishing
+            tension and elasticity during cell morphodynamics
+  JOURNAL   Elife 10, e71888 (2021)
+   PUBMED   34374341
+  REMARK    GeneRIF: Distinct roles of nonmuscle myosin II isoforms for
+            establishing tension and elasticity during cell morphodynamics.
+REFERENCE   4  (residues 1 to 1995)
+  AUTHORS   Singh,R.R., McNamara,J.W. and Sadayappan,S.
+  TITLE     Mutations in myosin S2 alter cardiac myosin-binding protein-C
+            interaction in hypertrophic cardiomyopathy in a
+            phosphorylation-dependent manner
+  JOURNAL   J Biol Chem 297 (1), 100836 (2021)
+   PUBMED   34051236
+  REMARK    GeneRIF: Mutations in myosin S2 alter cardiac myosin-binding
+            protein-C interaction in hypertrophic cardiomyopathy in a
+            phosphorylation-dependent manner.
+REFERENCE   5  (residues 1 to 1995)
+  AUTHORS   Wang,M., Zhou,Y., Zhang,F., Fan,Z., Bai,X. and Wang,H.
+  TITLE     A novel MYH14 mutation in a Chinese family with autosomal dominant
+            nonsyndromic hearing loss
+  JOURNAL   BMC Med Genet 21 (1), 154 (2020)
+   PUBMED   32711451
+  REMARK    GeneRIF: A novel MYH14 mutation in a Chinese family with autosomal
+            dominant nonsyndromic hearing loss.
+REFERENCE   6  (residues 1 to 1995)
+  AUTHORS   Golomb,E., Ma,X., Jana,S.S., Preston,Y.A., Kawamoto,S.,
+            Shoham,N.G., Goldin,E., Conti,M.A., Sellers,J.R. and Adelstein,R.S.
+  TITLE     Identification and characterization of nonmuscle myosin II-C, a new
+            member of the myosin II family
+  JOURNAL   J Biol Chem 279 (4), 2800-2808 (2004)
+   PUBMED   14594953
+REFERENCE   7  (residues 1 to 1995)
+  AUTHORS   Leal,A., Endele,S., Stengel,C., Huehne,K., Loetterle,J.,
+            Barrantes,R., Winterpacht,A. and Rautenstrauss,B.
+  TITLE     A novel myosin heavy chain gene in human chromosome 19q13.3
+  JOURNAL   Gene 312, 165-171 (2003)
+   PUBMED   12909352
+REFERENCE   8  (residues 1 to 1995)
+  AUTHORS   Desjardins,P.R., Burkman,J.M., Shrager,J.B., Allmond,L.A. and
+            Stedman,H.H.
+  TITLE     Evolutionary implications of three novel members of the human
+            sarcomeric myosin heavy chain gene family
+  JOURNAL   Mol Biol Evol 19 (4), 375-393 (2002)
+   PUBMED   11919279
+REFERENCE   9  (residues 1 to 1995)
+  AUTHORS   Bement,W.M., Hasson,T., Wirth,J.A., Cheney,R.E. and Mooseker,M.S.
+  TITLE     Identification and overlapping expression of multiple
+            unconventional myosin genes in vertebrate cell types
+  JOURNAL   Proc Natl Acad Sci U S A 91 (14), 6549-6553 (1994)
+   PUBMED   8022818
+  REMARK    Erratum:[Proc Natl Acad Sci U S A. 1994 Nov 22;91(24):11767. doi:
+            10.1073/pnas.91.24.11767-c. PMID: 7972138]
+REFERENCE   10 (residues 1 to 1995)
+  AUTHORS   Shearer,A.E., Hildebrand,M.S., Odell,A.M. and Smith,R.J.H.
+  TITLE     Genetic Hearing Loss Overview
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301607
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AC020906.6, AY165122.1,
+            BC018933.2, AC010515.8, AB111886.1, AC008655.7 and BC007877.2.
+            
+            On Oct 19, 2006 this sequence version replaced NP_079005.2.
+            
+            Summary: This gene encodes a member of the myosin superfamily. The
+            protein represents a conventional non-muscle myosin; it should not
+            be confused with the unconventional myosin-14 (MYO14). Myosins are
+            actin-dependent motor proteins with diverse functions including
+            regulation of cytokinesis, cell motility, and cell polarity.
+            Mutations in this gene result in one form of autosomal dominant
+            hearing impairment. Multiple transcript variants encoding different
+            isoforms have been found for this gene. [provided by RefSeq, Dec
+            2011].
+            
+            Transcript Variant: This variant (2) lacks two alternate in-frame
+            exons in the 5' coding region, compared to variant 3. The resulting
+            isoform (2) lacks two separate segments in the motor domain,
+            compared to isoform 3.
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: SRR11853559.17540.1,
+                                           SRR11853564.14760.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1968540, SAMEA2142348
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1995
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="19"
+                     /map="19q13.33"
+     Protein         1..1995
+                     /product="myosin-14 isoform 2"
+                     /EC_number="5.6.1.8"
+                     /note="nonmuscle myosin heavy chain II-C; myosin, heavy
+                     polypeptide 14; myosin-14; MYH14 variant protein;
+                     non-muscle myosin heavy chain IIc; myosin heavy chain,
+                     non-muscle IIc; myosin, heavy chain 14, non-muscle"
+                     /calculated_mol_wt=227740
+     Region          1..46
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            2
+                     /site_type="acetylation"
+                     /note="N-acetylalanine. /evidence=ECO:0000269|Ref.4;
+                     propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            60
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Region          119..788
+                     /region_name="MYSc_Myh14_mammals"
+                     /note="class II myosin heavy chain 14 motor domain;
+                     cd14930"
+                     /db_xref="CDD:276893"
+     Site            order(146..154,198..205,251..261,478..483)
+                     /site_type="other"
+                     /note="ATP binding site [chemical binding]"
+                     /db_xref="CDD:276893"
+     Site            146..154
+                     /site_type="other"
+                     /note="purine-binding loop"
+                     /db_xref="CDD:276893"
+     Site            198..205
+                     /site_type="other"
+                     /note="P-loop"
+                     /db_xref="CDD:276893"
+     Site            251..261
+                     /site_type="other"
+                     /note="switch I region"
+                     /db_xref="CDD:276893"
+     Site            478..483
+                     /site_type="other"
+                     /note="switch II region"
+                     /db_xref="CDD:276893"
+     Site            order(507..518,521..530)
+                     /site_type="active"
+                     /note="relay loop [active]"
+                     /db_xref="CDD:276893"
+     Region          678..700
+                     /region_name="Actin-binding.
+                     /evidence=ECO:0000255|PROSITE-ProRule:PRU00782"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            720..729
+                     /site_type="other"
+                     /note="SH1 helix"
+                     /db_xref="CDD:276893"
+     Site            order(732..748,773..788)
+                     /site_type="other"
+                     /note="converter subdomain"
+                     /db_xref="CDD:276893"
+     Region          865..1945
+                     /region_name="Myosin_tail_1"
+                     /note="Myosin tail; pfam01576"
+                     /db_xref="CDD:460256"
+     Site            1194
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Region          1371..1415
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Region          1592..1623
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Region          1905..1942
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Region          1958..1995
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            1969
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:21406692,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            1980
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            1983
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     Site            1989
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:21406692,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (Q7Z406.2)"
+     CDS             1..1995
+                     /gene="MYH14"
+                     /gene_synonym="DFNA4; DFNA4A; FP17425; MHC16; MYH17;
+                     myosin; NMHC II-C; NMHC-II-C; PNMHH"
+                     /coded_by="NM_024729.4:54..6041"
+                     /note="isoform 2 is encoded by transcript variant 2"
+                     /db_xref="CCDS:CCDS59411.1"
+                     /db_xref="GeneID:79784"
+                     /db_xref="HGNC:HGNC:23212"
+                     /db_xref="MIM:608568"
+ORIGIN      
+        1 maavtmsvpg rkapprpgpv peaaqpflft prgpsagggp gsgtspqvew tarrlvwvps
+       61 elhgfeaaal rdegeeeaev elaesgrrlr lprdqiqrmn ppkfskaedm aeltclneas
+      121 vlhnlreryy sgliytysgl fcvvinpykq lpiyteaive myrgkkrhev pphvyavteg
+      181 ayrsmlqdre dqsilctges gagktentkk viqylahvas spkgrkepgv pgelerqllq
+      241 anpileafgn aktvkndnss rfgkfirinf dvagyivgan ietylleksr airqakdecs
+      301 fhifyqllgg ageqlkadll lepcshyrfl tngpssspgq erelfqetle slrvlgfshe
+      361 eiismlrmvs avlqfgnial krerntdqat mpdntaaqkl crllglgvtd fsralltpri
+      421 kvgrdyvqka qtkeqadfal ealakatyer lfrwlvlrln raldrsprqg asflgildia
+      481 gfeifqlnsf eqlcinytne klqqlfnhtm fvleqeeyqr egipwtfldf gldlqpcidl
+      541 ierpanppgl lalldeecwf pkatdksfve kvaqeqgghp kfqrprhlrd qadfsvlhya
+      601 gkvdykanew lmknmdplnd nvaallhqst drltaeiwkd vegivgleqv sslgdgppgg
+      661 rprrgmfrtv gqlykeslsr lmatlsntnp sfvrcivpnh ekragklepr lvldqlrcng
+      721 vlegiricrq gfpnrilfqe frqryeiltp naipkgfmdg kqacekmiqa leldpnlyrv
+      781 gqskiffrag vlaqleeerd lkvtdiivsf qaaargylar rafqkrqqqq salrvmqrnc
+      841 aaylklrhwq wwrlftkvkp llqvtrqdev lqaraqelqk vqelqqqsar evgelqgrva
+      901 qleeerarla eqlraeaelc aeaeetrgrl aarkqelelv vselearvge eeecsrqmqt
+      961 ekkrlqqhiq eleahleaee garqklqlek vtteakmkkf eedlllledq nsklskerkl
+     1021 ledrlaefss qaaeeeekvk slnklrlkye atiadmedrl rkeekgrqel eklkrrldge
+     1081 sselqeqmve qqqraeelra qlgrkeeelq aalaraedeg garaqllksl reaqaalaea
+     1141 qedleserva rtkaekqrrd lgeelealrg eledtldstn aqqelrskre qevtelkktl
+     1201 eeetriheaa vqelrqrhgq algelaeqle qarrgkgawe ktrlaleaev selraelssl
+     1261 qtarqegeqr rrrlelqlqe vqgragdger araeaaeklq raqaelenvs galneaeskt
+     1321 irlskelsst eaqlhdaqel lqeetrakla lgsrvramea eaaglreqle eeaaarerag
+     1381 relqtaqaql sewrrrqeee agaleageea rrraareaea ltqrlaekte tvdrlergrr
+     1441 rlqqelddat mdleqqrqlv stlekkqrkf dqllaeekaa vlraveerer aeaegrerea
+     1501 ralsltrale eeqeareele rqnralrael eallsskddv gksvhelera crvaeqaand
+     1561 lraqvteled eltaaedakl rlevtvqalk tqherdlqgr deageerrrq lakqlrdaev
+     1621 erdeerkqrt lavaarkkle geleelkaqm asagqgkeea vkqlrkmqaq mkelwrevee
+     1681 trtsreeifs qnresekrlk gleaevlrlq eelaasdrar rqaqqdrdem adevangnls
+     1741 kaaileekrq legrlgqlee eleeeqsnse llndryrkll lqveslttel saersfsaka
+     1801 esgrqqlerq iqelrgrlge edagararhk mtiaaleskl aqaeeqleqe trerilsgkl
+     1861 vrraekrlke vvlqveeerr vadqlrdqle kgnlrvkqlk rqleeaeeea sraqagrrrl
+     1921 qreledvtes aesmnrevtt lrnrlrrgpl tfttrtvrqv frleegvasd eeaeeaqpgs
+     1981 gpspepegsp pahpq
+//
+

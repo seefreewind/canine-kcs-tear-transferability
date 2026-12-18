@@ -1,0 +1,9 @@
+Triage Category,Context Risk,Targets (n)*,Sequence Risk,Example Targets,Recommended Verification Path
+CAT2,Moderate,1,Moderate,ALB,"Calibrate in canine tears; retain sampling, subtype and concentration context before inferring output."
+CAT2,NA,6,NA,"HSPB1, KRT1, KRT5, LTF, LYZ, S100A12",Resolve mature-chain annotation; use dog-validated reagents or targeted MS. Cross-reactivity requires direct testing.
+CAT3,High,4,High,"CFH, DMBT1, ORM1, PIP",Prefer dog-specific reagents or targeted MS; human-reagent cross-reactivity remains unvalidated.
+CAT3,Low,1,Low,PDIA4,"Verify canine-matrix binding, spike recovery, precision and dilution parallelism; disease response remains untested."
+CAT3,Moderate,2,Moderate,"MMP9, SERPINA1","Prefer dog-validated reagents or targeted MS; verify recovery, precision and dilution parallelism."
+CAT3,NA,23,NA,"ANXA1, APEX1, C3, DCTN1, GLOD4 (5 of 23 targets; full list in Figure 5 and Supplementary S5)",Resolve protein bridges and mature-chain annotation; verify canine disease response and retain NA.
+CAT4,High,2,"High (1), NA (1)","IgG, LCN1","Resolve gene aliases or IgG chain identity, then use species- and chain-qualified reagents."
+CAT5,High,2,NA,"OPRPN, PRR4",Verify canine target identity before transfer; annotation gaps do not establish biological absence.

@@ -1,0 +1,229 @@
+{
+  "doi": "10.3390/ani16020160",
+  "pmcid": "PMC12837657",
+  "review_scope": "Gate 0.6 Task 0.6.3 precise semantic re-review",
+  "source": {
+    "path": "data/raw/pmc_papers/PMC12837657_ncbi.xml",
+    "sha256": "5472b20e15a409bd416639fc35184492c311d970bde589dd576d6608dead8d93"
+  },
+  "supplement_sources": [
+    {
+      "path": "mineru_output/yogo2026/fallback.md",
+      "sha256": "0f08fb5943b7185a807c2b46084b44d4f8d5e836f2aff906e0b19bd121cfeec2"
+    },
+    {
+      "path": "manifests/mineru_yogo.log",
+      "sha256": "7fdbbafe688c1728c562f13cbdd28b3597040051cfba921059ec6fa0428c1d03"
+    },
+    {
+      "path": "data/raw/supplements_v2/10_3390_ani16020160/a40e0571_animals-4018029-supplementary.pdf",
+      "sha256": "580857b1ca275e816bc13d7a78ca67f612371453fe8013e803dc09be0aabb085"
+    }
+  ],
+  "sample_metadata": {
+    "n_cases": 7,
+    "n_controls": 5,
+    "biological_unit": "dog",
+    "breed": "Beagle",
+    "subtype": "Canine-KCS",
+    "sampling": "STT strip in ventral conjunctival fornix for 1 min; PBS extraction",
+    "platform": "2DE normalized spot volumes (PDQuest7.3.1), ImageJ1.49 validation, MALDI-TOF peptide mass fingerprinting",
+    "normalization": "relative normalized spot volume; total protein concentration separately measured by UV280 after TCA precipitation",
+    "contrast": "Disease vs. Healthy Control",
+    "threshold_note": "Methods >=4-fold spot threshold is not a reported individual protein FC; Mascot p<0.05 is identification significance, not expression p."
+  },
+  "proteins": [
+    {
+      "protein_id_raw": "P49822",
+      "protein_name_raw": "Serum albumin",
+      "direction": "UP",
+      "evidence_type": "Explicit named KCS versus control direction, Results 3.3; qualitative",
+      "fold_change": null,
+      "log2fc": null,
+      "p_value": null,
+      "adj_p_value": null,
+      "is_significant": null
+    },
+    {
+      "protein_id_raw": "Q9XSJ6",
+      "protein_name_raw": "Lactotransferrin isoform 1",
+      "direction": "UP",
+      "evidence_type": "Explicit named KCS versus control direction, Results 3.3; qualitative",
+      "fold_change": null,
+      "log2fc": null,
+      "p_value": null,
+      "adj_p_value": null,
+      "is_significant": null
+    },
+    {
+      "protein_id_raw": "A0A5F4C7V2",
+      "protein_name_raw": "Immunoglobulin gamma heavy chain C",
+      "direction": "UP",
+      "evidence_type": "Explicit named KCS versus control direction, Results 3.3; qualitative",
+      "fold_change": null,
+      "log2fc": null,
+      "p_value": null,
+      "adj_p_value": null,
+      "is_significant": null
+    },
+    {
+      "protein_id_raw": "O18873",
+      "protein_name_raw": "Major allergen Can f 1",
+      "direction": null,
+      "evidence_type": "Identification only; no unambiguous named direction",
+      "fold_change": null,
+      "log2fc": null,
+      "p_value": null,
+      "adj_p_value": null,
+      "is_significant": null
+    },
+    {
+      "protein_id_raw": "P81708",
+      "protein_name_raw": "Lysozyme C, milk isozyme",
+      "direction": null,
+      "evidence_type": "Identification only; no unambiguous named direction. Discussion downregulation is attributed to Sussadee et al., not this cohort.",
+      "fold_change": null,
+      "log2fc": null,
+      "p_value": null,
+      "adj_p_value": null,
+      "is_significant": null
+    }
+  ],
+  "total_tear_measurements": {
+    "concentration_mg_mL": {
+      "KCS_mean": 30.7,
+      "KCS_sd": 13.5,
+      "healthy_mean": 11.5,
+      "healthy_sd": 1.8,
+      "test": "Mann-Whitney U",
+      "p_value": "<0.032",
+      "source": "Results 3.1"
+    },
+    "STT_mm_min": {
+      "KCS_mean": 5.4,
+      "KCS_sd": 1.8,
+      "healthy_mean": 22.9,
+      "healthy_sd": 5.6,
+      "source": "Results 3.1 and Table 2"
+    },
+    "estimated_total_flux": {
+      "KCS_relative": 0.64,
+      "healthy_relative": 1.0,
+      "type": "STT-derived relative volume times relative total concentration; estimated proxy, not directly measured secretion",
+      "statistical_test": null,
+      "source": "Table 2 note explicitly descriptive, no statistical analysis"
+    }
+  },
+  "low_mass_signals": {
+    "mz_ranges": [
+      [
+        4400,
+        4700
+      ],
+      [
+        5500,
+        5750
+      ]
+    ],
+    "KCS_direction": "reduced or absent",
+    "identity": "unidentified; proline-rich-protein-like interpretation only",
+    "not_assignable_to": [
+      "LYZ",
+      "Can f 1",
+      "PRR4",
+      "OPRPN"
+    ],
+    "reason": "No peptide/protein assignment supplied for these signals; LYZ theoretical 14472 Da and Can f 1 19248 Da exceed 10000 Da acquisition upper limit."
+  },
+  "supplement_assessment": "15-page original 2DE gel images; MinerU failed and documented fallback Markdown used. No named protein quantitative table or additional explicit direction recovered.",
+  "frozen_cohort": {
+    "path": "data/processed/curated_cohorts/Yogo2026_KCS_direction.tsv",
+    "sha256": "2a8306f9045a141ce742eccdfb0312ae9aa2c4e70470bdaefaed710b359606d5"
+  },
+  "old_rows": 3,
+  "new_qualifying_rows": 0,
+  "source_input_changed": false,
+  "v2_cohort_action": "No revised table created: the three already curated qualitative UP rows remain the complete named-direction set.",
+  "evidence_paragraphs": [
+    {
+      "section": "2.1. Animals and Diagnostic Criteria",
+      "source_quote": "Tear samples were obtained from 12 beagle dogs—5 clinically healthy dogs and 7 client-owned dogs diagnosed with KCS. To minimize breed-related variability in tear proteomic profiles, both the healthy control group and the KCS group were restricted to Beagles. This breed was selected because it is commonly used in ophthalmic research and allows controlled comparison by reducing genetic and anatomical heterogeneity."
+    },
+    {
+      "section": "2.1. Animals and Diagnostic Criteria",
+      "source_quote": "Healthy controls were required to exhibit Schirmer tear test (STT) values ≥ 15 mm/min and no ocular abnormalities on slit-lamp biomicroscopy (SL-15, Kowa Optimed, Inc., Tokyo, Japan) [13]. Dogs with KCS were included if they presented with chronic conjunctivitis, mucopurulent discharge, and STT values ≤ 10 mm/min in at least one eye. None of the enrolled dogs received topical or systemic immunosuppressive treatment for at least two weeks prior to tear collection."
+    },
+    {
+      "section": "2.1. Animals and Diagnostic Criteria",
+      "source_quote": "All procedures were performed in accordance with institutional animal care and use guidelines, and informed owner consent was obtained. No intermediate or borderline tear-deficient group was included, as this study focused on comparing clearly defined physiological extremes (clinically healthy eyes versus established KCS) to improve the resolution of structural proteomic differences using 2DE."
+    },
+    {
+      "section": "2.2. Tear Collection and Protein Concentration Measurement",
+      "source_quote": "Tears were collected using sterile STT strips (Ayumi Pharmaceutical Corporation, Tokyo, Japan), placed in the ventral conjunctival fornix for 1 min. The wetted portion of each strip was excised, immediately frozen at −80 °C, and later extracted in phosphate-buffered saline. Total protein concentration was determined spectrophotometrically using a NanoDrop ND-1000 (Thermo Fisher Scientific, Waltham, MA, USA; originally developed by NanoDrop Technologies, Wilmington, DE, USA) at 280 nm, following trichloroacetic acid (TCA) precipitation and resuspension in urea/thiourea buffer."
+    },
+    {
+      "section": "2.3. Two-Dimensional Electrophoresis (2DE)",
+      "source_quote": "Extracted proteins were separated using 2DE as per established protocols [14]. In brief, isoelectric focusing (IEF) was performed using 7 cm Immobiline DryStrips (pH 3–11 nonlinear; GE Healthcare, Chicago, IL, USA) in the first dimension, followed by SDS-PAGE in the second dimension [14,15]. Gels were silver-stained and scanned using a high-resolution flatbed scanner. Gel images were analyzed using PDQuest software version 7.3.1 (Bio-Rad Laboratories, Hercules, CA, USA) to generate a master gel and quantify normalized spot volumes. Spots with ≥4-fold differences in abundance between groups were considered differentially expressed. Relative intensity changes were independently verified using ImageJ software (Version 1.49) (NIH, Bethesda, MD, USA) [16]."
+    },
+    {
+      "section": "2.4. In-Gel Digestion and Protein Identification",
+      "source_quote": "MALDI-TOF-based peptide mass fingerprinting (PMF) primarily provides qualitative protein identification rather than absolute quantification and is therefore best suited for detecting robust compositional shifts rather than subtle changes in protein abundance."
+    },
+    {
+      "section": "2.4. In-Gel Digestion and Protein Identification",
+      "source_quote": "Differentially expressed protein spots were excised, destained, and subjected to in-gel tryptic digestion. The resulting tryptic peptide extracts were desalted and concentrated using ZipTip C18 tips (Millipore, Billerica, MA, USA) and then eluted. The eluates were then mixed with 2 µL of matrix solution (saturated α-cyano-4-hydroxycinnamic acid in 50% acetonitrile, 0.1% trifluoroacetic acid), deposited onto a MALDI target plate, and subjected to MALDI-TOF MS [17,18] on a Voyager-DE STR system (Applied Biosystems, Foster City, CA, USA) operating in reflector mode. Mass spectra were calibrated using a peptide calibration standard, and protein identification was performed by PMF against the Swiss-Prot and NCBInr databases (taxonomy: Canis familiaris) using the Mascot search engine (Matrix Science, London, UK). Identified proteins were accepted only when at least two unique peptides matched, sequence coverage exceeded 20%, and Mascot scores surpassed the significance threshold (p < 0.05). For proteins with borderline coverage (20–30%), additional verification was conducted by confirming agreement between observed and theoretical peptide masses and by evaluating biological plausibility within the established canine tear proteome."
+    },
+    {
+      "section": "3.1. Tear Production and Total Protein Concentration",
+      "source_quote": "Healthy beagles showed STT values of 22.9 ± 5.6 mm/min, whereas dogs with KCS exhibited STT values of 5.4 ± 1.8 mm/min, consistent with the diagnostic threshold used for inclusion. Total tear protein concentration, determined by UV absorbance at 280 nm was significantly higher in the KCS group (30.7 ± 13.5 mg/mL) than in the healthy controls (11.5 ± 1.8 mg/mL; Mann–Whitney U test, p < 0.032; Table 1)."
+    },
+    {
+      "section": "3.1. Tear Production and Total Protein Concentration",
+      "source_quote": "Although the dogs in the KCS group exhibited significantly higher total tear protein concentration (30.7 ± 13.5 mg/mL) than healthy dogs (11.5 ± 1.8 mg/mL), their overall tear production rate was markedly reduced (5.4 ± 1.8 vs. 22.9 ± 5.6 mm/min)."
+    },
+    {
+      "section": "3.1. Tear Production and Total Protein Concentration",
+      "source_quote": "When tear volume and protein concentration were integrated, the estimated total protein flux per minute in the KCS group was approximately 0.64 relative to that of the healthy controls (set as 1.00; Table 2). This indicates that overall tear protein output was reduced despite the elevated protein concentration. This pattern suggests that, although protein concentration increased—likely due to tear film dehydration and the presence of serum-derived proteins—the total secreted protein output was diminished in the KCS group, reflecting the combined effects of aqueous deficiency and compositional remodeling of the tear film."
+    },
+    {
+      "section": "3.1. Tear Production and Total Protein Concentration",
+      "source_quote": "Statistical testing was limited to total tear protein concentration and STT values, as this study was not designed for quantitative inter-protein comparison; Table 2 and Table 3, therefore, present descriptive and structural comparisons only."
+    },
+    {
+      "section": "3.2. Disease-Associated Protein Spot Changes Revealed by 2DE",
+      "source_quote": "Figure 1 shows the discrete spot patterns of tear proteins from both the KCS and control groups, as resolved by 2DE. Image analysis using PDQuest software (version 7.3.1) generated a master gel incorporating all consistently detected spots (Figure 2). When the preset threshold of ≥4-fold difference in normalized spot volume was applied, multiple protein spots were found to differ between groups. Compared to the healthy controls, the KCS group exhibited increased intensity in several high-molecular-weight (HMW) spots and markedly reduced intensity in LMW spots. Quantitative cross-validation, carried out on 11 consensus spots (labeled i–xi on the master map) using ImageJ software (Version 1.49) (area × intensity as a proxy for abundance), confirmed the directional changes highlighted by PDQuest analysis (Figure 3)."
+    },
+    {
+      "section": "3.2. Disease-Associated Protein Spot Changes Revealed by 2DE",
+      "source_quote": "The biological functions and major roles of the proteins identified by MALDI-TOF-MS are summarized in Table 4, highlighting their involvement in immune defense, antimicrobial activity, and tear film homeostasis."
+    },
+    {
+      "section": "3.3. Protein Identification by PMF",
+      "source_quote": "PMF of the mass spectra—obtained via MALDI-TOF MS of tryptic digests from differential spots excised from 2D gels—against Swiss-Prot/NCBInr (taxonomy: Canis familiaris) resulted in the identification of 5 proteins. These included serum albumin (coverage 37.0%; theoretical 68,605 Da/pI 5.5), lactotransferrin isoform 1 (43.6%; 77,296 Da/pI 8.6), immunoglobulin (Ig) gamma heavy chain C (25.3%; 51,843 Da/pI 6.2), major allergen Can f 1 (58.6%; 19,248 Da/pI 5.9), and lysozyme C, milk isozyme (36.4%; 14,472 Da/pI 8.6) (Table 3). Notably, albumin, lactotransferrin, and Ig heavy chain were up-regulated in KCS samples compared to the controls, aligning with the increased intensity of HMW spots observed on the 2DE gels (Figure 2)."
+    },
+    {
+      "section": "3.4. LMW Peptide Profiling of Neat Tear Samples by MALDI-TOF MS",
+      "source_quote": "MALDI-TOF MS of desalted neat (pre-TCA) tear samples—carried out in linear mode (acquisition 500–10,000 Da) to identify small tear proteins and peptides—revealed prominent peaks at m/z 4400–4700 and m/z 5500–5750 in the healthy controls. However, these signals were markedly reduced or absent in the KCS samples. This selective loss of LMW signals in the KCS-affected dogs is congruent with the diminished staining observed in the lower gel regions and suggests depletion of proline-rich protein-like species and other small tear proteins during KCS."
+    },
+    {
+      "section": "3.5. Summary of Compositional Shifts",
+      "source_quote": "Integration of quantitative concentration data with 2D/PMF and LMW MALDI profiles revealed that tears from KCS-affected eyes are characterized by (i) increased overall protein concentration despite reduced aqueous flow, (ii) relative enrichment of HMW proteins (albumin, lactotransferrin, and Ig heavy chain), and (iii) reduction or loss of LMW proteins (<10 kDa), collectively indicating qualitative remodeling of the tear proteome in dogs affected by KCS."
+    },
+    {
+      "section": "4. Discussion",
+      "source_quote": "This study investigated the tear proteome of dogs affected by KCS and compared it with that of healthy controls. Five proteins were identified as differentially expressed: serum albumin, lactotransferrin isoform 1, Ig gamma heavy chain C, major allergen Can f 1, and lysozyme C. The biological functions of these differentially expressed proteins are summarized in Table 4, demonstrating a predominant enrichment of immune-related and antimicrobial components in dogs with KCS. In tear samples of the KCS-affected group, HMW proteins were upregulated, whereas LMW protein (<10 kDa, proline-rich protein-like) were reduced or completely absent. These findings suggest that both the composition and structural distribution of tear proteins are altered in dogs with KCS, suggesting that this disorder affects not only tear quantity but also its molecular quality."
+    },
+    {
+      "section": "4. Discussion",
+      "source_quote": "The total tear protein concentration was significantly higher in the dogs with KCS (30.7 ± 13.5 mg/mL) than in the healthy dogs (11.5 ± 1.8 mg/mL). This pattern contrasts with findings pertaining to human nonautoimmune dry eye, where total protein levels have been shown to decrease. For instance, Versura et al. reported significantly lower total tear protein concentrations in patients with evaporative or age-related dry eye than in healthy individuals (9.89 ± 2.28 vs. 6.44 ± 2.1 mg/mL), while also identifying lysozyme-C (LYS-C), lactoferrin (LACTO), tear lipocalin-1 (LIPOC-1), zinc-alpha-2-glycoprotein (ZAG-2), transferrin (TRANSF), and serum albumin (ALB) as the predominant tear proteins [22]."
+    },
+    {
+      "section": "4. Discussion",
+      "source_quote": "Previous proteomic investigations in healthy dogs have identified major canine allergen (MCA), serum albumin, the UPF0557 protein C10orf119 homolog, collagen alpha-2(I) chain, tyrosine-protein kinase Fer, keratin type II cytoskeletal protein, beta-crystallin B2, interleukin-6, and desmin as principal components of the canine tear film [8]. More recently, Winiarczyk et al. used MALDI-TOF MS to analyze tear samples from healthy male and female dogs and reported sex-related variations in tear protein composition [10]. While their work focused on physiological variations in healthy dogs, the present study furthers understanding in this field by highlighting disease-associated alterations in the tear proteome. In addition to confirming the presence of several previously reported proteins—including albumin, lactotransferrin, and lysozyme—in the tear proteome, we demonstrated that these proteins were differentially expressed during KCS. Notably, the increased abundance of albumin, lactotransferrin, and Ig heavy chain is indicative of an inflammatory response and heightened permeability of the ocular surface barrier [20]. These findings align with human studies where ALB, LACTO, and LIPOC-1 have been recognized as early indicators of ocular surface diseases [22]. It should be noted that protein identification via MALDI-TOF-based PMF is inherently qualitative and may yield limited sequence coverage for certain proteins. Even so, the concordance of peptide mass patterns, together with the biological plausibility of the detected proteins, supports the reliability of these identifications."
+    },
+    {
+      "section": "4. Discussion",
+      "source_quote": "The present results are consistent with, yet distinct from, previous canine studies. Sussadee et al. analyzed tear samples from dogs with KCS using LC–MS/MS and reported upregulation of proteins such as heat shock protein beta-1, S100-A12, and keratin type II cytoskeletal 1 and 5, along with downregulation of lysozyme [28]. Partial normalization was observed after cyclosporine treatment. Unlike their quantitative proteomic approach, our study used 2DE to resolve tear proteins by molecular weight and isoelectric point, enabling a direct comparison of protein composition between healthy and KCS-affected dogs."
+    }
+  ]
+}

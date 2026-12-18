@@ -1,0 +1,4467 @@
+{
+  "task": "Gate1.4 Compartment / concentration-flow proxy decoupling",
+  "annotation_rules": {
+    "version": "1.0",
+    "allowed_fields": [
+      "SUBCELLULAR LOCATION",
+      "TISSUE SPECIFICITY",
+      "KEYWORD"
+    ],
+    "regex": {
+      "Plasma": "\\b(?:blood\\s+plasma|serum|plasma(?!\\s+(?:membrane|cell|cells|membranes)\\b))\\b",
+      "Lacrimal": "\\b(?:lacrimal|lachrymal|lachrimal|tear|tears|tear[- ]film)\\b",
+      "Ocular": "\\b(?:ocular|cornea|corneal|conjunctiva|conjunctival|meibomian|eye|eyes|retina|retinal|lens|lenses)\\b"
+    },
+    "case_insensitive": true,
+    "gene_symbol_hardcoding": false,
+    "priority_for_single_display": [
+      "Lacrimal",
+      "Ocular",
+      "Plasma",
+      "Other"
+    ],
+    "statistics_membership": "Full multi-label set; display priority does not alter counts. Plasma and Lacrimal memberships can overlap.",
+    "Other_definition": "No explicit rule match or missing cached entry; not evidence of absent secretion.",
+    "Lacrimal_definition": "Explicit lacrimal/lachrymal or tear-fluid association; presence in tears alone is not exclusive lacrimal-gland production.",
+    "Plasma_definition": "Explicit plasma/serum association, which may include disease-associated detection; not proof of serum leakage.",
+    "cross_species_limit": "Human ortholog associations are annotation transfer only, never measured canine expression or proven tissue origin.",
+    "source_for_strict": "human_canonical_uniprot; Tier1/Tier2 gene-level orthology including one:many/cardinality-unspecified, relations retained",
+    "source_for_nonstrict_L2": "Native canonical protein/raw single accession only; descriptive layer excluded from strict statistical comparisons"
+  },
+  "input_counts": {
+    "selected_annotation_rows": 420,
+    "strict_rows": 419,
+    "L2_total_rows": 19,
+    "L2_nonstrict_descriptive_rows": 1,
+    "human_strict_rows": 401,
+    "multi_label_rows": 5
+  },
+  "group_summaries": [
+    {
+      "group_type": "cohort",
+      "group_id": "GVHD2020_TableS3",
+      "source_cohort_ids": [
+        "GVHD2020_TableS3"
+      ],
+      "strict_reported_gene_n": 53,
+      "unambiguous_direction_gene_n": 53,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 33,
+      "n_down": 20,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "FN1",
+        "LGALS3BP",
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [
+        "AZGP1",
+        "C4BPA",
+        "CFH",
+        "CFL1",
+        "CST3",
+        "DMBT1",
+        "ITIH1",
+        "KRT19",
+        "LGALS3BP",
+        "PHGDH",
+        "PLG",
+        "TF",
+        "TXN"
+      ],
+      "eligible_gene_keys": [
+        "A2M",
+        "ACTN4",
+        "ANXA1",
+        "AZGP1",
+        "B2M",
+        "C3",
+        "C4BPA",
+        "CASP14",
+        "CBR1",
+        "CFB",
+        "CFH",
+        "CFL1",
+        "CLU",
+        "CRISP3",
+        "CST3",
+        "CTSB",
+        "CTSG",
+        "DBNL",
+        "DMBT1",
+        "EZR",
+        "FN1",
+        "HNRNPK",
+        "HRG",
+        "HSPA8",
+        "ITIH1",
+        "KNG1",
+        "KRT19",
+        "LCN1",
+        "LGALS3BP",
+        "LRG1",
+        "LTF",
+        "LYZ",
+        "MSLN",
+        "MYL6",
+        "NUCB2",
+        "PHGDH",
+        "PIGR",
+        "PIP",
+        "PLG",
+        "PRDX6",
+        "PSAP",
+        "RNH1",
+        "S100A14",
+        "S100A9",
+        "SLPI",
+        "SPRR3",
+        "TF",
+        "TFF1",
+        "TGM2",
+        "TKT",
+        "TXN",
+        "YWHAB",
+        "YWHAZ"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 33,
+          "focal_label_n": 11,
+          "focal_ratio": 0.3333333333333333,
+          "opposite_n": 20,
+          "opposite_label_n": 7,
+          "table_2x2": [
+            [
+              11,
+              22
+            ],
+            [
+              7,
+              13
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.9285714285714286,
+          "p_value": 0.6660358485290122,
+          "q_value": 0.8775946632494377,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.9285714285714286"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 20,
+          "focal_label_n": 4,
+          "focal_ratio": 0.2,
+          "opposite_n": 33,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              4,
+              16
+            ],
+            [
+              0,
+              33
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.016545718432510886,
+          "q_value": 0.07721335268505079,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Jung2017_TF_MRM",
+      "source_cohort_ids": [
+        "Jung2017_TF_MRM"
+      ],
+      "strict_reported_gene_n": 3,
+      "unambiguous_direction_gene_n": 3,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 3,
+      "n_down": 0,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [],
+      "eligible_gene_keys": [
+        "GAA",
+        "NQO1",
+        "VCP"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 3,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 3,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "MGD2023_LFQ",
+      "source_cohort_ids": [
+        "MGD2023_LFQ"
+      ],
+      "strict_reported_gene_n": 69,
+      "unambiguous_direction_gene_n": 69,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 58,
+      "n_down": 11,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "ATP6V1E1",
+        "CFL1",
+        "DDI2",
+        "FKBP1A",
+        "HSP90AB1",
+        "LDHA",
+        "MYL12B",
+        "NPC2",
+        "PSMA1",
+        "PSMB1",
+        "PSMD5",
+        "PSME1"
+      ],
+      "eligible_gene_keys": [
+        "AARS1",
+        "ACTR1A",
+        "APOD",
+        "ARPC4",
+        "ATP6V1E1",
+        "CAPNS1",
+        "CBR1",
+        "CCT2",
+        "CCT6A",
+        "CCT8",
+        "CD44",
+        "CFL1",
+        "CNDP2",
+        "CORO1B",
+        "CSE1L",
+        "CTSS",
+        "DCTN1",
+        "DDI2",
+        "DDX10",
+        "DDX19B",
+        "DNPEP",
+        "DSC2",
+        "ERAP1",
+        "FKBP1A",
+        "FUCA1",
+        "GET3",
+        "GIPC1",
+        "GPX3",
+        "GYG1",
+        "HSP90AB1",
+        "HUWE1",
+        "HYOU1",
+        "IPO5",
+        "LDHA",
+        "MYH14",
+        "MYL12B",
+        "NAMPT",
+        "NHERF1",
+        "NPC2",
+        "NSF",
+        "PABPC1",
+        "PCBP2",
+        "PIGR",
+        "PITPNB",
+        "PPP1R7",
+        "PPP2R1A",
+        "PPP3CA",
+        "PRDX2",
+        "PSMA1",
+        "PSMA5",
+        "PSMA7",
+        "PSMB1",
+        "PSMC5",
+        "PSMD1",
+        "PSMD5",
+        "PSME1",
+        "PTPA",
+        "SHTN1",
+        "ST13",
+        "TOM1",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UBE2V1",
+        "UCHL3",
+        "USP14",
+        "USP47",
+        "VWA5A",
+        "YWHAZ"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 58,
+          "focal_label_n": 1,
+          "focal_ratio": 0.017241379310344827,
+          "opposite_n": 11,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              1,
+              57
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.17543859649122806,
+          "p_value": 0.9765558397271952,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.17543859649122806"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 11,
+          "focal_label_n": 1,
+          "focal_ratio": 0.09090909090909091,
+          "opposite_n": 58,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              1,
+              10
+            ],
+            [
+              0,
+              58
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.15942028985507245,
+          "q_value": 0.2986666666666667,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Perumal2016_DRYaq",
+      "source_cohort_ids": [
+        "Perumal2016_DRYaq"
+      ],
+      "strict_reported_gene_n": 9,
+      "unambiguous_direction_gene_n": 9,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 6,
+      "n_down": 3,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "DMBT1",
+        "ENO1",
+        "ORM1",
+        "SCGB2A1",
+        "TF"
+      ],
+      "eligible_gene_keys": [
+        "DMBT1",
+        "ENO1",
+        "ORM1",
+        "PEBP1",
+        "S100A8",
+        "S100A9",
+        "SCGB2A1",
+        "TF",
+        "ZG16B"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 6,
+          "focal_label_n": 4,
+          "focal_ratio": 0.6666666666666666,
+          "opposite_n": 3,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              4,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.11904761904761903,
+          "q_value": 0.2828282828282829,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 3,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 6,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_NO_COMPARTMENT_VARIATION"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Perumal2016_DRYaqlip",
+      "source_cohort_ids": [
+        "Perumal2016_DRYaqlip"
+      ],
+      "strict_reported_gene_n": 11,
+      "unambiguous_direction_gene_n": 11,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 7,
+      "n_down": 4,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "DMBT1",
+        "ENO1",
+        "LACRT",
+        "ORM1",
+        "SCGB2A1",
+        "TF"
+      ],
+      "eligible_gene_keys": [
+        "ALDH3A1",
+        "DMBT1",
+        "ENO1",
+        "LACRT",
+        "ORM1",
+        "PEBP1",
+        "S100A8",
+        "S100A9",
+        "SCGB2A1",
+        "TF",
+        "ZG16B"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 7,
+          "focal_label_n": 4,
+          "focal_ratio": 0.5714285714285714,
+          "opposite_n": 4,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              4,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.10606060606060606,
+          "q_value": 0.2828282828282829,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 4,
+          "focal_label_n": 1,
+          "focal_ratio": 0.25,
+          "opposite_n": 7,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              7
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.3636363636363636,
+          "q_value": 0.5989304812834223,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Perumal2016_DRYlip",
+      "source_cohort_ids": [
+        "Perumal2016_DRYlip"
+      ],
+      "strict_reported_gene_n": 3,
+      "unambiguous_direction_gene_n": 3,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 2,
+      "n_down": 1,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [],
+      "eligible_gene_keys": [
+        "S100A8",
+        "S100A9",
+        "ZG16B"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 2,
+          "focal_label_n": 2,
+          "focal_ratio": 1.0,
+          "opposite_n": 1,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.3333333333333333,
+          "q_value": 0.5833333333333333,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 1,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 2,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_NO_COMPARTMENT_VARIATION"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Soria2017_DE",
+      "source_cohort_ids": [
+        "Soria2017_DE"
+      ],
+      "strict_reported_gene_n": 12,
+      "unambiguous_direction_gene_n": 12,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 6,
+      "n_down": 6,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "LGALS3BP"
+      ],
+      "non_one2one_gene_keys": [
+        "LACRT",
+        "LGALS3BP",
+        "ORM2",
+        "SCGB1D1",
+        "SCGB2A1"
+      ],
+      "eligible_gene_keys": [
+        "APOD",
+        "C3",
+        "CP",
+        "LACRT",
+        "LCN1",
+        "LGALS3BP",
+        "ORM2",
+        "PIP",
+        "S100A6",
+        "S100A8",
+        "SCGB1D1",
+        "SCGB2A1"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 6,
+          "focal_label_n": 4,
+          "focal_ratio": 0.6666666666666666,
+          "opposite_n": 6,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 10.0,
+          "p_value": 0.12121212121212123,
+          "q_value": 0.2828282828282829,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "10.0"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 6,
+          "focal_label_n": 5,
+          "focal_ratio": 0.8333333333333334,
+          "opposite_n": 6,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              5,
+              1
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 25.0,
+          "p_value": 0.04004329004329004,
+          "q_value": 0.14015151515151514,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "25.0"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Soria2017_MGD",
+      "source_cohort_ids": [
+        "Soria2017_MGD"
+      ],
+      "strict_reported_gene_n": 3,
+      "unambiguous_direction_gene_n": 3,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 3,
+      "n_down": 0,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "ORM1"
+      ],
+      "eligible_gene_keys": [
+        "ANXA1",
+        "CLU",
+        "ORM1"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 3,
+          "focal_label_n": 3,
+          "focal_ratio": 1.0,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 3,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Sussadee2021_CsA",
+      "source_cohort_ids": [
+        "Sussadee2021_CsA"
+      ],
+      "strict_reported_gene_n": 2,
+      "unambiguous_direction_gene_n": 2,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 0,
+      "n_down": 2,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [],
+      "eligible_gene_keys": [
+        "HSPB1",
+        "S100A12"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 2,
+          "opposite_label_n": 2,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 2,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Sussadee2021_KCS",
+      "source_cohort_ids": [
+        "Sussadee2021_KCS"
+      ],
+      "strict_reported_gene_n": 5,
+      "unambiguous_direction_gene_n": 5,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 4,
+      "n_down": 1,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "KRT1",
+        "KRT5"
+      ],
+      "eligible_gene_keys": [
+        "HSPB1",
+        "KRT1",
+        "KRT5",
+        "LYZ",
+        "S100A12"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 4,
+          "focal_label_n": 2,
+          "focal_ratio": 0.5,
+          "opposite_n": 1,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              2,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.5999999999999999,
+          "q_value": 0.8775946632494377,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 1,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 4,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_NO_COMPARTMENT_VARIATION"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Winiarczyk2020_diabetes",
+      "source_cohort_ids": [
+        "Winiarczyk2020_diabetes"
+      ],
+      "strict_reported_gene_n": 9,
+      "unambiguous_direction_gene_n": 9,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 1,
+      "n_down": 8,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "SERPINB3"
+      ],
+      "eligible_gene_keys": [
+        "FLOT1",
+        "GCC2",
+        "LMNA",
+        "PARP12",
+        "PI4K2A",
+        "PMCH",
+        "SERPINB3",
+        "SRCIN1",
+        "TTC36"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 1,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 8,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.0,
+          "p_value": 1.0,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.0"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 8,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 1,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_NO_COMPARTMENT_VARIATION"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "Yogo2026_KCS_direction",
+      "source_cohort_ids": [
+        "Yogo2026_KCS_direction"
+      ],
+      "strict_reported_gene_n": 2,
+      "unambiguous_direction_gene_n": 2,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 2,
+      "n_down": 0,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [],
+      "eligible_gene_keys": [
+        "ALB",
+        "LTF"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 2,
+          "focal_label_n": 2,
+          "focal_ratio": 1.0,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 2,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "pSS2017_tears",
+      "source_cohort_ids": [
+        "pSS2017_tears"
+      ],
+      "strict_reported_gene_n": 5,
+      "unambiguous_direction_gene_n": 5,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 5,
+      "n_down": 0,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "PRDX3"
+      ],
+      "eligible_gene_keys": [
+        "ACO2",
+        "APEX1",
+        "CPNE1",
+        "LMO7",
+        "PRDX3"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 5,
+          "focal_label_n": 0,
+          "focal_ratio": 0.0,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 5,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "cohort",
+      "group_id": "pSS2019_tears_selected",
+      "source_cohort_ids": [
+        "pSS2019_tears_selected"
+      ],
+      "strict_reported_gene_n": 233,
+      "unambiguous_direction_gene_n": 233,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 233,
+      "n_down": 0,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "AIMP1",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "CCT7",
+        "DCTN2",
+        "DDX19A",
+        "DDX6",
+        "ECH1",
+        "EFHD2",
+        "EIF2S3",
+        "EIF3C",
+        "EIF3L",
+        "EPPK1",
+        "EVPL",
+        "FGA",
+        "GNAO1",
+        "HINT1",
+        "HNRNPA1",
+        "HNRNPA3",
+        "HPRT1",
+        "IFI16",
+        "LDHB",
+        "MDH2",
+        "MTHFD1",
+        "MX1",
+        "PSMA1",
+        "PSMC1",
+        "PSMD4",
+        "PSMD5",
+        "RPL18",
+        "RPS14",
+        "YBX1"
+      ],
+      "eligible_gene_keys": [
+        "ACO2",
+        "ACY1",
+        "AHNAK",
+        "AIMP1",
+        "ALDH1L1",
+        "ALDOC",
+        "ANXA6",
+        "ANXA9",
+        "AP1B1",
+        "AP2A2",
+        "ARHGAP1",
+        "ARL3",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "BAX",
+        "BCAS1",
+        "BDH2",
+        "CASP7",
+        "CAST",
+        "CCDC6",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "CCT8",
+        "CIRBP",
+        "CNOT12",
+        "COPA",
+        "COPG1",
+        "CORO1B",
+        "CRABP2",
+        "CTNNA1",
+        "CYFIP1",
+        "DARS1",
+        "DCTN1",
+        "DCTN2",
+        "DDAH2",
+        "DDX1",
+        "DDX17",
+        "DDX19A",
+        "DDX39B",
+        "DDX3X",
+        "DDX6",
+        "DERA",
+        "DHX9",
+        "DIAPH1",
+        "DNM2",
+        "DPYD",
+        "DSG2",
+        "DYNC1H1",
+        "ECH1",
+        "ECHS1",
+        "EFHD2",
+        "EHD1",
+        "EIF2S3",
+        "EIF3A",
+        "EIF3C",
+        "EIF3I",
+        "EIF3L",
+        "EML4",
+        "ENSA",
+        "EPB41L1",
+        "EPPK1",
+        "EPRS1",
+        "EPS8L2",
+        "ETF1",
+        "EVPL",
+        "FAM114A1",
+        "FGA",
+        "FLII",
+        "FLNB",
+        "GALK1",
+        "GCN1",
+        "GFPT1",
+        "GLO1",
+        "GLRX",
+        "GNAO1",
+        "GPD1L",
+        "GPX1",
+        "GSPT1",
+        "HDDC2",
+        "HDHD2",
+        "HDLBP",
+        "HINT1",
+        "HK1",
+        "HNRNPA1",
+        "HNRNPA2B1",
+        "HNRNPA3",
+        "HNRNPF",
+        "HNRNPM",
+        "HNRNPU",
+        "HP1BP3",
+        "HPRT1",
+        "HSP90B1",
+        "HSPA4",
+        "HSPA9",
+        "HUWE1",
+        "IFI16",
+        "ILF2",
+        "ILF3",
+        "IMPA1",
+        "IMPDH2",
+        "IPO7",
+        "IQGAP1",
+        "JUP",
+        "KARS1",
+        "KHSRP",
+        "KIF5B",
+        "KYNU",
+        "LASP1",
+        "LDHB",
+        "LMNA",
+        "LMO7",
+        "LRBA",
+        "LRRC47",
+        "LRRFIP1",
+        "MAT2A",
+        "MAT2B",
+        "MDH2",
+        "ME1",
+        "MPI",
+        "MTHFD1",
+        "MVP",
+        "MX1",
+        "MYH14",
+        "MYO6",
+        "NECTIN4",
+        "NEDD8",
+        "NIBAN2",
+        "NSF",
+        "NT5C",
+        "NT5C3A",
+        "NUCLEOLIN",
+        "NUDT5",
+        "OPLAH",
+        "OSBP",
+        "OTUB1",
+        "OXSR1",
+        "PA2G4",
+        "PAK2",
+        "PARK7",
+        "PDCD4",
+        "PDIA4",
+        "PFDN2",
+        "PGM2",
+        "PIN1",
+        "PLEC",
+        "PLIN3",
+        "PLS1",
+        "PNP",
+        "PPL",
+        "PPP1CB",
+        "PRKDC",
+        "PSMA1",
+        "PSMC1",
+        "PSMC2",
+        "PSMC5",
+        "PSMD11",
+        "PSMD13",
+        "PSMD14",
+        "PSMD2",
+        "PSMD3",
+        "PSMD4",
+        "PSMD5",
+        "PYCARD",
+        "QARS1",
+        "RAB25",
+        "RAB7A",
+        "RARS1",
+        "RCC1",
+        "RPL11",
+        "RPL13",
+        "RPL18",
+        "RPL6",
+        "RPL7",
+        "RPL7A",
+        "RPLP2",
+        "RPS13",
+        "RPS14",
+        "RPS6KA3",
+        "RPS7",
+        "RPS9",
+        "RRBP1",
+        "RTRAF",
+        "RUVBL1",
+        "S100A9",
+        "S100P",
+        "SCEL",
+        "SEC22B",
+        "SEC31A",
+        "SERPINC1",
+        "SERPING1",
+        "SET",
+        "SH2D4A",
+        "SH3BGRL2",
+        "SH3GLB2",
+        "SHTN1",
+        "SLC12A2",
+        "SLK",
+        "SNX2",
+        "SORD",
+        "SPRR3",
+        "SPTAN1",
+        "SPTBN1",
+        "SYNCRIP",
+        "TCP1",
+        "TJP2",
+        "TKFC",
+        "TLN1",
+        "TNFAIP2",
+        "TPD52",
+        "TPD52L2",
+        "TRIM16",
+        "TRIM29",
+        "TRIP10",
+        "TWF1",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UGP2",
+        "USO1",
+        "VARS1",
+        "VAT1",
+        "VCP",
+        "VPS13C",
+        "VPS35",
+        "VWA5A",
+        "WASF2",
+        "XDH",
+        "XRCC5",
+        "YBX1",
+        "YWHAE",
+        "ZNF185"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 233,
+          "focal_label_n": 4,
+          "focal_ratio": 0.017167381974248927,
+          "opposite_n": 0,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              4,
+              229
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 0,
+          "focal_label_n": 0,
+          "focal_ratio": null,
+          "opposite_n": 233,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              233
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": null,
+          "q_value": null,
+          "test_status": "NA_ONE_DIRECTION_OR_EMPTY_TABLE"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation."
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "A:all_scopes",
+      "source_cohort_ids": [
+        "Perumal2016_DRYaq",
+        "Soria2017_DE",
+        "pSS2017_tears",
+        "pSS2019_tears_selected"
+      ],
+      "strict_reported_gene_n": 254,
+      "unambiguous_direction_gene_n": 254,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 246,
+      "n_down": 8,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "LGALS3BP"
+      ],
+      "non_one2one_gene_keys": [
+        "AIMP1",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "CCT7",
+        "DCTN2",
+        "DDX19A",
+        "DDX6",
+        "DMBT1",
+        "ECH1",
+        "EFHD2",
+        "EIF2S3",
+        "EIF3C",
+        "EIF3L",
+        "ENO1",
+        "EPPK1",
+        "EVPL",
+        "FGA",
+        "GNAO1",
+        "HINT1",
+        "HNRNPA1",
+        "HNRNPA3",
+        "HPRT1",
+        "IFI16",
+        "LACRT",
+        "LDHB",
+        "LGALS3BP",
+        "MDH2",
+        "MTHFD1",
+        "MX1",
+        "ORM1",
+        "ORM2",
+        "PRDX3",
+        "PSMA1",
+        "PSMC1",
+        "PSMD4",
+        "PSMD5",
+        "RPL18",
+        "RPS14",
+        "SCGB1D1",
+        "SCGB2A1",
+        "TF",
+        "YBX1"
+      ],
+      "eligible_gene_keys": [
+        "ACO2",
+        "ACY1",
+        "AHNAK",
+        "AIMP1",
+        "ALDH1L1",
+        "ALDOC",
+        "ANXA6",
+        "ANXA9",
+        "AP1B1",
+        "AP2A2",
+        "APEX1",
+        "APOD",
+        "ARHGAP1",
+        "ARL3",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "BAX",
+        "BCAS1",
+        "BDH2",
+        "C3",
+        "CASP7",
+        "CAST",
+        "CCDC6",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "CCT8",
+        "CIRBP",
+        "CNOT12",
+        "COPA",
+        "COPG1",
+        "CORO1B",
+        "CP",
+        "CPNE1",
+        "CRABP2",
+        "CTNNA1",
+        "CYFIP1",
+        "DARS1",
+        "DCTN1",
+        "DCTN2",
+        "DDAH2",
+        "DDX1",
+        "DDX17",
+        "DDX19A",
+        "DDX39B",
+        "DDX3X",
+        "DDX6",
+        "DERA",
+        "DHX9",
+        "DIAPH1",
+        "DMBT1",
+        "DNM2",
+        "DPYD",
+        "DSG2",
+        "DYNC1H1",
+        "ECH1",
+        "ECHS1",
+        "EFHD2",
+        "EHD1",
+        "EIF2S3",
+        "EIF3A",
+        "EIF3C",
+        "EIF3I",
+        "EIF3L",
+        "EML4",
+        "ENO1",
+        "ENSA",
+        "EPB41L1",
+        "EPPK1",
+        "EPRS1",
+        "EPS8L2",
+        "ETF1",
+        "EVPL",
+        "FAM114A1",
+        "FGA",
+        "FLII",
+        "FLNB",
+        "GALK1",
+        "GCN1",
+        "GFPT1",
+        "GLO1",
+        "GLRX",
+        "GNAO1",
+        "GPD1L",
+        "GPX1",
+        "GSPT1",
+        "HDDC2",
+        "HDHD2",
+        "HDLBP",
+        "HINT1",
+        "HK1",
+        "HNRNPA1",
+        "HNRNPA2B1",
+        "HNRNPA3",
+        "HNRNPF",
+        "HNRNPM",
+        "HNRNPU",
+        "HP1BP3",
+        "HPRT1",
+        "HSP90B1",
+        "HSPA4",
+        "HSPA9",
+        "HUWE1",
+        "IFI16",
+        "ILF2",
+        "ILF3",
+        "IMPA1",
+        "IMPDH2",
+        "IPO7",
+        "IQGAP1",
+        "JUP",
+        "KARS1",
+        "KHSRP",
+        "KIF5B",
+        "KYNU",
+        "LACRT",
+        "LASP1",
+        "LCN1",
+        "LDHB",
+        "LGALS3BP",
+        "LMNA",
+        "LMO7",
+        "LRBA",
+        "LRRC47",
+        "LRRFIP1",
+        "MAT2A",
+        "MAT2B",
+        "MDH2",
+        "ME1",
+        "MPI",
+        "MTHFD1",
+        "MVP",
+        "MX1",
+        "MYH14",
+        "MYO6",
+        "NECTIN4",
+        "NEDD8",
+        "NIBAN2",
+        "NSF",
+        "NT5C",
+        "NT5C3A",
+        "NUCLEOLIN",
+        "NUDT5",
+        "OPLAH",
+        "ORM1",
+        "ORM2",
+        "OSBP",
+        "OTUB1",
+        "OXSR1",
+        "PA2G4",
+        "PAK2",
+        "PARK7",
+        "PDCD4",
+        "PDIA4",
+        "PEBP1",
+        "PFDN2",
+        "PGM2",
+        "PIN1",
+        "PIP",
+        "PLEC",
+        "PLIN3",
+        "PLS1",
+        "PNP",
+        "PPL",
+        "PPP1CB",
+        "PRDX3",
+        "PRKDC",
+        "PSMA1",
+        "PSMC1",
+        "PSMC2",
+        "PSMC5",
+        "PSMD11",
+        "PSMD13",
+        "PSMD14",
+        "PSMD2",
+        "PSMD3",
+        "PSMD4",
+        "PSMD5",
+        "PYCARD",
+        "QARS1",
+        "RAB25",
+        "RAB7A",
+        "RARS1",
+        "RCC1",
+        "RPL11",
+        "RPL13",
+        "RPL18",
+        "RPL6",
+        "RPL7",
+        "RPL7A",
+        "RPLP2",
+        "RPS13",
+        "RPS14",
+        "RPS6KA3",
+        "RPS7",
+        "RPS9",
+        "RRBP1",
+        "RTRAF",
+        "RUVBL1",
+        "S100A6",
+        "S100A8",
+        "S100A9",
+        "S100P",
+        "SCEL",
+        "SCGB1D1",
+        "SCGB2A1",
+        "SEC22B",
+        "SEC31A",
+        "SERPINC1",
+        "SERPING1",
+        "SET",
+        "SH2D4A",
+        "SH3BGRL2",
+        "SH3GLB2",
+        "SHTN1",
+        "SLC12A2",
+        "SLK",
+        "SNX2",
+        "SORD",
+        "SPRR3",
+        "SPTAN1",
+        "SPTBN1",
+        "SYNCRIP",
+        "TCP1",
+        "TF",
+        "TJP2",
+        "TKFC",
+        "TLN1",
+        "TNFAIP2",
+        "TPD52",
+        "TPD52L2",
+        "TRIM16",
+        "TRIM29",
+        "TRIP10",
+        "TWF1",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UGP2",
+        "USO1",
+        "VARS1",
+        "VAT1",
+        "VCP",
+        "VPS13C",
+        "VPS35",
+        "VWA5A",
+        "WASF2",
+        "XDH",
+        "XRCC5",
+        "YBX1",
+        "YWHAE",
+        "ZG16B",
+        "ZNF185"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 246,
+          "focal_label_n": 10,
+          "focal_ratio": 0.04065040650406504,
+          "opposite_n": 8,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              10,
+              236
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.2966101694915254,
+          "p_value": 0.9585210353257309,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.2966101694915254"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 8,
+          "focal_label_n": 5,
+          "focal_ratio": 0.625,
+          "opposite_n": 246,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              5,
+              3
+            ],
+            [
+              1,
+              245
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 408.3333333333333,
+          "p_value": 3.9279829249108274e-08,
+          "q_value": 1.0998352189750316e-06,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "408.3333333333333"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "A:bidirectional_only",
+      "source_cohort_ids": [
+        "Soria2017_DE"
+      ],
+      "strict_reported_gene_n": 12,
+      "unambiguous_direction_gene_n": 12,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 6,
+      "n_down": 6,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "LGALS3BP"
+      ],
+      "non_one2one_gene_keys": [
+        "LACRT",
+        "LGALS3BP",
+        "ORM2",
+        "SCGB1D1",
+        "SCGB2A1"
+      ],
+      "eligible_gene_keys": [
+        "APOD",
+        "C3",
+        "CP",
+        "LACRT",
+        "LCN1",
+        "LGALS3BP",
+        "ORM2",
+        "PIP",
+        "S100A6",
+        "S100A8",
+        "SCGB1D1",
+        "SCGB2A1"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 6,
+          "focal_label_n": 4,
+          "focal_ratio": 0.6666666666666666,
+          "opposite_n": 6,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              4,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 10.0,
+          "p_value": 0.12121212121212123,
+          "q_value": 0.2828282828282829,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "10.0"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 6,
+          "focal_label_n": 5,
+          "focal_ratio": 0.8333333333333334,
+          "opposite_n": 6,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              5,
+              1
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 25.0,
+          "p_value": 0.04004329004329004,
+          "q_value": 0.14015151515151514,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "25.0"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "A",
+      "scope_analysis": "bidirectional_only"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "B:all_scopes",
+      "source_cohort_ids": [
+        "MGD2023_LFQ",
+        "Perumal2016_DRYlip",
+        "Soria2017_MGD"
+      ],
+      "strict_reported_gene_n": 75,
+      "unambiguous_direction_gene_n": 75,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 63,
+      "n_down": 12,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "ATP6V1E1",
+        "CFL1",
+        "DDI2",
+        "FKBP1A",
+        "HSP90AB1",
+        "LDHA",
+        "MYL12B",
+        "NPC2",
+        "ORM1",
+        "PSMA1",
+        "PSMB1",
+        "PSMD5",
+        "PSME1"
+      ],
+      "eligible_gene_keys": [
+        "AARS1",
+        "ACTR1A",
+        "ANXA1",
+        "APOD",
+        "ARPC4",
+        "ATP6V1E1",
+        "CAPNS1",
+        "CBR1",
+        "CCT2",
+        "CCT6A",
+        "CCT8",
+        "CD44",
+        "CFL1",
+        "CLU",
+        "CNDP2",
+        "CORO1B",
+        "CSE1L",
+        "CTSS",
+        "DCTN1",
+        "DDI2",
+        "DDX10",
+        "DDX19B",
+        "DNPEP",
+        "DSC2",
+        "ERAP1",
+        "FKBP1A",
+        "FUCA1",
+        "GET3",
+        "GIPC1",
+        "GPX3",
+        "GYG1",
+        "HSP90AB1",
+        "HUWE1",
+        "HYOU1",
+        "IPO5",
+        "LDHA",
+        "MYH14",
+        "MYL12B",
+        "NAMPT",
+        "NHERF1",
+        "NPC2",
+        "NSF",
+        "ORM1",
+        "PABPC1",
+        "PCBP2",
+        "PIGR",
+        "PITPNB",
+        "PPP1R7",
+        "PPP2R1A",
+        "PPP3CA",
+        "PRDX2",
+        "PSMA1",
+        "PSMA5",
+        "PSMA7",
+        "PSMB1",
+        "PSMC5",
+        "PSMD1",
+        "PSMD5",
+        "PSME1",
+        "PTPA",
+        "S100A8",
+        "S100A9",
+        "SHTN1",
+        "ST13",
+        "TOM1",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UBE2V1",
+        "UCHL3",
+        "USP14",
+        "USP47",
+        "VWA5A",
+        "YWHAZ",
+        "ZG16B"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 63,
+          "focal_label_n": 6,
+          "focal_ratio": 0.09523809523809523,
+          "opposite_n": 12,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              6,
+              57
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 1.1578947368421053,
+          "p_value": 0.6895386639817009,
+          "q_value": 0.8775946632494377,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "1.1578947368421053"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 12,
+          "focal_label_n": 1,
+          "focal_ratio": 0.08333333333333333,
+          "opposite_n": 63,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              1,
+              11
+            ],
+            [
+              0,
+              63
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.16,
+          "q_value": 0.2986666666666667,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "B",
+      "scope_analysis": "all_scopes"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "B:bidirectional_only",
+      "source_cohort_ids": [
+        "MGD2023_LFQ"
+      ],
+      "strict_reported_gene_n": 69,
+      "unambiguous_direction_gene_n": 69,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 58,
+      "n_down": 11,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [],
+      "non_one2one_gene_keys": [
+        "ATP6V1E1",
+        "CFL1",
+        "DDI2",
+        "FKBP1A",
+        "HSP90AB1",
+        "LDHA",
+        "MYL12B",
+        "NPC2",
+        "PSMA1",
+        "PSMB1",
+        "PSMD5",
+        "PSME1"
+      ],
+      "eligible_gene_keys": [
+        "AARS1",
+        "ACTR1A",
+        "APOD",
+        "ARPC4",
+        "ATP6V1E1",
+        "CAPNS1",
+        "CBR1",
+        "CCT2",
+        "CCT6A",
+        "CCT8",
+        "CD44",
+        "CFL1",
+        "CNDP2",
+        "CORO1B",
+        "CSE1L",
+        "CTSS",
+        "DCTN1",
+        "DDI2",
+        "DDX10",
+        "DDX19B",
+        "DNPEP",
+        "DSC2",
+        "ERAP1",
+        "FKBP1A",
+        "FUCA1",
+        "GET3",
+        "GIPC1",
+        "GPX3",
+        "GYG1",
+        "HSP90AB1",
+        "HUWE1",
+        "HYOU1",
+        "IPO5",
+        "LDHA",
+        "MYH14",
+        "MYL12B",
+        "NAMPT",
+        "NHERF1",
+        "NPC2",
+        "NSF",
+        "PABPC1",
+        "PCBP2",
+        "PIGR",
+        "PITPNB",
+        "PPP1R7",
+        "PPP2R1A",
+        "PPP3CA",
+        "PRDX2",
+        "PSMA1",
+        "PSMA5",
+        "PSMA7",
+        "PSMB1",
+        "PSMC5",
+        "PSMD1",
+        "PSMD5",
+        "PSME1",
+        "PTPA",
+        "SHTN1",
+        "ST13",
+        "TOM1",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UBE2V1",
+        "UCHL3",
+        "USP14",
+        "USP47",
+        "VWA5A",
+        "YWHAZ"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 58,
+          "focal_label_n": 1,
+          "focal_ratio": 0.017241379310344827,
+          "opposite_n": 11,
+          "opposite_label_n": 1,
+          "table_2x2": [
+            [
+              1,
+              57
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.17543859649122806,
+          "p_value": 0.9765558397271952,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.17543859649122806"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 11,
+          "focal_label_n": 1,
+          "focal_ratio": 0.09090909090909091,
+          "opposite_n": 58,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              1,
+              10
+            ],
+            [
+              0,
+              58
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.15942028985507245,
+          "q_value": 0.2986666666666667,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "B",
+      "scope_analysis": "bidirectional_only"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "C:all_scopes",
+      "source_cohort_ids": [
+        "GVHD2020_TableS3",
+        "Jung2017_TF_MRM",
+        "Perumal2016_DRYaqlip"
+      ],
+      "strict_reported_gene_n": 64,
+      "unambiguous_direction_gene_n": 64,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 41,
+      "n_down": 23,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "FN1",
+        "LGALS3BP",
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [
+        "AZGP1",
+        "C4BPA",
+        "CFH",
+        "CFL1",
+        "CST3",
+        "DMBT1",
+        "ENO1",
+        "ITIH1",
+        "KRT19",
+        "LACRT",
+        "LGALS3BP",
+        "ORM1",
+        "PHGDH",
+        "PLG",
+        "SCGB2A1",
+        "TF",
+        "TXN"
+      ],
+      "eligible_gene_keys": [
+        "A2M",
+        "ACTN4",
+        "ALDH3A1",
+        "ANXA1",
+        "AZGP1",
+        "B2M",
+        "C3",
+        "C4BPA",
+        "CASP14",
+        "CBR1",
+        "CFB",
+        "CFH",
+        "CFL1",
+        "CLU",
+        "CRISP3",
+        "CST3",
+        "CTSB",
+        "CTSG",
+        "DBNL",
+        "DMBT1",
+        "ENO1",
+        "EZR",
+        "FN1",
+        "GAA",
+        "HNRNPK",
+        "HRG",
+        "HSPA8",
+        "ITIH1",
+        "KNG1",
+        "KRT19",
+        "LACRT",
+        "LCN1",
+        "LGALS3BP",
+        "LRG1",
+        "LTF",
+        "LYZ",
+        "MSLN",
+        "MYL6",
+        "NQO1",
+        "NUCB2",
+        "ORM1",
+        "PEBP1",
+        "PHGDH",
+        "PIGR",
+        "PIP",
+        "PLG",
+        "PRDX6",
+        "PSAP",
+        "RNH1",
+        "S100A14",
+        "S100A8",
+        "S100A9",
+        "SCGB2A1",
+        "SLPI",
+        "SPRR3",
+        "TF",
+        "TFF1",
+        "TGM2",
+        "TKT",
+        "TXN",
+        "VCP",
+        "YWHAB",
+        "YWHAZ",
+        "ZG16B"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 41,
+          "focal_label_n": 13,
+          "focal_ratio": 0.3170731707317073,
+          "opposite_n": 23,
+          "opposite_label_n": 7,
+          "table_2x2": [
+            [
+              13,
+              28
+            ],
+            [
+              7,
+              16
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 1.0612244897959184,
+          "p_value": 0.5733894180427193,
+          "q_value": 0.8775946632494377,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "1.0612244897959184"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 23,
+          "focal_label_n": 5,
+          "focal_ratio": 0.21739130434782608,
+          "opposite_n": 41,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              5,
+              18
+            ],
+            [
+              0,
+              41
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.004413266055584934,
+          "q_value": 0.030892862389094538,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "C",
+      "scope_analysis": "all_scopes"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "C:bidirectional_only",
+      "source_cohort_ids": [
+        "GVHD2020_TableS3"
+      ],
+      "strict_reported_gene_n": 53,
+      "unambiguous_direction_gene_n": 53,
+      "direction_conflicted_gene_keys": [],
+      "n_up": 33,
+      "n_down": 20,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "FN1",
+        "LGALS3BP",
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [
+        "AZGP1",
+        "C4BPA",
+        "CFH",
+        "CFL1",
+        "CST3",
+        "DMBT1",
+        "ITIH1",
+        "KRT19",
+        "LGALS3BP",
+        "PHGDH",
+        "PLG",
+        "TF",
+        "TXN"
+      ],
+      "eligible_gene_keys": [
+        "A2M",
+        "ACTN4",
+        "ANXA1",
+        "AZGP1",
+        "B2M",
+        "C3",
+        "C4BPA",
+        "CASP14",
+        "CBR1",
+        "CFB",
+        "CFH",
+        "CFL1",
+        "CLU",
+        "CRISP3",
+        "CST3",
+        "CTSB",
+        "CTSG",
+        "DBNL",
+        "DMBT1",
+        "EZR",
+        "FN1",
+        "HNRNPK",
+        "HRG",
+        "HSPA8",
+        "ITIH1",
+        "KNG1",
+        "KRT19",
+        "LCN1",
+        "LGALS3BP",
+        "LRG1",
+        "LTF",
+        "LYZ",
+        "MSLN",
+        "MYL6",
+        "NUCB2",
+        "PHGDH",
+        "PIGR",
+        "PIP",
+        "PLG",
+        "PRDX6",
+        "PSAP",
+        "RNH1",
+        "S100A14",
+        "S100A9",
+        "SLPI",
+        "SPRR3",
+        "TF",
+        "TFF1",
+        "TGM2",
+        "TKT",
+        "TXN",
+        "YWHAB",
+        "YWHAZ"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 33,
+          "focal_label_n": 11,
+          "focal_ratio": 0.3333333333333333,
+          "opposite_n": 20,
+          "opposite_label_n": 7,
+          "table_2x2": [
+            [
+              11,
+              22
+            ],
+            [
+              7,
+              13
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.9285714285714286,
+          "p_value": 0.6660358485290122,
+          "q_value": 0.8775946632494377,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.9285714285714286"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 20,
+          "focal_label_n": 4,
+          "focal_ratio": 0.2,
+          "opposite_n": 33,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              4,
+              16
+            ],
+            [
+              0,
+              33
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.016545718432510886,
+          "q_value": 0.07721335268505079,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "C",
+      "scope_analysis": "bidirectional_only"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "ALL:all_scopes",
+      "source_cohort_ids": [
+        "GVHD2020_TableS3",
+        "Jung2017_TF_MRM",
+        "MGD2023_LFQ",
+        "Perumal2016_DRYaq",
+        "Perumal2016_DRYaqlip",
+        "Perumal2016_DRYlip",
+        "Soria2017_DE",
+        "Soria2017_MGD",
+        "pSS2017_tears",
+        "pSS2019_tears_selected"
+      ],
+      "strict_reported_gene_n": 350,
+      "unambiguous_direction_gene_n": 348,
+      "direction_conflicted_gene_keys": [
+        "APOD",
+        "CLU"
+      ],
+      "n_up": 316,
+      "n_down": 32,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "FN1",
+        "LGALS3BP",
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [
+        "AIMP1",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "AZGP1",
+        "C4BPA",
+        "CCT7",
+        "CFH",
+        "CFL1",
+        "CST3",
+        "DCTN2",
+        "DDI2",
+        "DDX19A",
+        "DDX6",
+        "DMBT1",
+        "ECH1",
+        "EFHD2",
+        "EIF2S3",
+        "EIF3C",
+        "EIF3L",
+        "ENO1",
+        "EPPK1",
+        "EVPL",
+        "FGA",
+        "FKBP1A",
+        "GNAO1",
+        "HINT1",
+        "HNRNPA1",
+        "HNRNPA3",
+        "HPRT1",
+        "HSP90AB1",
+        "IFI16",
+        "ITIH1",
+        "KRT19",
+        "LACRT",
+        "LDHA",
+        "LDHB",
+        "LGALS3BP",
+        "MDH2",
+        "MTHFD1",
+        "MX1",
+        "MYL12B",
+        "NPC2",
+        "ORM1",
+        "ORM2",
+        "PHGDH",
+        "PLG",
+        "PRDX3",
+        "PSMA1",
+        "PSMB1",
+        "PSMC1",
+        "PSMD4",
+        "PSMD5",
+        "PSME1",
+        "RPL18",
+        "RPS14",
+        "SCGB1D1",
+        "SCGB2A1",
+        "TF",
+        "TXN",
+        "YBX1"
+      ],
+      "eligible_gene_keys": [
+        "A2M",
+        "AARS1",
+        "ACO2",
+        "ACTN4",
+        "ACTR1A",
+        "ACY1",
+        "AHNAK",
+        "AIMP1",
+        "ALDH1L1",
+        "ALDH3A1",
+        "ALDOC",
+        "ANXA1",
+        "ANXA6",
+        "ANXA9",
+        "AP1B1",
+        "AP2A2",
+        "APEX1",
+        "ARHGAP1",
+        "ARL3",
+        "ARPC4",
+        "ATP5F1A",
+        "ATP6V1E1",
+        "AZGP1",
+        "B2M",
+        "BAX",
+        "BCAS1",
+        "BDH2",
+        "C3",
+        "C4BPA",
+        "CAPNS1",
+        "CASP14",
+        "CASP7",
+        "CAST",
+        "CBR1",
+        "CCDC6",
+        "CCT2",
+        "CCT4",
+        "CCT5",
+        "CCT6A",
+        "CCT7",
+        "CCT8",
+        "CD44",
+        "CFB",
+        "CFH",
+        "CFL1",
+        "CIRBP",
+        "CNDP2",
+        "CNOT12",
+        "COPA",
+        "COPG1",
+        "CORO1B",
+        "CP",
+        "CPNE1",
+        "CRABP2",
+        "CRISP3",
+        "CSE1L",
+        "CST3",
+        "CTNNA1",
+        "CTSB",
+        "CTSG",
+        "CTSS",
+        "CYFIP1",
+        "DARS1",
+        "DBNL",
+        "DCTN1",
+        "DCTN2",
+        "DDAH2",
+        "DDI2",
+        "DDX1",
+        "DDX10",
+        "DDX17",
+        "DDX19A",
+        "DDX19B",
+        "DDX39B",
+        "DDX3X",
+        "DDX6",
+        "DERA",
+        "DHX9",
+        "DIAPH1",
+        "DMBT1",
+        "DNM2",
+        "DNPEP",
+        "DPYD",
+        "DSC2",
+        "DSG2",
+        "DYNC1H1",
+        "ECH1",
+        "ECHS1",
+        "EFHD2",
+        "EHD1",
+        "EIF2S3",
+        "EIF3A",
+        "EIF3C",
+        "EIF3I",
+        "EIF3L",
+        "EML4",
+        "ENO1",
+        "ENSA",
+        "EPB41L1",
+        "EPPK1",
+        "EPRS1",
+        "EPS8L2",
+        "ERAP1",
+        "ETF1",
+        "EVPL",
+        "EZR",
+        "FAM114A1",
+        "FGA",
+        "FKBP1A",
+        "FLII",
+        "FLNB",
+        "FN1",
+        "FUCA1",
+        "GAA",
+        "GALK1",
+        "GCN1",
+        "GET3",
+        "GFPT1",
+        "GIPC1",
+        "GLO1",
+        "GLRX",
+        "GNAO1",
+        "GPD1L",
+        "GPX1",
+        "GPX3",
+        "GSPT1",
+        "GYG1",
+        "HDDC2",
+        "HDHD2",
+        "HDLBP",
+        "HINT1",
+        "HK1",
+        "HNRNPA1",
+        "HNRNPA2B1",
+        "HNRNPA3",
+        "HNRNPF",
+        "HNRNPK",
+        "HNRNPM",
+        "HNRNPU",
+        "HP1BP3",
+        "HPRT1",
+        "HRG",
+        "HSP90AB1",
+        "HSP90B1",
+        "HSPA4",
+        "HSPA8",
+        "HSPA9",
+        "HUWE1",
+        "HYOU1",
+        "IFI16",
+        "ILF2",
+        "ILF3",
+        "IMPA1",
+        "IMPDH2",
+        "IPO5",
+        "IPO7",
+        "IQGAP1",
+        "ITIH1",
+        "JUP",
+        "KARS1",
+        "KHSRP",
+        "KIF5B",
+        "KNG1",
+        "KRT19",
+        "KYNU",
+        "LACRT",
+        "LASP1",
+        "LCN1",
+        "LDHA",
+        "LDHB",
+        "LGALS3BP",
+        "LMNA",
+        "LMO7",
+        "LRBA",
+        "LRG1",
+        "LRRC47",
+        "LRRFIP1",
+        "LTF",
+        "LYZ",
+        "MAT2A",
+        "MAT2B",
+        "MDH2",
+        "ME1",
+        "MPI",
+        "MSLN",
+        "MTHFD1",
+        "MVP",
+        "MX1",
+        "MYH14",
+        "MYL12B",
+        "MYL6",
+        "MYO6",
+        "NAMPT",
+        "NECTIN4",
+        "NEDD8",
+        "NHERF1",
+        "NIBAN2",
+        "NPC2",
+        "NQO1",
+        "NSF",
+        "NT5C",
+        "NT5C3A",
+        "NUCB2",
+        "NUCLEOLIN",
+        "NUDT5",
+        "OPLAH",
+        "ORM1",
+        "ORM2",
+        "OSBP",
+        "OTUB1",
+        "OXSR1",
+        "PA2G4",
+        "PABPC1",
+        "PAK2",
+        "PARK7",
+        "PCBP2",
+        "PDCD4",
+        "PDIA4",
+        "PEBP1",
+        "PFDN2",
+        "PGM2",
+        "PHGDH",
+        "PIGR",
+        "PIN1",
+        "PIP",
+        "PITPNB",
+        "PLEC",
+        "PLG",
+        "PLIN3",
+        "PLS1",
+        "PNP",
+        "PPL",
+        "PPP1CB",
+        "PPP1R7",
+        "PPP2R1A",
+        "PPP3CA",
+        "PRDX2",
+        "PRDX3",
+        "PRDX6",
+        "PRKDC",
+        "PSAP",
+        "PSMA1",
+        "PSMA5",
+        "PSMA7",
+        "PSMB1",
+        "PSMC1",
+        "PSMC2",
+        "PSMC5",
+        "PSMD1",
+        "PSMD11",
+        "PSMD13",
+        "PSMD14",
+        "PSMD2",
+        "PSMD3",
+        "PSMD4",
+        "PSMD5",
+        "PSME1",
+        "PTPA",
+        "PYCARD",
+        "QARS1",
+        "RAB25",
+        "RAB7A",
+        "RARS1",
+        "RCC1",
+        "RNH1",
+        "RPL11",
+        "RPL13",
+        "RPL18",
+        "RPL6",
+        "RPL7",
+        "RPL7A",
+        "RPLP2",
+        "RPS13",
+        "RPS14",
+        "RPS6KA3",
+        "RPS7",
+        "RPS9",
+        "RRBP1",
+        "RTRAF",
+        "RUVBL1",
+        "S100A14",
+        "S100A6",
+        "S100A8",
+        "S100A9",
+        "S100P",
+        "SCEL",
+        "SCGB1D1",
+        "SCGB2A1",
+        "SEC22B",
+        "SEC31A",
+        "SERPINC1",
+        "SERPING1",
+        "SET",
+        "SH2D4A",
+        "SH3BGRL2",
+        "SH3GLB2",
+        "SHTN1",
+        "SLC12A2",
+        "SLK",
+        "SLPI",
+        "SNX2",
+        "SORD",
+        "SPRR3",
+        "SPTAN1",
+        "SPTBN1",
+        "ST13",
+        "SYNCRIP",
+        "TCP1",
+        "TF",
+        "TFF1",
+        "TGM2",
+        "TJP2",
+        "TKFC",
+        "TKT",
+        "TLN1",
+        "TNFAIP2",
+        "TOM1",
+        "TPD52",
+        "TPD52L2",
+        "TRIM16",
+        "TRIM29",
+        "TRIP10",
+        "TWF1",
+        "TXN",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UBE2V1",
+        "UCHL3",
+        "UGP2",
+        "USO1",
+        "USP14",
+        "USP47",
+        "VARS1",
+        "VAT1",
+        "VCP",
+        "VPS13C",
+        "VPS35",
+        "VWA5A",
+        "WASF2",
+        "XDH",
+        "XRCC5",
+        "YBX1",
+        "YWHAB",
+        "YWHAE",
+        "YWHAZ",
+        "ZG16B",
+        "ZNF185"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 316,
+          "focal_label_n": 19,
+          "focal_ratio": 0.060126582278481014,
+          "opposite_n": 32,
+          "opposite_label_n": 7,
+          "table_2x2": [
+            [
+              19,
+              297
+            ],
+            [
+              7,
+              25
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.22847522847522847,
+          "p_value": 0.9989779989112301,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.22847522847522847"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 32,
+          "focal_label_n": 6,
+          "focal_ratio": 0.1875,
+          "opposite_n": 316,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              6,
+              26
+            ],
+            [
+              0,
+              316
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 3.836155870205454e-07,
+          "q_value": 5.370618218287635e-06,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes"
+    },
+    {
+      "group_type": "human_subtype",
+      "group_id": "ALL:bidirectional_only",
+      "source_cohort_ids": [
+        "GVHD2020_TableS3",
+        "MGD2023_LFQ",
+        "Soria2017_DE"
+      ],
+      "strict_reported_gene_n": 125,
+      "unambiguous_direction_gene_n": 124,
+      "direction_conflicted_gene_keys": [
+        "APOD"
+      ],
+      "n_up": 92,
+      "n_down": 32,
+      "annotation_missing_gene_keys": [],
+      "multi_label_gene_keys": [
+        "FN1",
+        "LGALS3BP",
+        "LTF"
+      ],
+      "non_one2one_gene_keys": [
+        "ATP6V1E1",
+        "AZGP1",
+        "C4BPA",
+        "CFH",
+        "CFL1",
+        "CST3",
+        "DDI2",
+        "DMBT1",
+        "FKBP1A",
+        "HSP90AB1",
+        "ITIH1",
+        "KRT19",
+        "LACRT",
+        "LDHA",
+        "LGALS3BP",
+        "MYL12B",
+        "NPC2",
+        "ORM2",
+        "PHGDH",
+        "PLG",
+        "PSMA1",
+        "PSMB1",
+        "PSMD5",
+        "PSME1",
+        "SCGB1D1",
+        "SCGB2A1",
+        "TF",
+        "TXN"
+      ],
+      "eligible_gene_keys": [
+        "A2M",
+        "AARS1",
+        "ACTN4",
+        "ACTR1A",
+        "ANXA1",
+        "ARPC4",
+        "ATP6V1E1",
+        "AZGP1",
+        "B2M",
+        "C3",
+        "C4BPA",
+        "CAPNS1",
+        "CASP14",
+        "CBR1",
+        "CCT2",
+        "CCT6A",
+        "CCT8",
+        "CD44",
+        "CFB",
+        "CFH",
+        "CFL1",
+        "CLU",
+        "CNDP2",
+        "CORO1B",
+        "CP",
+        "CRISP3",
+        "CSE1L",
+        "CST3",
+        "CTSB",
+        "CTSG",
+        "CTSS",
+        "DBNL",
+        "DCTN1",
+        "DDI2",
+        "DDX10",
+        "DDX19B",
+        "DMBT1",
+        "DNPEP",
+        "DSC2",
+        "ERAP1",
+        "EZR",
+        "FKBP1A",
+        "FN1",
+        "FUCA1",
+        "GET3",
+        "GIPC1",
+        "GPX3",
+        "GYG1",
+        "HNRNPK",
+        "HRG",
+        "HSP90AB1",
+        "HSPA8",
+        "HUWE1",
+        "HYOU1",
+        "IPO5",
+        "ITIH1",
+        "KNG1",
+        "KRT19",
+        "LACRT",
+        "LCN1",
+        "LDHA",
+        "LGALS3BP",
+        "LRG1",
+        "LTF",
+        "LYZ",
+        "MSLN",
+        "MYH14",
+        "MYL12B",
+        "MYL6",
+        "NAMPT",
+        "NHERF1",
+        "NPC2",
+        "NSF",
+        "NUCB2",
+        "ORM2",
+        "PABPC1",
+        "PCBP2",
+        "PHGDH",
+        "PIGR",
+        "PIP",
+        "PITPNB",
+        "PLG",
+        "PPP1R7",
+        "PPP2R1A",
+        "PPP3CA",
+        "PRDX2",
+        "PRDX6",
+        "PSAP",
+        "PSMA1",
+        "PSMA5",
+        "PSMA7",
+        "PSMB1",
+        "PSMC5",
+        "PSMD1",
+        "PSMD5",
+        "PSME1",
+        "PTPA",
+        "RNH1",
+        "S100A14",
+        "S100A6",
+        "S100A8",
+        "S100A9",
+        "SCGB1D1",
+        "SCGB2A1",
+        "SHTN1",
+        "SLPI",
+        "SPRR3",
+        "ST13",
+        "TF",
+        "TFF1",
+        "TGM2",
+        "TKT",
+        "TOM1",
+        "TXN",
+        "UBA6",
+        "UBA7",
+        "UBE2N",
+        "UBE2V1",
+        "UCHL3",
+        "USP14",
+        "USP47",
+        "VWA5A",
+        "YWHAB",
+        "YWHAZ"
+      ],
+      "tests": [
+        {
+          "target_compartment": "Plasma",
+          "focal_direction": "UP",
+          "opposite_direction": "DOWN",
+          "focal_n": 92,
+          "focal_label_n": 15,
+          "focal_ratio": 0.16304347826086957,
+          "opposite_n": 32,
+          "opposite_label_n": 8,
+          "table_2x2": [
+            [
+              15,
+              77
+            ],
+            [
+              8,
+              24
+            ]
+          ],
+          "row_order": [
+            "UP",
+            "DOWN"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": 0.5844155844155844,
+          "p_value": 0.9095007227717862,
+          "q_value": 1.0,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "0.5844155844155844"
+        },
+        {
+          "target_compartment": "Lacrimal",
+          "focal_direction": "DOWN",
+          "opposite_direction": "UP",
+          "focal_n": 32,
+          "focal_label_n": 6,
+          "focal_ratio": 0.1875,
+          "opposite_n": 92,
+          "opposite_label_n": 0,
+          "table_2x2": [
+            [
+              6,
+              26
+            ],
+            [
+              0,
+              92
+            ]
+          ],
+          "row_order": [
+            "DOWN",
+            "UP"
+          ],
+          "column_order": [
+            "has_target_annotation",
+            "no_target_annotation"
+          ],
+          "alternative": "greater",
+          "odds_ratio": null,
+          "p_value": 0.00020293292503125143,
+          "q_value": 0.0018940406336250132,
+          "test_status": "TESTED_REPORTED_DIRECTION_BACKGROUND",
+          "odds_ratio_display": "inf"
+        }
+      ],
+      "background": "Only this group’s reported unambiguous strict-ortholog directions; no unreported proteins added. Per-cohort genes deduplicated. Subtype aggregate genes deduplicated and any cross-cohort UP/DOWN conflicts excluded; cohorts may share controls.",
+      "interpretation": "Exploratory annotation enrichment among selected reported proteins; neither complete assayed universe nor independent tissue-origin validation.",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only"
+    }
+  ],
+  "human_core_annotations": [
+    {
+      "ortholog_key": "ACO2",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LMO7",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "S100A8",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "S100A9",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "SCGB2A1",
+      "subtype_group": "A",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "DMBT1",
+      "subtype_group": "C",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "S100A9",
+      "subtype_group": "C",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "TF",
+      "subtype_group": "C",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "ACO2",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "ANXA1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "ATP6V1E1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "C3",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CBR1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CCT6A",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CCT8",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CFL1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CORO1B",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "DCTN1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "DMBT1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "HUWE1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LACRT",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LCN1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LGALS3BP",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal",
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LMO7",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "MYH14",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "NSF",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "ORM1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PIGR",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PIP",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PSMA1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PSMC5",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PSMD5",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "S100A8",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "S100A9",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "SCGB2A1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "SHTN1",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "SPRR3",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "TF",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "UBA6",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "UBA7",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "UBE2N",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "VCP",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "VWA5A",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "YWHAZ",
+      "subtype_group": "ALL",
+      "scope_analysis": "all_scopes",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "C3",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CBR1",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "CFL1",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LCN1",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "LGALS3BP",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal",
+        "Plasma"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PIGR",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "PIP",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "DOWN",
+      "compartment_labels": [
+        "Lacrimal"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    },
+    {
+      "ortholog_key": "YWHAZ",
+      "subtype_group": "ALL",
+      "scope_analysis": "bidirectional_only",
+      "consensus_direction": "UP",
+      "compartment_labels": [
+        "Other"
+      ],
+      "role": "Core descriptive view only; not used to truncate Fisher background"
+    }
+  ],
+  "core_consensus_ready": true,
+  "multiplicity": {
+    "method": "Benjamini-Hochberg",
+    "family": "All valid per-cohort and human-subtype/scope directional compartment tests in this JSON; NA tests omitted",
+    "tested_n": 28,
+    "dependency_note": "Shared cohorts/controls and overlapping subtypes/scopes produce dependent exploratory tests. BH q-values are descriptive multiplicity control, not independent replication."
+  },
+  "nonstrict_L2_descriptive_panel": [
+    {
+      "cohort_id": "Yogo2026_KCS_direction",
+      "source_key": "3e37fc27518979f18643028e",
+      "protein_id_raw": "A0A5F4C7V2",
+      "protein_name_raw": "Immunoglobulin gamma heavy chain C",
+      "direction": "UP",
+      "is_ig": "True",
+      "annotation_accession": "A0A5F4C7V2",
+      "annotation_basis": "source_protein_descriptive_only",
+      "compartment_labels": "Other",
+      "annotation_status": "INACTIVE_DELETED_ENTRY_NO_TISSUE_ANNOTATION"
+    }
+  ],
+  "flux_and_treatment_evidence": {
+    "Yogo2026": {
+      "source_path": "data/raw/pmc_papers/PMC12837657_ncbi.xml",
+      "source_sha256": "5472b20e15a409bd416639fc35184492c311d970bde589dd576d6608dead8d93",
+      "observed_total_concentration": {
+        "KCS_mean_mg_mL": 30.7,
+        "KCS_sd": 13.5,
+        "healthy_mean_mg_mL": 11.5,
+        "healthy_sd": 1.8,
+        "ratio_of_group_means": 2.6695652173913045,
+        "test": "Mann-Whitney U",
+        "p_value": "<0.032"
+      },
+      "STT_proxy": {
+        "KCS_mean_mm_min": 5.4,
+        "KCS_sd": 1.8,
+        "healthy_mean_mm_min": 22.9,
+        "healthy_sd": 5.6,
+        "ratio_of_group_means": 0.23580786026200876,
+        "measurement_type": "Strip wetting mm/min, not measured tear volume or volumetric flow"
+      },
+      "total_protein_proxy": {
+        "product_of_mean_ratios": 0.6295044617429277,
+        "calculation": "(30.7/11.5)*(5.4/22.9)",
+        "paper_descriptive_ratio": 0.64,
+        "source_rounding_note": "Recalculation from reported rounded means is approximately 0.6295; preserve publication 0.64 separately, not overwrite.",
+        "statistical_test": null,
+        "is_directly_measured_absolute_protein_secretion": false,
+        "is_mean_individual_flux": false
+      },
+      "conditional_fraction_thresholds": {
+        "concentration_scale": 0.3745928338762215,
+        "STT_times_concentration_scale_recalculated": 1.5885510918084207,
+        "STT_times_concentration_scale_paper_0_64": 1.5625,
+        "definition": "Fraction fold F times selected total scale R equals 1 at F=1/R. Symbolic conditional threshold only; not an observed protein FC."
+      },
+      "protein_specific_interpretation": {
+        "named_UP": [
+          "Serum albumin",
+          "Lactotransferrin isoform 1",
+          "Immunoglobulin gamma heavy chain C"
+        ],
+        "named_UP_effect_type": "Qualitative normalized-spot abundance direction, no numerical fraction FC",
+        "protein_specific_FC": null,
+        "protein_specific_absolute_flux": null,
+        "LYZ_direction": null,
+        "Can_f_1_direction": null,
+        "unidentified_sub_10kDa_signals": "Reduced/absent, cannot assign to LYZ/PRR4/OPRPN or any identified protein"
+      },
+      "limitations": [
+        "STT is a wetting/flow proxy, not volume.",
+        "Product of concentration group mean and STT group mean is not mean individual protein flux.",
+        "Reported normalized spot directions do not supply numerical fraction folds; neither UP nor DOWN alone determines absolute protein-specific output.",
+        "Total concentration increase and proxy total output decrease can coexist. This does not establish absolute lacrimal secretory failure or an individually measured secretion deficit.",
+        "No uncertainty interval or biological per-protein test is inferred from descriptive source tables."
+      ],
+      "evidence_paragraphs": [
+        "Healthy beagles showed STT values of 22.9 ± 5.6 mm/min, whereas dogs with KCS exhibited STT values of 5.4 ± 1.8 mm/min, consistent with the diagnostic threshold used for inclusion. Total tear protein concentration, determined by UV absorbance at 280 nm was significantly higher in the KCS group (30.7 ± 13.5 mg/mL) than in the healthy controls (11.5 ± 1.8 mg/mL; Mann–Whitney U test, p < 0.032; Table 1).",
+        "Although the dogs in the KCS group exhibited significantly higher total tear protein concentration (30.7 ± 13.5 mg/mL) than healthy dogs (11.5 ± 1.8 mg/mL), their overall tear production rate was markedly reduced (5.4 ± 1.8 vs. 22.9 ± 5.6 mm/min).",
+        "When tear volume and protein concentration were integrated, the estimated total protein flux per minute in the KCS group was approximately 0.64 relative to that of the healthy controls (set as 1.00; Table 2). This indicates that overall tear protein output was reduced despite the elevated protein concentration. This pattern suggests that, although protein concentration increased—likely due to tear film dehydration and the presence of serum-derived proteins—the total secreted protein output was diminished in the KCS group, reflecting the combined effects of aqueous deficiency and compositional remodeling of the tear film.",
+        "Statistical testing was limited to total tear protein concentration and STT values, as this study was not designed for quantitative inter-protein comparison; Table 2 and Table 3, therefore, present descriptive and structural comparisons only.",
+        "PMF of the mass spectra—obtained via MALDI-TOF MS of tryptic digests from differential spots excised from 2D gels—against Swiss-Prot/NCBInr (taxonomy: Canis familiaris) resulted in the identification of 5 proteins. These included serum albumin (coverage 37.0%; theoretical 68,605 Da/pI 5.5), lactotransferrin isoform 1 (43.6%; 77,296 Da/pI 8.6), immunoglobulin (Ig) gamma heavy chain C (25.3%; 51,843 Da/pI 6.2), major allergen Can f 1 (58.6%; 19,248 Da/pI 5.9), and lysozyme C, milk isozyme (36.4%; 14,472 Da/pI 8.6) (Table 3). Notably, albumin, lactotransferrin, and Ig heavy chain were up-regulated in KCS samples compared to the controls, aligning with the increased intensity of HMW spots observed on the 2DE gels (Figure 2).",
+        "The total tear protein concentration was significantly higher in the dogs with KCS (30.7 ± 13.5 mg/mL) than in the healthy dogs (11.5 ± 1.8 mg/mL). This pattern contrasts with findings pertaining to human nonautoimmune dry eye, where total protein levels have been shown to decrease. For instance, Versura et al. reported significantly lower total tear protein concentrations in patients with evaporative or age-related dry eye than in healthy individuals (9.89 ± 2.28 vs. 6.44 ± 2.1 mg/mL), while also identifying lysozyme-C (LYS-C), lactoferrin (LACTO), tear lipocalin-1 (LIPOC-1), zinc-alpha-2-glycoprotein (ZAG-2), transferrin (TRANSF), and serum albumin (ALB) as the predominant tear proteins [22]."
+      ]
+    },
+    "Sussadee2021_CsA": {
+      "source_path": "data/raw/pmc_papers/PMC8304416_ncbi.xml",
+      "source_sha256": "c827e73bc3ef30c1627ff559f2703818223763163eb219a7a4e2c9c02e917aa9",
+      "contrast": "Post-CsA versus untreated KCS",
+      "direct_supported_direction": {
+        "HSPB1": "DOWN",
+        "S100A12": "DOWN"
+      },
+      "LYZ_separate_evidence": {
+        "KCS_vs_healthy": "DOWN",
+        "post_CsA_vs_healthy": "Persistent low/non-restored lysozyme is described in source, with ambiguous endpoint wording; no numerical post/healthy effect recovered.",
+        "post_vs_pre_CsA": null,
+        "restriction": "Do not encode persistent low expression or ambiguous narrative as a matched post/pre contrast."
+      },
+      "design": {
+        "healthy_dogs": 15,
+        "untreated_KCS_dogs": 13,
+        "treated_dogs_subset_of_KCS": 10,
+        "CsA_percent": 2,
+        "days": 45,
+        "pooling": "Eluted tear protein pooled by group",
+        "replication": "Triplicate gels are technical replicates, not independent dog protein measurements"
+      },
+      "limitations": [
+        "Post-treatment group contains 10 of 13 baseline KCS dogs; no individual matched protein measurements.",
+        "Group pooling and responder selection prevent paired protein inference.",
+        "ANOVA spot significance is global; no pairwise protein p-values imputed.",
+        "No CsA-associated LYZ restoration inferred."
+      ],
+      "evidence_paragraphs": [
+        "Tear samples were collected from dogs of either gender and of any breed. The age of the dogs ranged from 2 to 13 years (mean 6.78 years). The vision of all dogs was examined by an obstacle test. Ophthalmic examination was performed, including menace response, dazzle reflex, and pupillary light reflex. The anterior segment of the eyes was examined using a portable slit lamp biomicroscope (SL-15, Kowa Optimed, Japan). Intraocular pressure was measured using a tonometer (TonoVet, iCare, Finland). The subjects were divided into three groups. The control group (G1) consisted of 15 dogs (two mixed breeds, three Shih Tzu, two Pomeranian, two Thai Ridgeback, and one each of Poodle, English Cocker Spaniel, Chihuahua, Labrador Retriever, French bulldog, and Jack Russell) classified as healthy based on an STT value more than 15 mm/min with no abnormal ocular signs or diseases. The KCS group (G2) consisted of 13 dogs (three mixed breeds, two French bulldogs, three Shih Tzu, two English Cocker Spaniel, and one each of Maltese, Poodle, and Pomeranian) diagnosed with KCS based on an STT value ≤10 mm/min. The G3 consisted of 10 of the 13 dogs from G2 that were first diagnosed as KCS and then received topical CsA (2% concentration in corn oil) twice daily for 45 days. The cyclosporine 2% was prepared by diluting the 100 mg/tab cyclosporine for oral administration (Atopica®, R.P. Scherer GmbH and Co.KG., Eberbach/Baden, Germany), using corn oil. The mixture was filtered through a 0.45 mm, Whatman® membrane filter nylon. In severe cases (STT <5 mm/min), when considered necessary by the veterinarian, dogs were treated with commercial artificial tears 3 times a day. All dogs were given a general physical examination and general hematology and serum biochemistry. Only dogs with normal hematology and serum biochemistry values were included in this study. Dogs in the G2 group were excluded from the study if they had ever been treated previously with topical or systemic CsA or with any of the following drugs within 14 days before the study: Topical or systemic corticosteroids, atropine, antihistamines, pilocarpine, or sulfa-containing drugs, essential fatty acids or general anesthetics. Other exclusion criteria included the presence of any systemic disease other than dermatological disorders or of any ocular diseases affecting the ocular surface other than those related to orbital conformation in brachycephalic breeds. The study did not include dogs in which KCS had been determined to be congenital or secondary to neuroparalysis, secondary to surgery of the nictitans gland, due to distemper, or to the use of lacrimotoxic drugs.",
+        "To be free of salt or other disturbing agents and provide an appropriate concentration for 2-DE analysis, tear proteins were extracted from STT strips and immediately precipitated. The eluted tear proteins were pooled from each group and centrifuged at 15,000 rpm at 4°C for 5 min. The supernatant was precipitated using the chloroform-methanol method. Briefly, 250 μL of protein solubilized in lysis buffer were incubated with 600 μL methanol, 150 μL chloroform, and 450 μL deionized water. The mixture was centrifuged at 14,000 rpm at 4°C for 5 min. The protein pellet was rinsed with 1 mL methanol and then air-dried, after which the pellets were rehydrated in lysis buffer. The eluted proteins were incubated in an ultrasonic bath for 30 min and centrifuged at 12,000 rpm at 4°C for 10 min. The supernatant was kept at −20oC until used. The tear protein concentration was determined using a Bradford assay at a wavelength of 280 nm.",
+        "The identified proteins are shown in Table-1. Spots 1-6 were identified as the lysozyme C protein. Based on the intensity of staining (using Coomassie blue), the amount of lysozyme C in KCS dogs appeared to be less than in the healthy dog tears. Many of the protein groups displayed charge heterogeneity, most likely due to post-translational processing [16]. Spot nos. 7, 8, 9, and 10 in KCS dog tears and spot nos. 7, 9, and 10 in CsA dogs were identified as keratin protein which was not detected in healthy dogs in the same area. Heat shock protein beta-1 (HSPB1) (spot no. 11) was detected in all groups of dog tears but had a higher intensity of staining in KCS dog tears than in the healthy and CsA dog tears. Another major tear protein, protein S100-A12 (spot no. 12), detected in the low-molecular-weight area was found only in KCS dog tears. Interestingly, protein identification in tears from dogs that had received topical CsA twice daily for 45 days (G3 dog group) had similar tears to the KCS dogs, except for the significant decrease of lysozyme C and S100-A12.",
+        "Protein spots of lysozymes were detected variably in the 2-DE map of tear fluid samples from all dog groups. Lysozyme has important roles in tear fluids to protect the eye from bacterial infection. It is manufactured in the acinar cells of the lacrimal glands. Lysozyme has an antibacterial action with hydrolyzing glycosidic bonds, particularly those of certain Gram-positive bacteria, in the bacterial cell walls [25]. Lysozyme occurs as an abundant protein in all tear fluids of humans, cows, sheep, and camels [26]. A previous study found that the lysozyme concentrations in tears varied depending on the animal species and may contribute to differing susceptibilities to ocular disorders [27]. The current study identified a statistically significant decrease in lysozyme in the KCS dogs, indicating not only a decrease in lacrimal gland synthesis but also reduced lysozyme could lead to an increased predisposition to the development of infection in the ocular surface. Similarly, a human study reported the amount of lysozyme in human tears also decreased in early dry eye [14]. The tear lysozyme was used as one of the potential biomarkers for diagnosis of human dry eye and mucosal immune competence [14,23,28,29]. In the current study, we collected tear samples of the G3 dogs from the KCS dogs who had received CsA for only 45 days, at which time, the concentration of lysozyme was still decreasing. This indicated that it might need longer than 45 days for CsA dogs to improve the amount of tear lysozyme they produce."
+      ]
+    }
+  },
+  "source_identity_review_receipts": [
+    {
+      "path": "data/processed/gate1/yogo_ltf_independent_review.json",
+      "sha256": "d7180e47ba00fbab6c6da8a1a2d223cd7106b11cd6aedb29545de672725ee665"
+    },
+    {
+      "path": "data/processed/gate1/source_identifier_name_audit.tsv",
+      "sha256": "246ae5f40952420e089682647e044bfe9e756bdd240a4136f47f0e6aefd74344"
+    },
+    {
+      "path": "data/processed/gate1/gate1_rehydrated_uniprot_entries.json",
+      "sha256": "a8774a6941566e1b3801278e52d2e60e330f36178fa9f6ce987d42595c9e5ac6"
+    },
+    {
+      "path": "data/processed/gate1/gate1_rescue_uniprot_entries.json",
+      "sha256": "0c39cd16a139bcc6a1a960ff8655ce71a4e4265e4577d95049b069db212730fb"
+    },
+    {
+      "path": "data/processed/gate1/canonical_entry_rehydration_receipt.json",
+      "sha256": "ffc39dc9c3b2d627ab5c4e589fdb8fcd2c54a28b394af5af66d0c2fad8ee672f"
+    },
+    {
+      "path": "data/processed/gate1/source_conflict_query_cache/3bb4c5c9d57c79052d025d65.json",
+      "sha256": "8741b8db65673248f574b2045a63591ab384624d9336869cb538dec211b107e9"
+    },
+    {
+      "path": "data/processed/gate1/source_conflict_query_cache/80c1e0ed19c43d0fe1950307.json",
+      "sha256": "95c587c71baf45265197060e2f2e2194fd4afddce6275fb0a34594a0ed34913f"
+    },
+    {
+      "path": "data/processed/gate1/source_conflict_query_cache/afb1e01bcecb93d38d93ccb8.json",
+      "sha256": "a851a4ab39e32c20d1684f8e841fbdef4901d1659ce649ff115203a8af52e2a4"
+    }
+  ],
+  "limitations": [
+    "Plasma/tissue mentions indicate association or detection, not exclusive source, leakage or secretion mechanism.",
+    "Incomplete target association annotation makes target ratios conservative annotation counts rather than tissue-origin prevalence; a canonical secreted tear protein may remain Other when allowed UniProt fields lack a lacrimal/tear mention.",
+    "Only reported UP/DOWN genes form 2x2 backgrounds; no unreported or undetected proteins are classified as unchanged.",
+    "Conflicting gene directions are excluded and listed. One-direction tables and constant-compartment tables are NA.",
+    "One:many targets are kept as separate verified gene keys, with non-one2one labels; genes within orthology groups and experiments are not necessarily statistically independent.",
+    "Ig and other nonstrict L2 remain visible only in source-protein descriptive panel.",
+    "Core annotations are a separate view; all per-cohort strict reported directions define enrichment backgrounds.",
+    "UP-only reports can dominate aggregate subtype UP denominators; all_scopes versus bidirectional_only summaries are reporting-coverage sensitivity analyses, not confirmation of general secretion biology."
+  ],
+  "source_receipts": [
+    {
+      "path": "data/processed/gate1/gene_direction_evidence.tsv",
+      "sha256": "e3519580577a125ff3a4e148375ca4fb42847c93fa01249fdf220be7ad574508"
+    },
+    {
+      "path": "data/processed/uniprot_candidates_v2.json",
+      "sha256": "40261391fe436a790f7be43fbd530c1ea81f2e51361c44fce91b3faa4fac31f4"
+    },
+    {
+      "path": "data/processed/gate1/protein_compartment_annotations.tsv",
+      "sha256": "d84739d4d306eb44f056a3795a10981d35ca5c5e66f8f0d3da34cf7139cfb35d"
+    },
+    {
+      "path": "data/processed/gate1/human_subtype_consensus.tsv",
+      "sha256": "bb94368d13f050f464b865028c13b3d0aba643e3c894679e97382d4be63209f6"
+    },
+    {
+      "path": "data/processed/gate1/api_cache/uniprot_A0A5F4C7V2.json",
+      "sha256": "14a2000966302dc578453f9ab9bd403bb1897cefbac9ac3e8daa3786873b248c"
+    }
+  ]
+}

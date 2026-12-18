@@ -1,0 +1,58 @@
+Cohort / Contrast,"Citation
+DOI",Species & Subtype,Cases / Controls (n),Sampling & Platform,Reporting Scope,Comparison,Key Methodological Notes
+Ritchoo 2022 (Baseline),"Ritchoo et al. (2022)
+10.1186/s12917-022-03543-7",Canine — Baseline,0 / 16,Schirmer strip / capillary / sponge; 2DE-LC-MS/MS,Healthy baseline catalog,Healthy baseline detection,Pooled healthy samples and selected method-sensitive spots; not a full-spectrum detection background.
+Winiarczyk 2015 (Baseline),"Winiarczyk et al. (2015)
+10.1371/journal.pone.0144242",Canine — Baseline,0 / 6,Schirmer strip; 1DE-MALDI-TOF-MS/MS,Healthy baseline catalog,Healthy baseline detection,Healthy catalog only. Cross-species database hits require source-species checks.
+Winiarczyk 2025 (Sex),"Winiarczyk et al. (2025)
+10.3390/ani15070904",Canine — Baseline,0 / 22,Schirmer strip; 2DE-MALDI-TOF-MS,Healthy baseline catalog,Healthy baseline detection,Healthy sex comparison used only as a baseline detection catalog.
+Sussadee 2021 (CsA),"Sussadee et al. (2021)
+10.14202/vetworld.2021.1711-1717",Canine — Post-CsA,10 / 13,Schirmer strip; 2DE-MS (instrument not specified),Pooled 2DE (omnibus ANOVA),Post-CsA vs. Pre-CsA/KCS,Follow-up subset of the KCS group. Pooled treatment observations do not establish paired or causal drug effects.
+Sussadee 2021 (KCS),"Sussadee et al. (2021)
+10.14202/vetworld.2021.1711-1717",Canine — KCS,13 / 15,Schirmer strip; 2DE-MS (instrument not specified),Pooled 2DE (omnibus ANOVA),Disease vs. Healthy Control,Pooled tears with technical gel replicates; omnibus results do not establish pairwise significance.
+Winiarczyk 2020 (Diabetes),"Winiarczyk et al. (2020)
+10.3390/ani10122416",Canine — Diabetic (non-KCS),15 / 13,Schirmer strip; 2DE-MALDI-TOF-MS,2DE (two-group ANOVA),Disease vs. Healthy Control,Diabetic dogs without ocular pathology; non-KCS comparator. Final analyzed group sizes are retained.
+Yogo 2026 (KCS),"Yogo et al. (2026)
+10.3390/ani16020160",Canine — KCS,7 / 5,Schirmer strip; 2DE-MALDI-TOF-MS,Qualitative 2DE direction,Disease vs. Healthy Control,Relative spot directions only; no protein-specific fold changes or differential-expression P values were reported.
+Das 2021 (pSS subset),"Das et al. (2021)
+10.3389/fphar.2021.787193",Human — ADDE / SS-DED,4 / 4,Microcapillary / wash (source discrepancy); Dimethyl LC-MS/MS (Orbitrap Fusion Lumos),Bidirectional discovery (author subset),Disease vs. Healthy Control,Author-selected significant subset. Sampling-label and MMP9 fold-change discrepancies remain unresolved.
+Perumal 2016 (ADDE; AIMS),"Perumal et al. (2016)
+10.1038/srep29629",Human — ADDE / SS-DED,20 / 20,Schirmer strip; LC-MS/MS-LFQ + targeted AIMS,Targeted AIMS panel,Disease vs. Healthy Control,Pooled targeted verification subset with technical replicates; unreported proteins are not coded as unchanged.
+Perumal 2016 (ADDE; LFQ),"Perumal et al. (2016)
+10.1038/srep29629",Human — ADDE / SS-DED,20 / 20,Anesthetized basal Schirmer strip; PBS elution; LFQ/iBAQ LC-MS/MS (LTQ-Orbitrap),Bidirectional discovery (selected DE),Disease vs. Healthy Control,Recovered discovery contrasts from the same AIMS parent. Untested quantified proteins are not coded as nonsignificant.
+Prasad 2026 (ADDE),"Prasad et al. (2026)
+10.1167/iovs.67.10.8",Human — ADDE / SS-DED,16 / 24,Schirmer strip; LFQ LC-MS/MS (Orbitrap Exploris),Bidirectional discovery (full contrast),Disease vs. Healthy Control,Shared controls and unresolved source sample-count discrepancy; whole-parent exclusion retained as sensitivity analysis.
+Soria 2017 (ADDE),"Soria et al. (2017)
+10.1038/s41598-017-17536-2",Human — ADDE / SS-DED,7 / 18,Capillary; LC-MS/MS-LFQ,LC-MS/MS (omnibus contrasts),Disease vs. Healthy Control,Selected disease/control contrasts; omnibus q values are not pairwise P values. Controls are shared with MGD.
+pSS 2017 (Selected UP),"Aqrawi et al. (2017)
+10.1186/s13075-017-1228-x",Human — ADDE / SS-DED,11 / 11,Schirmer strip; LC-MS/MS-DDA (Q Exactive),Up-only selected list,Disease vs. Healthy Control,Selected upregulated tear proteins only; saliva and extracellular-vesicle sample sizes are not substituted.
+pSS 2019 (Selected UP),"Aqrawi et al. (2019)
+10.1186/s13075-019-1961-4",Human — ADDE / SS-DED,10 / 10,Schirmer strip; LC-MS/MS-DDA (Q Exactive),Up-only selected list,Disease vs. Healthy Control,Up-only tear comparison; absence from this list is not an unchanged result.
+Muttuvelu 2023 (MGD),"Muttuvelu et al. (2023)
+10.3390/ijms242015115",Human — EDE / MGD,10 / 11,Schirmer strip; LC-MS/MS-LFQ,Bidirectional discovery (selected DE),Disease vs. Healthy Control,Selected differential list with MGD/control ratios; not a full quantitative background.
+Perumal 2016 (EDE; AIMS),"Perumal et al. (2016)
+10.1038/srep29629",Human — EDE / MGD,20 / 20,Schirmer strip; LC-MS/MS-LFQ + targeted AIMS,Targeted AIMS panel,Disease vs. Healthy Control,Pooled targeted verification subset with technical replicates; unreported proteins are not coded as unchanged.
+Perumal 2016 (EDE; LFQ),"Perumal et al. (2016)
+10.1038/srep29629",Human — EDE / MGD,20 / 20,Anesthetized basal Schirmer strip; PBS elution; LFQ/iBAQ LC-MS/MS (LTQ-Orbitrap),Bidirectional discovery (selected DE),Disease vs. Healthy Control,Recovered discovery contrasts from the same AIMS parent. Untested quantified proteins are not coded as nonsignificant.
+Perumal 2025 (EDE; T1),"Perumal et al. (2025)
+10.3390/jcm14155525",Human — EDE / MGD,15 / 15,Schirmer strip; LFQ/iBAQ LC-MS/MS (Orbitrap XL),Bidirectional discovery (full contrast),Disease vs. Healthy Control (Baseline T1),Baseline T1 only; overlapping participants and controls share one parent. Missing T1 tests are not nonsignificant results.
+Prasad 2026 (EDE),"Prasad et al. (2026)
+10.1167/iovs.67.10.8",Human — EDE / MGD,25 / 24,Schirmer strip; LFQ LC-MS/MS (Orbitrap Exploris),Bidirectional discovery (full contrast),Disease vs. Healthy Control,Shared controls and unresolved source sample-count discrepancy; whole-parent exclusion retained as sensitivity analysis.
+Soria 2017 (MGD),"Soria et al. (2017)
+10.1038/s41598-017-17536-2",Human — EDE / MGD,12 / 18,Capillary; LC-MS/MS-LFQ,LC-MS/MS (omnibus contrasts),Disease vs. Healthy Control,Selected disease/control contrasts; omnibus q values are not pairwise P values. Controls are shared with ADDE.
+GVHD 2020,"de Almeida Borges et al. (2020)
+10.1186/s12014-020-09307-5",Human — Mixed / GVHD-DED,10 / 6,Eye flush; LC-MS/MS-LFQ (LTQ Orbitrap Velos),Bidirectional discovery (selected DE),Disease vs. Healthy Control,Chronic ocular GVHD stratum with nominally significant source rows; not classified as pure ADDE.
+Jung 2017 (Tear MRM),"Jung et al. (2017)
+10.1038/s41598-017-13817-y",Human — Mixed / GVHD-DED,17 / 17,Polyester wick at lower tear meniscus; targeted LC-MRM (Agilent 6490),Targeted MRM panel,Disease vs. Healthy Control,Targeted tear-fluid validation panel; discovery and lacrimal-fluid sample counts are not substituted.
+Perumal 2016 (Mixed; AIMS),"Perumal et al. (2016)
+10.1038/srep29629",Human — Mixed / GVHD-DED,20 / 20,Schirmer strip; LC-MS/MS-LFQ + targeted AIMS,Targeted AIMS panel,Disease vs. Healthy Control,Pooled targeted verification subset with technical replicates; unreported proteins are not coded as unchanged.
+Perumal 2016 (Mixed; LFQ),"Perumal et al. (2016)
+10.1038/srep29629",Human — Mixed / GVHD-DED,20 / 20,Anesthetized basal Schirmer strip; PBS elution; LFQ/iBAQ LC-MS/MS (LTQ-Orbitrap),Bidirectional discovery (selected DE),Disease vs. Healthy Control,Recovered discovery contrasts from the same AIMS parent. Untested quantified proteins are not coded as nonsignificant.
+Perumal 2025 (Aqueous/lipid; T1),"Perumal et al. (2025)
+10.3390/jcm14155525",Human — Mixed / GVHD-DED,12 / 12,Schirmer strip; LFQ/iBAQ LC-MS/MS (Orbitrap XL),Bidirectional discovery (full contrast),Disease vs. Healthy Control (Baseline T1),Baseline T1 only; overlapping participants and controls share one parent. Missing T1 tests are not nonsignificant results.
+Perumal 2025 (Mixed; T1),"Perumal et al. (2025)
+10.3390/jcm14155525",Human — Mixed / GVHD-DED,35 / 23,Schirmer strip; LFQ/iBAQ LC-MS/MS (Orbitrap XL),Bidirectional discovery (full contrast),Disease vs. Healthy Control (Baseline T1),Baseline T1 only; overlapping participants and controls share one parent. Missing T1 tests are not nonsignificant results.
+Zou 2020 (Adult DM-DED),"Zou et al. (2020)
+10.1167/tvst.9.13.8",Human — Diabetic DED,10 / 10,Schirmer strip; TMT LC-MS/MS (Q Exactive Plus),Bidirectional discovery (full contrast),Disease vs. Healthy Control,Diabetes and DED differ together from controls. Adult and child cohorts share one parent study.
+Zou 2020 (Child DM-DED),"Zou et al. (2020)
+10.1167/tvst.9.13.8",Human — Diabetic DED,10 / 10,Schirmer strip; TMT LC-MS/MS (Orbitrap Fusion Lumos),Bidirectional discovery (full contrast),Disease vs. Healthy Control,Diabetes and DED differ together from controls. Adult and child cohorts share one parent study.

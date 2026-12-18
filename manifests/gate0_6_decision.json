@@ -1,0 +1,35 @@
+{
+  "decision": "No-Go",
+  "counts": {
+    "non_ig_total": 593,
+    "source_resolved_count": 572,
+    "source_resolution_percent": 96.45868465430016,
+    "engineering_bridge_unresolved": 19,
+    "engineering_bridge_percent": 3.204047217537943,
+    "anchor_unresolved": 0,
+    "true_tier1_plus_tier2_count": 556,
+    "true_tier1_plus_tier2_percent": 93.76053962900505,
+    "current_engineering_bridge_percent": 3.242320819112628,
+    "current_non_ig_total": 586,
+    "current_non_ig_resolution_percent": 97.61092150170649,
+    "new_ig_from_original_non_ig": 7
+  },
+  "checks": {
+    "pooled_resolution_90": true,
+    "per_cohort_resolution_85": true,
+    "anchor23_no_bridge": true,
+    "engineering_bridge_max5": true,
+    "resolved_tier_classified": false,
+    "original_inputs_preserved": true,
+    "diagnostics144_partition": true
+  },
+  "before": {
+    "non_ig_total": 593,
+    "source_canonical_receipts_reconstructed": 146,
+    "source_resolution_reconstructed_percent": 24.620573355817875,
+    "metric_scope": "Archived primary/secondary accession evidence only; strict source taxon match and unambiguous canonical group; conservative lower bound, not legacy orthology coverage",
+    "legacy_orthology_count": 449,
+    "legacy_bridge_unresolved_count": 95,
+    "legacy_bridge_unresolved_percent": 16.020236087689714
+  }
+}

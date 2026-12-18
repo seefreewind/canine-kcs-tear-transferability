@@ -1,0 +1,240 @@
+LOCUS       NP_004397               1785 aa            linear   PRI 04-JUN-2026
+DEFINITION  scavenger receptor cysteine-rich domain-containing protein DMBT1
+            isoform a precursor [Homo sapiens].
+ACCESSION   NP_004397 XP_001133592
+VERSION     NP_004397.2
+DBSOURCE    REFSEQ: accession NM_004406.3
+KEYWORDS    RefSeq.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 1785)
+  AUTHORS   Gursoy,U.K., Gursoy,M., Loimaranta,V. and Rautava,J.
+  TITLE     Salivary Th17 cytokine, human beta-defensin 1-3, and salivary
+            scavenger and agglutinin levels in Crohn's disease
+  JOURNAL   Clin Oral Investig 28 (1), 108 (2024)
+   PUBMED   38246944
+  REMARK    GeneRIF: Salivary Th17 cytokine, human beta-defensin 1-3, and
+            salivary scavenger and agglutinin levels in Crohn's disease.
+REFERENCE   2  (residues 1 to 1785)
+  AUTHORS   Shao,X., Gomez,C.D., Kapoor,N., Considine,J.M., Grams,C., Gao,Y.T.
+            and Naba,A.
+  TITLE     MatrisomeDB 2.0: 2023 updates to the ECM-protein knowledge database
+  JOURNAL   Nucleic Acids Res 51 (D1), D1519-D1530 (2023)
+   PUBMED   36399478
+REFERENCE   3  (residues 1 to 1785)
+  AUTHORS   Koopaie,M., Ghafourian,M., Manifar,S., Younespour,S., Davoudi,M.,
+            Kolahdooz,S. and Shirkhoda,M.
+  TITLE     Evaluation of CSTB and DMBT1 expression in saliva of gastric cancer
+            patients and controls
+  JOURNAL   BMC Cancer 22 (1), 473 (2022)
+   PUBMED   35488257
+  REMARK    GeneRIF: Evaluation of CSTB and DMBT1 expression in saliva of
+            gastric cancer patients and controls.
+REFERENCE   4  (residues 1 to 1785)
+  AUTHORS   Wang,L., Tuo,H., Song,Z., Li,W. and Peng,Y.
+  TITLE     Reg3A (regenerating family member 3 alpha) acts as a tumor
+            suppressor by targeting DMBT1 (deleted in malignant brain tumors 1)
+            in gastric cancer
+  JOURNAL   Bioengineered 12 (1), 7644-7655 (2021)
+   PUBMED   34605357
+  REMARK    GeneRIF: Reg3A (regenerating family member 3 alpha) acts as a tumor
+            suppressor by targeting DMBT1 (deleted in malignant brain tumors 1)
+            in gastric cancer.
+REFERENCE   5  (residues 1 to 1785)
+  AUTHORS   Hains,D.S., Polley,S., Liang,D., Saxena,V., Arregui,S., Ketz,J.,
+            Barr-Beare,E., Rawson,A., Spencer,J.D., Cohen,A., Hansen,P.L.,
+            Tuttolomondo,M., Casella,C., Ditzel,H.J., Cohen,D., Hollox,E.J. and
+            Schwaderer,A.L.
+  TITLE     Deleted in malignant brain tumor 1 genetic variation confers
+            urinary tract infection risk in children and mice
+  JOURNAL   Clin Transl Med 11 (7), e477 (2021)
+   PUBMED   34323417
+  REMARK    GeneRIF: Deleted in malignant brain tumor 1 genetic variation
+            confers urinary tract infection risk in children and mice.
+REFERENCE   6  (residues 1 to 1785)
+  AUTHORS   Tino,M.J. and Wright,J.R.
+  TITLE     Glycoprotein-340 binds surfactant protein-A (SP-A) and stimulates
+            alveolar macrophage migration in an SP-A-independent manner
+  JOURNAL   Am J Respir Cell Mol Biol 20 (4), 759-768 (1999)
+   PUBMED   10101009
+REFERENCE   7  (residues 1 to 1785)
+  AUTHORS   Mori,M., Shiraishi,T., Tanaka,S., Yamagata,M., Mafune,K.,
+            Tanaka,Y., Ueo,H., Barnard,G.F. and Sugimachi,K.
+  TITLE     Lack of DMBT1 expression in oesophageal, gastric and colon cancers
+  JOURNAL   Br J Cancer 79 (2), 211-213 (1999)
+   PUBMED   9888459
+REFERENCE   8  (residues 1 to 1785)
+  AUTHORS   Mollenhauer,J., Wiemann,S., Scheurlen,W., Korn,B., Hayashi,Y.,
+            Wilgenbus,K.K., von Deimling,A. and Poustka,A.
+  TITLE     DMBT1, a new member of the SRCR superfamily, on chromosome
+            10q25.3-26.1 is deleted in malignant brain tumours
+  JOURNAL   Nat Genet 17 (1), 32-39 (1997)
+   PUBMED   9288095
+REFERENCE   9  (residues 1 to 1785)
+  AUTHORS   Holmskov,U., Lawson,P., Teisner,B., Tornoe,I., Willis,A.C.,
+            Morgan,C., Koch,C. and Reid,K.B.
+  TITLE     Isolation and characterization of a new member of the scavenger
+            receptor superfamily, glycoprotein-340 (gp-340), as a lung
+            surfactant protein-D binding molecule
+  JOURNAL   J Biol Chem 272 (21), 13743-13749 (1997)
+   PUBMED   9153228
+REFERENCE   10 (residues 1 to 1785)
+  AUTHORS   Rasheed,B.K., McLendon,R.E., Friedman,H.S., Friedman,A.H.,
+            Fuchs,H.E., Bigner,D.D. and Bigner,S.H.
+  TITLE     Chromosome 10 deletion mapping in human gliomas: a common deletion
+            region in 10q25
+  JOURNAL   Oncogene 10 (11), 2243-2246 (1995)
+   PUBMED   7784070
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AL603764.27.
+            
+            On Jun 2, 2007 this sequence version replaced NP_004397.1.
+            
+            Summary: Loss of sequences from human chromosome 10q has been
+            associated with the progression of human cancers. This gene was
+            originally isolated based on its deletion in a medulloblastoma cell
+            line. This gene is expressed with transcripts of 6.0, 7.5, and 8.0
+            kb in fetal lung and with one transcript of 8.0 kb in adult lung,
+            although the 7.5 kb transcript has not been characterized. The
+            encoded protein precursor is a glycoprotein containing multiple
+            scavenger receptor cysteine-rich (SRCR) domains separated by
+            SRCR-interspersed domains (SID). Transcript variant 2 (8.0 kb) has
+            been shown to bind surfactant protein D independently of
+            carbohydrate recognition. This indicates that DMBT1 may not be a
+            classical tumor suppressor gene, but rather play a role in the
+            interaction of tumor cells and the immune system. [provided by
+            RefSeq, Mar 2016].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: AJ000342.1 [ECO:0000332]
+            RNAseq introns              :: partial sample support SAMEA2144835
+                                           [ECO:0000350]
+            ##Evidence-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1785
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="10"
+                     /map="10q26.13"
+     Protein         1..1785
+                     /product="scavenger receptor cysteine-rich
+                     domain-containing protein DMBT1 isoform a precursor"
+                     /note="hensin; glycoprotein 340; salivary agglutinin;
+                     surfactant pulmonary-associated D-binding protein;
+                     vomeroglandin; salivary scavenger and agglutinin;
+                     scavenger receptor cysteine-rich domain-containing protein
+                     DMBT1"
+                     /calculated_mol_wt=191897
+     sig_peptide     1..19
+                     /inference="COORDINATES: ab initio prediction:SignalP:6.0"
+                     /calculated_mol_wt=2094
+     Region          102..202
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          234..334
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          363..463
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          494..594
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          623..723
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          752..852
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          881..981
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1012..1112
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1138..1248
+                     /region_name="CUB"
+                     /note="CUB domain; extracellular domain; present in
+                     proteins mostly known to be involved in development; not
+                     found in prokaryotes, plants and yeast; cd00041"
+                     /db_xref="CDD:238001"
+     Site            order(1146,1148,1150,1177,1182,1219,1243,1245,1247..1248)
+                     /site_type="other"
+                     /note="heterodimerization interface [polypeptide binding]"
+                     /db_xref="CDD:238001"
+     Region          1255..1358
+                     /region_name="SR"
+                     /note="Scavenger receptor Cys-rich; smart00202"
+                     /db_xref="CDD:214555"
+     Region          1380..1488
+                     /region_name="CUB"
+                     /note="CUB domain; extracellular domain; present in
+                     proteins mostly known to be involved in development; not
+                     found in prokaryotes, plants and yeast; cd00041"
+                     /db_xref="CDD:238001"
+     Site            order(1388,1390,1392,1419,1424,1459,1483,1485,1487..1488)
+                     /site_type="other"
+                     /note="heterodimerization interface [polypeptide binding]"
+                     /db_xref="CDD:238001"
+     Region          1499..1751
+                     /region_name="ZP"
+                     /note="Zona pellucida (ZP) domain; smart00241"
+                     /db_xref="CDD:214579"
+     CDS             1..1785
+                     /gene="DMBT1"
+                     /gene_synonym="GP340; muclin; SAG; SALSA"
+                     /coded_by="NM_004406.3:18..5375"
+                     /note="isoform a precursor is encoded by transcript
+                     variant 1"
+                     /db_xref="CCDS:CCDS44491.1"
+                     /db_xref="GeneID:1755"
+                     /db_xref="HGNC:HGNC:2926"
+                     /db_xref="MIM:601969"
+ORIGIN      
+        1 mgistvilem cllwgqvlst ggwiprttdy aslipsevpl dptvaegspf psestlestv
+       61 aegspisles tlestvaegs lipsestles tvaegsdsgl alrlvngdgr cqgrveilyr
+      121 gswgtvcdds wdtndanvvc rqlgcgwams apgnawfgqg sgpialddvr csghesylws
+      181 cphngwlshn cghgedagvi csaaqpqstl rpeswpvris ppvptegses slalrlvngg
+      241 drcrgrvevl yrgswgtvcd dywdtndanv vcrqlgcgwa msapgnaqfg qgsgpivldd
+      301 vrcsghesyl wscphngwlt hncghsedag vicsapqsrp tpspdtwpts hastagpess
+      361 lalrlvnggd rcqgrvevly rgswgtvcdd swdtsdanvv crqlgcgwat sapgnarfgq
+      421 gsgpivlddv rcsgyesylw scphngwlsh ncqhsedagv icsaahswst pspdtlptit
+      481 lpastvgses slalrlvngg drcqgrvevl yqgswgtvcd dswdtndanv vcrqlgcgwa
+      541 msapgnarfg qgsgpivldd vrcsghesyl wscphngwls hncghsedag vicsasqsrp
+      601 tpspdtwpts hastagsess lalrlvnggd rcqgrvevly rgswgtvcdd ywdtndanvv
+      661 crqlgcgwam sapgnarfgq gsgpivlddv rcsghesylw scphngwlsh ncghhedagv
+      721 icsasqsqpt pspdtwptsh astagsessl alrlvnggdr cqgrvevlyr gswgtvcddy
+      781 wdtndanvvc rqlgcgwats apgnarfgqg sgpivlddvr csghesylws cphngwlshn
+      841 cghhedagvi csasqsqptp spdtwptsra stagsestla lrlvnggdrc rgrvevlyqg
+      901 swgtvcddyw dtndanvvcr qlgcgwamsa pgnaqfgqgs gpivlddvrc sghesylwsc
+      961 phngwlshnc ghhedagvic saaqsqstpr pdtwlttnlp altvgsessl alrlvnggdr
+     1021 crgrvevlyr gswgtvcdds wdtndanvvc rqlgcgwams apgnarfgqg sgpivlddvr
+     1081 csgnesylws cphkgwlthn cghhedagvi csatqinstt tdwwhptttt tarpssncgg
+     1141 flfyasgtfs spsypayypn nakcvweiev nsgyrinlgf snlkleahhn csfdyveifd
+     1201 gslnsslllg kicndtrqif tssynrmtih frsdisfqnt gflawynsfp sdatlrlvnl
+     1261 nssyglcagr veiyhggtwg tvcddswtiq eaevvcrqlg cgravsalgn ayfgsgsgpi
+     1321 tlddvecsgt estlwqcrnr gwfshncnhr edagvicsgn hlstpapfln itrpntdysc
+     1381 ggflsqpsgd fsspfypgny pnnakcvwdi evqnnyrvtv ifrdvqlegg cnydyievfd
+     1441 gpyrssplia rvcdgargsf tsssnfmsir fisdhsitrr gfraeyyssp sndstnllcl
+     1501 pnhmqasvsr sylqslgfsa sdlvistwng yyecrpqitp nlviftipys gcgtfkqadn
+     1561 dtidysnflt aavsggiikr rtdlrihvsc rmlqntwvdt myiandtihv anntiqveev
+     1621 qygnfdvnis fytsssflyp vtsrpyyvdl nqdlyvqaei lhsdavltlf vdtcvaspys
+     1681 ndftsltydl irsgcvrddt ygpysspslr iarfrfrafh flnrfpsvyl rckmvvcray
+     1741 dpssrcyrgc vlrskrdvgs yqekvdvvlg piqlqtpprr eeepr
+//
+

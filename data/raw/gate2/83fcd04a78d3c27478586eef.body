@@ -1,0 +1,60 @@
+LOCUS       XP_038468302             289 aa            linear   MAM 07-JAN-2021
+DEFINITION  glyoxalase domain-containing protein 4 isoform X2 [Canis lupus
+            familiaris].
+ACCESSION   XP_038468302
+VERSION     XP_038468302.1
+DBLINK      BioProject: PRJNA647398
+DBSOURCE    REFSEQ: accession XM_038612374.1
+KEYWORDS    RefSeq.
+SOURCE      Canis lupus familiaris (dog)
+  ORGANISM  Canis lupus familiaris
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Laurasiatheria; Carnivora; Caniformia; Canidae;
+            Canis.
+COMMENT     MODEL REFSEQ:  This record is predicted by automated computational
+            analysis. This record is derived from a genomic sequence
+            (NC_049750.1) annotated using gene prediction method: Gnomon,
+            supported by EST evidence.
+            Also see:
+                Documentation of NCBI's Annotation Process
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider         :: NCBI
+            Annotation Status           :: Full annotation
+            Annotation Name             :: Canis lupus familiaris Annotation
+                                           Release 106
+            Annotation Version          :: 106
+            Annotation Pipeline         :: NCBI eukaryotic genome annotation
+                                           pipeline
+            Annotation Software Version :: 8.5
+            Annotation Method           :: Best-placed RefSeq; Gnomon
+            Features Annotated          :: Gene; mRNA; CDS; ncRNA
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..289
+                     /organism="Canis lupus familiaris"
+                     /isolate="UNSW-BAS-2019"
+                     /sub_species="familiaris"
+                     /db_xref="taxon:9615"
+                     /chromosome="9"
+                     /sex="female"
+                     /tissue_type="whole blood"
+                     /breed="Basenji"
+     Protein         1..289
+                     /product="glyoxalase domain-containing protein 4 isoform
+                     X2"
+                     /calculated_mol_wt=32227
+     CDS             1..289
+                     /gene="GLOD4"
+                     /coded_by="XM_038612374.1:1..870"
+                     /db_xref="GeneID:480640"
+                     /db_xref="VGNC:VGNC:55570"
+ORIGIN      
+        1 mrnlkkaakl pvmgmtpcfl ksplgseypw rtedsflkpy dgkwsktmvg fgpeddhfva
+       61 eltynygigh yklgndfmgi tlvssqavcn arklewplse vtegifetea pggykfylqd
+      121 hsppesdpvl kvtlavsdlq kslnywsnll gmkiyekdee kqrvllgyad nqcklelqgi
+      181 kgtidhaaaf griafscpqk elpdledlmk renqkiltpl vsldtpgkat vqviiladpd
+      241 gheicfvgde afrelskmdp egsrllddam aadksdewft kqnkskasg
+//
+

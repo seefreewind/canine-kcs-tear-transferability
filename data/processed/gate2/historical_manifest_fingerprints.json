@@ -1,0 +1,6 @@
+{
+  "manifests/gate0_5_sha256.json": "f1b6de851cd80ad4d66a3674e8ab1c88498d8fc67b612faa5332b05eeb905975",
+  "manifests/gate0_6_sha256.json": "01eae45ba3fc59d83546eaf843618b8371a3617159220781bfa7d87edca8d3cb",
+  "manifests/gate1_sha256.json": "676a34f20c4bb74bf0dc86eb1d43ed665105b118a0013ac454c98f249b801c00",
+  "manifests/gate1_5_sha256.json": "5b0c4dce5b1b204d3fa179cb48fc9c819079fa2dad9e2d3471d0057f1718ebf4"
+}

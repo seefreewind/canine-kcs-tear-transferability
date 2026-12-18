@@ -1,0 +1,252 @@
+LOCUS       NP_001531                205 aa            linear   PRI 06-SEP-2026
+DEFINITION  heat shock protein beta-1 [Homo sapiens].
+ACCESSION   NP_001531
+VERSION     NP_001531.1
+DBSOURCE    REFSEQ: accession NM_001540.5
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 205)
+  AUTHORS   Schaffer,L.V., Hu,M., Qian,G., Moon,K.M., Pal,A., Soni,N.,
+            Latham,A.P., Pontano Vaites,L., Tsai,D., Mattson,N.M., Licon,K.,
+            Bachelder,R., Cesnik,A., Gaur,I., Le,T., Leineweber,W., Palar,A.,
+            Pulido,E., Qin,Y., Zhao,X., Churas,C., Lenkiewicz,J., Chen,J.,
+            Ono,K., Pratt,D., Zage,P., Echeverria,I., Sali,A., Harper,J.W.,
+            Gygi,S.P., Foster,L.J., Huttlin,E.L., Lundberg,E. and Ideker,T.
+  TITLE     Multimodal cell maps as a foundation for structural and functional
+            genomics
+  JOURNAL   Nature 642 (8066), 222-231 (2025)
+   PUBMED   40205054
+  REMARK    Erratum:[Nature. 2025 Oct;646(8086):E16. doi:
+            10.1038/s41586-025-09648-x. PMID: 41039152]
+REFERENCE   2  (residues 1 to 205)
+  AUTHORS   Meng,J., Fang,J., Bao,Y., Chen,H., Hu,X., Wang,Z., Li,M., Cheng,Q.,
+            Dong,Y., Yang,X., Zou,Y., Zhao,D., Tang,J., Zhang,W. and Chen,C.
+  TITLE     The biphasic role of Hspb1 on ferroptotic cell death in Parkinson's
+            disease
+  JOURNAL   Theranostics 14 (12), 4643-4666 (2024)
+   PUBMED   39239519
+  REMARK    GeneRIF: The biphasic role of Hspb1 on ferroptotic cell death in
+            Parkinson's disease.
+REFERENCE   3  (residues 1 to 205)
+  AUTHORS   Tieliwaerdi,A., Aini,A., Amuti,M., Aierken,Y., Nijiati,M. and
+            Luo,B.
+  TITLE     STUB1 promotes the degradation of HSPB1 and induces ferroptosis in
+            lung cancer cells
+  JOURNAL   Environ Toxicol 39 (8), 4156-4170 (2024)
+   PUBMED   38661247
+  REMARK    GeneRIF: STUB1 promotes the degradation of HSPB1 and induces
+            ferroptosis in lung cancer cells.
+REFERENCE   4  (residues 1 to 205)
+  AUTHORS   Homa,K. and Zur-Wyrozumska,K.
+  TITLE     HSPB1 mutation causing distal Hereditary Motor Neuropathy type 2B
+            in a Polish family
+  JOURNAL   Folia Med Cracov 63 (4), 57-61 (2023)
+   PUBMED   38578345
+  REMARK    GeneRIF: HSPB1 mutation causing distal Hereditary Motor Neuropathy
+            type 2B in a Polish family.
+REFERENCE   5  (residues 1 to 205)
+  AUTHORS   Bird,T.D.
+  TITLE     Charcot-Marie-Tooth Hereditary Neuropathy Overview
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301532
+REFERENCE   6  (residues 1 to 205)
+  AUTHORS   Bird,T.D.
+  TITLE     Charcot-Marie-Tooth Neuropathy Type 2 - RETIRED CHAPTER, FOR
+            HISTORICAL REFERENCE ONLY
+  JOURNAL   (in) Adam MP, Bick S, Mirzaa GM, Wallace SE and Amemiya A (Eds.);
+            GENEREVIEWS(R);
+            (1993)
+   PUBMED   20301462
+REFERENCE   7  (residues 1 to 205)
+  AUTHORS   Stokoe,D., Engel,K., Campbell,D.G., Cohen,P. and Gaestel,M.
+  TITLE     Identification of MAPKAP kinase 2 as a major enzyme responsible for
+            the phosphorylation of the small mammalian heat shock proteins
+  JOURNAL   FEBS Lett 313 (3), 307-313 (1992)
+   PUBMED   1332886
+REFERENCE   8  (residues 1 to 205)
+  AUTHORS   Dawson,S.J. and White,L.A.
+  TITLE     Treatment of Haemophilus aphrophilus endocarditis with
+            ciprofloxacin
+  JOURNAL   J Infect 24 (3), 317-320 (1992)
+   PUBMED   1602151
+REFERENCE   9  (residues 1 to 205)
+  AUTHORS   Kato,K., Shinohara,H., Goto,S., Inaguma,Y., Morishita,R. and
+            Asano,T.
+  TITLE     Copurification of small heat shock protein with alpha B crystallin
+            from human skeletal muscle
+  JOURNAL   J Biol Chem 267 (11), 7718-7725 (1992)
+   PUBMED   1560006
+REFERENCE   10 (residues 1 to 205)
+  AUTHORS   Landry,J., Lambert,H., Zhou,M., Lavoie,J.N., Hickey,E., Weber,L.A.
+            and Anderson,C.W.
+  TITLE     Human HSP27 is phosphorylated at serines 78 and 82 by heat shock
+            and mitogen-activated kinases that recognize the same amino acid
+            motif as S6 kinase II
+  JOURNAL   J Biol Chem 267 (2), 794-803 (1992)
+   PUBMED   1730670
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from BP231480.1 and BC012768.2.
+            
+            Summary: This gene encodes a member of the small heat shock protein
+            (HSP20) family of proteins. In response to environmental stress,
+            the encoded protein translocates from the cytoplasm to the nucleus
+            and functions as a molecular chaperone that promotes the correct
+            folding of other proteins. This protein plays an important role in
+            the differentiation of a wide variety of cell types. Expression of
+            this gene is correlated with poor clinical outcome in multiple
+            human cancers, and the encoded protein may promote cancer cell
+            proliferation and metastasis, while protecting cancer cells from
+            apoptosis. Mutations in this gene have been identified in human
+            patients with Charcot-Marie-Tooth disease and distal hereditary
+            motor neuropathy. [provided by RefSeq, Aug 2017].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC012292.1, X54079.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA1965299, SAMEA1966682
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000248553.7/ ENSP00000248553.6
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..205
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="7"
+                     /map="7q11.23"
+     Protein         1..205
+                     /product="heat shock protein beta-1"
+                     /note="heat shock 27kD protein 1; stress-responsive
+                     protein 27; epididymis secretory protein Li 102;
+                     estrogen-regulated 24 kDa protein; 28 kDa heat shock
+                     protein; heat shock 27 kDa protein; heat shock 27kDa
+                     protein 1; heat shock protein family B member 1"
+                     /calculated_mol_wt=22651
+     Site            12
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0007744|PubMed:24129315; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            15
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by MAPKAPK2 and MAPKAPK3.
+                     /evidence=ECO:0000269|PubMed:10383393,
+                     ECO:0000269|PubMed:1332886, ECO:0000269|PubMed:8774846,
+                     ECO:0007744|PubMed:17081983, ECO:0007744|PubMed:18088087,
+                     ECO:0007744|PubMed:18691976, ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:23186163, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P04792.2)"
+     Site            26
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P42930; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            65
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:17081983,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Region          70..205
+                     /region_name="Interaction with TGFB1I1.
+                     /evidence=ECO:0000250"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04792.2)"
+     Site            78
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by MAPKAPK2, MAPKAPK3 and MAPKAPK5.
+                     /evidence=ECO:0000269|PubMed:10383393,
+                     ECO:0000269|PubMed:1332886, ECO:0000269|PubMed:15976317,
+                     ECO:0000269|PubMed:1730670, ECO:0000269|PubMed:19166925,
+                     ECO:0000269|PubMed:8774846, ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:23186163, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P04792.2)"
+     Site            82
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine, by MAPKAPK2, MAPKAPK3 and MAPKAPK5.
+                     /evidence=ECO:0000269|PubMed:10383393,
+                     ECO:0000269|PubMed:1332886, ECO:0000269|PubMed:15976317,
+                     ECO:0000269|PubMed:1730670, ECO:0000269|PubMed:19166925,
+                     ECO:0000269|PubMed:8774846, ECO:0000269|Ref.14,
+                     ECO:0007744|PubMed:16964243, ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:20068231, ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            83
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:16964243; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Region          84..169
+                     /region_name="ACD_HspB1_like"
+                     /note="Alpha crystallin domain (ACD) found in mammalian
+                     small (s)heat shock protein (Hsp)-27 (also denoted HspB1
+                     in human) and similar proteins. sHsps are molecular
+                     chaperones that suppress protein aggregation and protect
+                     against cell stress, and are generally...; cd06475"
+                     /db_xref="CDD:107230"
+     Site            order(84..88,98,100,102..103,140,161..162)
+                     /site_type="other"
+                     /note="putative dimer interface [polypeptide binding]"
+                     /db_xref="CDD:107230"
+     Site            86
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163,
+                     ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            98
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:24275569; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            123
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            174
+                     /site_type="phosphorylation"
+                     /note="Phosphothreonine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            176
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:23186163; propagated from
+                     UniProtKB/Swiss-Prot (P04792.2)"
+     Site            199
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18669648,
+                     ECO:0007744|PubMed:18691976, ECO:0007744|PubMed:20068231,
+                     ECO:0007744|PubMed:23186163, ECO:0007744|PubMed:24275569;
+                     propagated from UniProtKB/Swiss-Prot (P04792.2)"
+     CDS             1..205
+                     /gene="HSPB1"
+                     /gene_synonym="CMT2F; HEL-S-102; HMN2B; HMND3; HS.76067;
+                     Hsp25; HSP27; HSP28; SRP27"
+                     /coded_by="NM_001540.5:41..658"
+                     /db_xref="CCDS:CCDS5583.1"
+                     /db_xref="GeneID:3315"
+                     /db_xref="HGNC:HGNC:5246"
+                     /db_xref="MIM:602195"
+ORIGIN      
+        1 mterrvpfsl lrgpswdpfr dwyphsrlfd qafglprlpe ewsqwlggss wpgyvrplpp
+       61 aaiespavaa paysralsrq lssgvseirh tadrwrvsld vnhfapdelt vktkdgvvei
+      121 tgkheerqde hgyisrcftr kytlppgvdp tqvssslspe gtltveapmp klatqsneit
+      181 ipvtfesraq lggpeaaksd etaak
+//
+

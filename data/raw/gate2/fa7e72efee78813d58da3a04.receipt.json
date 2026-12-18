@@ -1,0 +1,1 @@
+{"bytes": 361, "final_url": "https://rest.uniprot.org/uniprotkb/Q01105-2.fasta", "headers": {"Content-Type": "text/plain;format=fasta"}, "ok": true, "params": null, "sha256": "9334bdfde364ed149e5659bcb04a777efd83865c47f1df22efc7f4fb29599d71", "status": 200, "url": "https://rest.uniprot.org/uniprotkb/Q01105-2.fasta", "utc": "2026-12-16T02:35:47.209057+00:00"}

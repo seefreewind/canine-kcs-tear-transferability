@@ -1,0 +1,204 @@
+LOCUS       NP_004902                645 aa            linear   PRI 23-JUL-2025
+DEFINITION  protein disulfide-isomerase A4 isoform 2 precursor [Homo sapiens].
+ACCESSION   NP_004902
+VERSION     NP_004902.1
+DBSOURCE    REFSEQ: accession NM_004911.5
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 645)
+  AUTHORS   Kim,H.J. and Kim,D.Y.
+  TITLE     Potential Anti-tumor Properties of PDIA4 in Lung Adenocarcinoma
+  JOURNAL   Anticancer Res 44 (10), 4309-4315 (2024)
+   PUBMED   39348977
+  REMARK    GeneRIF: Potential Anti-tumor Properties of PDIA4 in Lung
+            Adenocarcinoma.
+REFERENCE   2  (residues 1 to 645)
+  AUTHORS   Bu,S., Singh,A., Nguyen,H.C., Peddi,B., Bhatt,K.,
+            Ravendranathan,N., Frisbee,J.C. and Singh,K.K.
+  TITLE     Protein Disulfide Isomerase 4 Is an Essential Regulator of
+            Endothelial Function and Survival
+  JOURNAL   Int J Mol Sci 25 (7), 3913 (2024)
+   PUBMED   38612722
+  REMARK    GeneRIF: Protein Disulfide Isomerase 4 Is an Essential Regulator of
+            Endothelial Function and Survival.
+REFERENCE   3  (residues 1 to 645)
+  AUTHORS   Tao,J., Xue,C., Cao,M., Ye,J., Sun,Y., Chen,H., Guan,Y., Zhang,W.,
+            Zhang,W. and Yao,Y.
+  TITLE     Protein disulfide isomerase family member 4 promotes
+            triple-negative breast cancer tumorigenesis and radiotherapy
+            resistance through JNK pathway
+  JOURNAL   Breast Cancer Res 26 (1), 1 (2024)
+   PUBMED   38167446
+  REMARK    GeneRIF: Protein disulfide isomerase family member 4 promotes
+            triple-negative breast cancer tumorigenesis and radiotherapy
+            resistance through JNK pathway.
+REFERENCE   4  (residues 1 to 645)
+  AUTHORS   Xu,M., Xu,H., Wan,W., Jian,X., Jin,R., Wang,L., Wang,J., Xiao,G.,
+            Zhang,L., Chen,H. and Wen,Y.
+  TITLE     PDIA4 Is a Host Factor Important for Lymphocytic Choriomeningitis
+            Virus Infection
+  JOURNAL   Viruses 15 (12), 2343 (2023)
+   PUBMED   38140584
+  REMARK    GeneRIF: PDIA4 Is a Host Factor Important for Lymphocytic
+            Choriomeningitis Virus Infection.
+REFERENCE   5  (residues 1 to 645)
+  AUTHORS   Yao,C., Zeng,L., Liu,Q., Qiu,X. and Chen,C.
+  TITLE     LncRNA FAM225B Regulates PDIA4-Mediated Ovarian Cancer Cell
+            Invasion and Migration via Modulating Transcription Factor DDX17
+  JOURNAL   Breast J 2023, 3970444 (2023)
+   PUBMED   37720188
+  REMARK    GeneRIF: LncRNA FAM225B Regulates PDIA4-Mediated Ovarian Cancer
+            Cell Invasion and Migration via Modulating Transcription Factor
+            DDX17.
+REFERENCE   6  (residues 1 to 645)
+  AUTHORS   Schaiff,W.T., Hruska,K.A. Jr., McCourt,D.W., Green,M. and
+            Schwartz,B.D.
+  TITLE     HLA-DR associates with specific stress proteins and is retained in
+            the endoplasmic reticulum in invariant chain negative cells
+  JOURNAL   J Exp Med 176 (3), 657-666 (1992)
+   PUBMED   1512535
+REFERENCE   7  (residues 1 to 645)
+  AUTHORS   Weisbart,R.H.
+  TITLE     An antibody that binds a neutrophil membrane protein, ERp72, primes
+            human neutrophils for enhanced oxidative metabolism in response to
+            formyl-methionyl-leucyl-phenylalanine. Implications for ERp72 in
+            the signal transduction pathway for neutrophil priming
+  JOURNAL   J Immunol 148 (12), 3958-3963 (1992)
+   PUBMED   1318337
+REFERENCE   8  (residues 1 to 645)
+  AUTHORS   Huang,S.H., Tomich,J.M., Wu,H., Jong,A. and Holcenberg,J.
+  TITLE     Human deoxycytidine kinase. Sequence of cDNA clones and analysis of
+            expression in cell lines with and without enzyme activity
+  JOURNAL   J Biol Chem 266 (8), 5353 (1991)
+   PUBMED   2002068
+  REMARK    Correction to:[J Biol Chem. 1989 Sep 5;264(25):14762-8. PMID:
+            2549034]
+REFERENCE   9  (residues 1 to 645)
+  AUTHORS   Mazzarella,R.A., Srinivasan,M., Haugejorden,S.M. and Green,M.
+  TITLE     ERp72, an abundant luminal endoplasmic reticulum protein, contains
+            three copies of the active site sequences of protein disulfide
+            isomerase
+  JOURNAL   J Biol Chem 265 (2), 1094-1101 (1990)
+   PUBMED   2295602
+REFERENCE   10 (residues 1 to 645)
+  AUTHORS   Huang,S.H., Tomich,J.M., Wu,H., Jong,A. and Holcenberg,J.
+  TITLE     Human deoxycytidine kinase. Sequence of cDNA clones and analysis of
+            expression in cell lines with and without enzyme activity
+  JOURNAL   J Biol Chem 264 (25), 14762-14768 (1989)
+   PUBMED   2549034
+  REMARK    Erratum:[J Biol Chem. 1991 Mar 15;266(8):5353. PMID: 2002068]
+COMMENT     VALIDATED REFSEQ: This record has undergone validation or
+            preliminary review. The reference sequence was derived from
+            AU139362.1, BC000425.2, CX871856.1 and BC001928.1.
+            
+            Summary: This gene encodes a member of the disulfide isomerase
+            (PDI) family of endoplasmic reticulum (ER) proteins that catalyze
+            protein folding and thiol-disulfide interchange reactions. The
+            encoded protein has an N-terminal ER-signal sequence, three
+            catalytically active thioredoxin (TRX) domains, two TRX-like
+            domains and a C-terminal ER-retention sequence. This protein, when
+            bound to cyclophilin B, enhances the rate of immunoglobulin G
+            intermolecular disulfide bonding and antibody assembly. [provided
+            by RefSeq, Dec 2016].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC011754.2, SRR1803617.95934.1
+                                           [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2154405 [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000652332.1/ ENSP00000499129.1
+            RefSeq Select criteria :: based on conservation, expression
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..645
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="7"
+                     /map="7q36.1"
+     Protein         1..645
+                     /product="protein disulfide-isomerase A4 isoform 2
+                     precursor"
+                     /EC_number="5.3.4.1"
+                     /note="protein disulfide isomerase-associated 4; protein
+                     disulfide isomerase related protein (calcium-binding
+                     protein, intestinal-related); protein disulfide-isomerase
+                     A4; ER protein 70; ER protein 72; endoplasmic reticulum
+                     resident protein 70; endoplasmic reticulum resident
+                     protein 72; testicular tissue protein Li 137"
+                     /calculated_mol_wt=70672
+     sig_peptide     1..20
+                     /note="/evidence=ECO:0000255; propagated from
+                     UniProtKB/Swiss-Prot (P13667.2)"
+                     /calculated_mol_wt=2279
+     mat_peptide     21..645
+                     /product="Protein disulfide-isomerase A4.
+                     /id=PRO_0000034229"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13667.2)"
+                     /calculated_mol_wt=70672
+     Region          24..58
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13667.2)"
+     Region          67..168
+                     /region_name="pdi_dom"
+                     /note="protein disulfide-isomerase domain; TIGR01126"
+                     /db_xref="CDD:273454"
+     Region          91..94
+                     /region_name="CXXC.
+                     /evidence=ECO:0000250|UniProtKB:P08003"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13667.2)"
+     Site            order(91,94)
+                     /site_type="active"
+                     /note="catalytic residues [active]"
+                     /db_xref="CDD:239259"
+     Region          177..640
+                     /region_name="ER_PDI_fam"
+                     /note="protein disulfide isomerase, eukaryotic; TIGR01130"
+                     /db_xref="CDD:273457"
+     Site            366
+                     /site_type="acetylation"
+                     /note="N6-acetyllysine.
+                     /evidence=ECO:0007744|PubMed:19608861; propagated from
+                     UniProtKB/Swiss-Prot (P13667.2)"
+     Region          555..558
+                     /region_name="CXXC.
+                     /evidence=ECO:0000250|UniProtKB:P08003"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13667.2)"
+     Region          642..645
+                     /region_name="Prevents secretion from ER"
+                     /note="propagated from UniProtKB/Swiss-Prot (P13667.2)"
+     CDS             1..645
+                     /gene="PDIA4"
+                     /gene_synonym="ERp-72; ERP70; ERP72"
+                     /coded_by="NM_004911.5:98..2035"
+                     /note="isoform 2 precursor is encoded by transcript
+                     variant 2"
+                     /db_xref="CCDS:CCDS5893.1"
+                     /db_xref="GeneID:9601"
+                     /db_xref="HGNC:HGNC:30167"
+                     /db_xref="MIM:620018"
+ORIGIN      
+        1 mrprkaflll lllglvqlla vagaegpded ssnrenaied eeeeeeeddd eeeddlevke
+       61 engvlvlnda nfdnfvadkd tvllefyapw cghckqfape yekianilkd kdppipvaki
+      121 datsasvlas rfdvsgypti kilkkgqavd yegsrtqeei vakvrevsqp dwtpppevtl
+      181 vltkenfdev vndadiilve fyapwcghck klapeyekaa kelskrsppi plakvdatae
+      241 tdlakrfdvs gyptlkifrk grpydyngpr ekygivdymi eqsgppskei ltlkqvqefl
+      301 kdgddviiig vfkgesdpay qqyqdaannl redykfhhtf steiakflkv sqgqlvvmqp
+      361 ekfqskyepr shmmdvqgst qdsaikdfvl kyalplvghr kvsndakryt rrplvvvyys
+      421 vdfsfdyraa tqfwrskvle vakdfpeytf aiadeedyag evkdlglses gedvnaaild
+      481 esgkkfamep eefdsdtlre fvtafkkgkl kpviksqpvp knnkgpvkvv vgktfdsivm
+      541 dpkkdvlief yapwcghckq lepvynslak kykgqkglvi akmdatandv psdrykvegf
+      601 ptiyfapsgd kknpvkfegg drdlehlskf ieehatklsr tkeel
+//
+

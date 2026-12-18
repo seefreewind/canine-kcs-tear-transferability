@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+._*
+replay_outputs/
+/data/processed/gate1_5/cohort4state_long.tsv
+/data/processed/gate1_5/compartment_uniprot_entries.json
+/data/processed/gate1_5/four_state_evidence.tsv
+/data/processed/gate1_5/protein_compartment_annotations.tsv
+/data/processed/gate2/predicted_epitope_segments.tsv
+/data/processed/gate2/sequence_property_profiles.tsv
+/data/processed/gate2/sliding_15mer_conservation.tsv
+/data/processed/literature_records.json

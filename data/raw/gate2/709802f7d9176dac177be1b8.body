@@ -1,0 +1,258 @@
+LOCUS       NP_006112                644 aa            linear   PRI 02-FEB-2026
+DEFINITION  keratin, type II cytoskeletal 1 [Homo sapiens].
+ACCESSION   NP_006112
+VERSION     NP_006112.3
+DBSOURCE    REFSEQ: accession NM_006121.4
+KEYWORDS    RefSeq; MANE Select.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (residues 1 to 644)
+  AUTHORS   Kliche,J., Simonetti,L., Krystkowiak,I., Kuss,H., Diallo,M.,
+            Rask,E., Nilsson,J., Davey,N.E. and Ivarsson,Y.
+  TITLE     Proteome-scale characterisation of motif-based interactome rewiring
+            by disease mutations
+  JOURNAL   Mol Syst Biol 20 (9), 1025-1048 (2024)
+   PUBMED   39009827
+REFERENCE   2  (residues 1 to 644)
+  AUTHORS   Siew,Z.Y., Tan,Y.F., Iswara,R.P., Wong,S.F., Wong,S.T., Tan,B.K.,
+            Leong,P.P., Tan,C.W., Wang,L.F., Leong,C.O. and Voon,K.
+  TITLE     Human cytokeratin 1 plays a role in the interaction of Pteropine
+            orthoreovirus with Hek293 cells but not HeLa cells
+  JOURNAL   Microbes Infect 26 (1-2), 105243 (2024)
+   PUBMED   38380604
+  REMARK    GeneRIF: Human cytokeratin 1 plays a role in the interaction of
+            Pteropine orthoreovirus with Hek293 cells but not HeLa cells.
+REFERENCE   3  (residues 1 to 644)
+  AUTHORS   Cheng,C.W., Fang,W.F. and Lin,J.D.
+  TITLE     Associations of serum keratin 1 with thyroid function and immunity
+            in Graves' disease
+  JOURNAL   PLoS One 18 (11), e0289345 (2023)
+   PUBMED   38019813
+  REMARK    GeneRIF: Associations of serum keratin 1 with thyroid function and
+            immunity in Graves' disease.
+            Erratum:[PLoS One. 2025 Oct 24;20(10):e0335428. doi:
+            10.1371/journal.pone.0335428. PMID: 41134742]
+REFERENCE   4  (residues 1 to 644)
+  AUTHORS   Kim,T., Kim,S.C. and Lee,S.E.
+  TITLE     Two cases of KRT1 mutation-associated epidermolytic ichthyosis
+            without typical epidermolytic hyperkeratosis in the neonatal skin
+            lesions
+  JOURNAL   Pediatr Dermatol 40 (6), 1149-1151 (2023)
+   PUBMED   37170713
+  REMARK    GeneRIF: Two cases of KRT1 mutation-associated epidermolytic
+            ichthyosis without typical epidermolytic hyperkeratosis in the
+            neonatal skin lesions.
+REFERENCE   5  (residues 1 to 644)
+  AUTHORS   Winkler,R., Quaas,M., Glasmacher,S., Wolfrum,U., Thalheim,T.,
+            Galle,J., Krohn,K., Magin,T.M. and Aust,G.
+  TITLE     The Adhesion G-Protein-Coupled Receptor GPR115/ADGRF4 Regulates
+            Epidermal Differentiation and Associates with Cytoskeletal KRT1
+  JOURNAL   Cells 11 (19), 3151 (2022)
+   PUBMED   36231117
+  REMARK    GeneRIF: The Adhesion G-Protein-Coupled Receptor GPR115/ADGRF4
+            Regulates Epidermal Differentiation and Associates with
+            Cytoskeletal KRT1.
+            Erratum:[Cells. 2023 Jun 21;12(13):1677. doi:
+            10.3390/cells12131677. PMID: 37443844]
+REFERENCE   6  (residues 1 to 644)
+  AUTHORS   Korge,B.P., Compton,J.G., Steinert,P.M. and Mischke,D.
+  TITLE     The two size alleles of human keratin 1 are due to a deletion in
+            the glycine-rich carboxyl-terminal V2 subdomain
+  JOURNAL   J Invest Dermatol 99 (6), 697-702 (1992)
+   PUBMED   1281859
+REFERENCE   7  (residues 1 to 644)
+  AUTHORS   Compton,J.G., DiGiovanna,J.J., Santucci,S.K., Kearns,K.S.,
+            Amos,C.I., Abangan,D.L., Korge,B.P., McBride,O.W., Steinert,P.M.
+            and Bale,S.J.
+  TITLE     Linkage of epidermolytic hyperkeratosis to the type II keratin gene
+            cluster on chromosome 12q
+  JOURNAL   Nat Genet 1 (4), 301-305 (1992)
+   PUBMED   1284546
+REFERENCE   8  (residues 1 to 644)
+  AUTHORS   Dawson,S.J. and White,L.A.
+  TITLE     Treatment of Haemophilus aphrophilus endocarditis with
+            ciprofloxacin
+  JOURNAL   J Infect 24 (3), 317-320 (1992)
+   PUBMED   1602151
+REFERENCE   9  (residues 1 to 644)
+  AUTHORS   Lessin,S.R., Huebner,K., Isobe,M., Croce,C.M. and Steinert,P.M.
+  TITLE     Chromosomal mapping of human keratin genes: evidence of non-linkage
+  JOURNAL   J Invest Dermatol 91 (6), 572-578 (1988)
+   PUBMED   2461420
+REFERENCE   10 (residues 1 to 644)
+  AUTHORS   Mansbridge,J.N. and Hanawalt,P.C.
+  TITLE     Role of transforming growth factor beta in the maturation of human
+            epidermal keratinocytes
+  JOURNAL   J Invest Dermatol 90 (3), 336-341 (1988)
+   PUBMED   2450142
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff in
+            collaboration with Michael Rogers. The reference sequence was
+            derived from AC055716.24.
+            This sequence is a reference standard in the RefSeqGene project.
+            
+            On Dec 14, 2006 this sequence version replaced NP_006112.2.
+            
+            Summary: The protein encoded by this gene is a member of the
+            keratin gene family. The type II cytokeratins consist of basic or
+            neutral proteins which are arranged in pairs of heterotypic keratin
+            chains coexpressed during differentiation of simple and stratified
+            epithelial tissues. This type II cytokeratin is specifically
+            expressed in the spinous and granular layers of the epidermis with
+            family member KRT10 and mutations in these genes have been
+            associated with bullous congenital ichthyosiform erythroderma. The
+            type II cytokeratins are clustered in a region of chromosome
+            12q12-q13. [provided by RefSeq, Jul 2008].
+            
+            Publication Note:  This RefSeq record includes a subset of the
+            publications that are available for this gene. Please see the Gene
+            record to access additional publications.
+            
+            ##Evidence-Data-START##
+            Transcript exon combination :: BC063697.1, AK313986.1 [ECO:0000332]
+            RNAseq introns              :: single sample supports all introns
+                                           SAMEA2145893, SAMEA2147596
+                                           [ECO:0000348]
+            ##Evidence-Data-END##
+            
+            ##RefSeq-Attributes-START##
+            MANE Ensembl match     :: ENST00000252244.3/ ENSP00000252244.3
+            RefSeq Select criteria :: based on single protein-coding transcript
+            ##RefSeq-Attributes-END##
+FEATURES             Location/Qualifiers
+     source          1..644
+                     /organism="Homo sapiens"
+                     /db_xref="taxon:9606"
+                     /chromosome="12"
+                     /map="12q13.13"
+     Protein         1..644
+                     /product="keratin, type II cytoskeletal 1"
+                     /note="epidermolytic hyperkeratosis 1; cytokeratin 1; hair
+                     alpha protein; CK-1; 67 kDa cytokeratin; type-II keratin
+                     Kb1; keratin 1, type II"
+                     /calculated_mol_wt=65908
+     Region          2..179
+                     /region_name="Head"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            12
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Site            18
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Site            21
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:19690332,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Region          22..47
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            45
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Site            66
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:18691976,
+                     ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Site            82
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000269|Ref.8; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Region          <145..176
+                     /region_name="Keratin_2_head"
+                     /note="Keratin type II head; pfam16208"
+                     /db_xref="CDD:465068"
+     Region          180..492
+                     /region_name="Filament"
+                     /note="Intermediate filament protein; pfam00038"
+                     /db_xref="CDD:459643"
+     Region          180..215
+                     /region_name="Coil 1A"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Region          216..234
+                     /region_name="Linker 1"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Region          235..326
+                     /region_name="Coil 1B"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            276
+                     /site_type="methylation"
+                     /note="N6,N6-dimethyllysine. /evidence=ECO:0000269|Ref.8;
+                     propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Region          327..350
+                     /region_name="Linker 12"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            344
+                     /site_type="phosphorylation"
+                     /note="Phosphoserine.
+                     /evidence=ECO:0007744|PubMed:20068231; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Region          351..489
+                     /region_name="Coil 2"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            433
+                     /site_type="other"
+                     /note="Stutter; propagated from UniProtKB/Swiss-Prot
+                     (P04264.6)"
+     Region          489..523
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Region          490..644
+                     /region_name="Tail"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Region          493..>512
+                     /region_name="Keratin_2_tail"
+                     /note="Keratin type II cytoskeletal 1 tail; pfam16210"
+                     /db_xref="CDD:406591"
+     Site            518
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     Region          568..644
+                     /region_name="Disordered.
+                     /evidence=ECO:0000256|SAM:MobiDB-lite"
+                     /note="propagated from UniProtKB/Swiss-Prot (P04264.6)"
+     Site            588
+                     /site_type="methylation"
+                     /note="Omega-N-methylarginine.
+                     /evidence=ECO:0000250|UniProtKB:P04104; propagated from
+                     UniProtKB/Swiss-Prot (P04264.6)"
+     CDS             1..644
+                     /gene="KRT1"
+                     /gene_synonym="AEI2; CK1; EHK; EHK1; EPPK; K1; KRT1A;
+                     NEPPK"
+                     /coded_by="NM_006121.4:60..1994"
+                     /db_xref="CCDS:CCDS8836.1"
+                     /db_xref="GeneID:3848"
+                     /db_xref="HGNC:HGNC:6412"
+                     /db_xref="MIM:139350"
+ORIGIN      
+        1 msrqfssrsg yrsgggfssg sagiinyqrr ttssstrrsg ggggrfsscg ggggsfgagg
+       61 gfgsrslvnl ggsksisisv argggrgsgf gggyggggfg gggfggggfg gggiggggfg
+      121 gfgsggggfg gggfggggyg ggygpvcppg giqevtinqs llqplnveid peiqkvksre
+      181 reqikslnnq fasfidkvrf leqqnqvlqt kwellqqvdt strthnlepy fesfinnlrr
+      241 rvdqlksdqs rldselknmq dmvedyrnky edeinkrtna enefvtikkd vdgaymtkvd
+      301 lqakldnlqq eidfltalyq aelsqmqtqi setnvilsmd nnrsldldsi iaevkaqyed
+      361 iaqkskaeae slyqskyeel qitagrhgds vrnskieise lnrviqrlrs eidnvkkqis
+      421 nlqqsisdae qrgenalkda knklndleda lqqakedlar llrdyqelmn tklaldleia
+      481 tyrtllegee srmsgecapn vsvsvstsht tisgggsrgg ggggygsggs sygsgggsyg
+      541 sgggggggrg sygsggssyg sgggsygsgg gggghgsygs gsssggyrgg sggggggssg
+      601 grgsgggssg gsiggrgsss ggvkssggss svkfvsttys gvtr
+//
+
